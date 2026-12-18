@@ -1,0 +1,251 @@
+delivery_partner_id,partner_name,city,state,vehicle_type,partner_experience_months,partner_rating
+KAD001,Delivery Partner 001,Bengaluru Urban,Karnataka,Electric Scooter,48,4.2
+KAD002,Delivery Partner 002,Belagavi,Karnataka,Electric Scooter,11,4.2
+KAD003,Delivery Partner 003,Bengaluru Urban,Karnataka,Bicycle,60,3.8
+KAD004,Delivery Partner 004,Tumakuru,Karnataka,Bike,67,4.2
+KAD005,Delivery Partner 005,Mandya,Karnataka,Bike,32,4.2
+KAD006,Delivery Partner 006,Haveri,Karnataka,Bike,82,3.8
+KAD007,Delivery Partner 007,Tumakuru,Karnataka,Bicycle,79,4.8
+KAD008,Delivery Partner 008,Hubballi-Dharwad,Karnataka,Bicycle,69,4.3
+KAD009,Delivery Partner 009,Yadgir,Karnataka,Electric Scooter,59,3.6
+KAD010,Delivery Partner 010,Ballari,Karnataka,Electric Scooter,74,4.4
+KAD011,Delivery Partner 011,Bengaluru Urban,Karnataka,Electric Scooter,46,3.7
+KAD012,Delivery Partner 012,Hubballi-Dharwad,Karnataka,Bicycle,22,4.4
+KAD013,Delivery Partner 013,Bengaluru Urban,Karnataka,Bicycle,73,4.6
+KAD014,Delivery Partner 014,Hubballi-Dharwad,Karnataka,Bike,81,3.8
+KAD015,Delivery Partner 015,Hubballi-Dharwad,Karnataka,Scooter,74,4.5
+KAD016,Delivery Partner 016,Shivamogga,Karnataka,Bicycle,80,4.3
+KAD017,Delivery Partner 017,Mangaluru,Karnataka,Bicycle,63,4.4
+KAD018,Delivery Partner 018,Bengaluru Urban,Karnataka,Scooter,65,4.9
+KAD019,Delivery Partner 019,Belagavi,Karnataka,Bicycle,33,4.0
+KAD020,Delivery Partner 020,Bengaluru Rural,Karnataka,Bicycle,36,3.8
+KAD021,Delivery Partner 021,Ballari,Karnataka,Bike,15,3.7
+KAD022,Delivery Partner 022,Mysuru,Karnataka,Scooter,76,3.8
+KAD023,Delivery Partner 023,Chamarajanagar,Karnataka,Electric Scooter,48,4.1
+KAD024,Delivery Partner 024,Kodagu,Karnataka,Bicycle,31,4.2
+KAD025,Delivery Partner 025,Bengaluru Urban,Karnataka,Scooter,68,4.2
+KAD026,Delivery Partner 026,Bengaluru Urban,Karnataka,Bicycle,11,4.4
+KAD027,Delivery Partner 027,Kalaburagi,Karnataka,Scooter,64,4.1
+KAD028,Delivery Partner 028,Bagalkot,Karnataka,Electric Scooter,31,4.7
+KAD029,Delivery Partner 029,Haveri,Karnataka,Electric Scooter,82,4.0
+KAD030,Delivery Partner 030,Chitradurga,Karnataka,Scooter,74,5.0
+KAD031,Delivery Partner 031,Shivamogga,Karnataka,Bike,83,4.4
+KAD032,Delivery Partner 032,Tumakuru,Karnataka,Bike,7,3.8
+KAD033,Delivery Partner 033,Bengaluru Urban,Karnataka,Electric Scooter,52,3.7
+KAD034,Delivery Partner 034,Bengaluru Urban,Karnataka,Bicycle,61,4.3
+KAD035,Delivery Partner 035,Hubballi-Dharwad,Karnataka,Scooter,49,4.0
+KAD036,Delivery Partner 036,Davanagere,Karnataka,Electric Scooter,61,4.4
+KAD037,Delivery Partner 037,Tumakuru,Karnataka,Scooter,68,4.3
+KAD038,Delivery Partner 038,Kalaburagi,Karnataka,Bike,37,4.1
+KAD039,Delivery Partner 039,Bengaluru Urban,Karnataka,Electric Scooter,41,3.8
+KAD040,Delivery Partner 040,Tumakuru,Karnataka,Bike,13,3.5
+KAD041,Delivery Partner 041,Bengaluru Urban,Karnataka,Bicycle,56,3.9
+KAD042,Delivery Partner 042,Mangaluru,Karnataka,Bicycle,43,4.4
+KAD043,Delivery Partner 043,Kalaburagi,Karnataka,Bicycle,13,4.2
+KAD044,Delivery Partner 044,Udupi,Karnataka,Electric Scooter,60,3.6
+KAD045,Delivery Partner 045,Koppal,Karnataka,Scooter,76,4.2
+KAD046,Delivery Partner 046,Bengaluru Urban,Karnataka,Bicycle,24,4.3
+KAD047,Delivery Partner 047,Belagavi,Karnataka,Bike,2,3.7
+KAD048,Delivery Partner 048,Mysuru,Karnataka,Bike,53,4.2
+KAD049,Delivery Partner 049,Hubballi-Dharwad,Karnataka,Bike,58,4.1
+KAD050,Delivery Partner 050,Ramanagara,Karnataka,Scooter,37,3.6
+KAD051,Delivery Partner 051,Udupi,Karnataka,Scooter,5,4.2
+KAD052,Delivery Partner 052,Chitradurga,Karnataka,Bike,8,4.3
+KAD053,Delivery Partner 053,Bengaluru Urban,Karnataka,Scooter,77,4.5
+KAD054,Delivery Partner 054,Kolar,Karnataka,Bike,16,4.5
+KAD055,Delivery Partner 055,Bengaluru Urban,Karnataka,Scooter,49,3.5
+KAD056,Delivery Partner 056,Chitradurga,Karnataka,Scooter,15,3.7
+KAD057,Delivery Partner 057,Mysuru,Karnataka,Bicycle,38,4.3
+KAD058,Delivery Partner 058,Mysuru,Karnataka,Bike,82,4.3
+KAD059,Delivery Partner 059,Belagavi,Karnataka,Bicycle,55,4.3
+KAD060,Delivery Partner 060,Yadgir,Karnataka,Bicycle,33,5.0
+KAD061,Delivery Partner 061,Bengaluru Urban,Karnataka,Bike,36,4.3
+KAD062,Delivery Partner 062,Mangaluru,Karnataka,Electric Scooter,50,4.6
+KAD063,Delivery Partner 063,Ramanagara,Karnataka,Bike,34,4.5
+KAD064,Delivery Partner 064,Mangaluru,Karnataka,Scooter,57,4.4
+KAD065,Delivery Partner 065,Bengaluru Urban,Karnataka,Electric Scooter,26,4.0
+KAD066,Delivery Partner 066,Hubballi-Dharwad,Karnataka,Electric Scooter,23,4.4
+KAD067,Delivery Partner 067,Mangaluru,Karnataka,Electric Scooter,14,3.8
+KAD068,Delivery Partner 068,Kodagu,Karnataka,Electric Scooter,28,4.0
+KAD069,Delivery Partner 069,Kalaburagi,Karnataka,Bike,57,3.9
+KAD070,Delivery Partner 070,Belagavi,Karnataka,Bike,5,4.1
+KAD071,Delivery Partner 071,Uttara Kannada,Karnataka,Bike,74,5.0
+KAD072,Delivery Partner 072,Hubballi-Dharwad,Karnataka,Electric Scooter,3,3.4
+KAD073,Delivery Partner 073,Bengaluru Urban,Karnataka,Scooter,84,4.4
+KAD074,Delivery Partner 074,Bengaluru Urban,Karnataka,Bike,5,3.5
+KAD075,Delivery Partner 075,Hubballi-Dharwad,Karnataka,Electric Scooter,35,3.9
+KAD076,Delivery Partner 076,Bengaluru Urban,Karnataka,Bicycle,51,4.5
+KAD077,Delivery Partner 077,Yadgir,Karnataka,Bike,66,4.1
+KAD078,Delivery Partner 078,Kalaburagi,Karnataka,Electric Scooter,56,3.7
+KAD079,Delivery Partner 079,Bengaluru Urban,Karnataka,Bike,70,3.8
+KAD080,Delivery Partner 080,Shivamogga,Karnataka,Bike,50,4.4
+KAD081,Delivery Partner 081,Vijayapura,Karnataka,Bike,73,3.8
+KAD082,Delivery Partner 082,Yadgir,Karnataka,Bicycle,43,4.2
+KAD083,Delivery Partner 083,Chitradurga,Karnataka,Bicycle,52,4.1
+KAD084,Delivery Partner 084,Belagavi,Karnataka,Bike,47,3.8
+KAD085,Delivery Partner 085,Raichur,Karnataka,Bicycle,11,5.0
+KAD086,Delivery Partner 086,Tumakuru,Karnataka,Bicycle,83,4.4
+KAD087,Delivery Partner 087,Tumakuru,Karnataka,Scooter,71,3.3
+KAD088,Delivery Partner 088,Bengaluru Urban,Karnataka,Electric Scooter,25,4.2
+KAD089,Delivery Partner 089,Bengaluru Urban,Karnataka,Electric Scooter,14,3.8
+KAD090,Delivery Partner 090,Belagavi,Karnataka,Bicycle,63,4.4
+KAD091,Delivery Partner 091,Bengaluru Urban,Karnataka,Electric Scooter,25,3.8
+KAD092,Delivery Partner 092,Bengaluru Urban,Karnataka,Bike,25,4.1
+KAD093,Delivery Partner 093,Vijayapura,Karnataka,Scooter,63,4.3
+KAD094,Delivery Partner 094,Bengaluru Urban,Karnataka,Bike,70,4.4
+KAD095,Delivery Partner 095,Shivamogga,Karnataka,Bicycle,64,3.6
+KAD096,Delivery Partner 096,Tumakuru,Karnataka,Electric Scooter,3,4.0
+KAD097,Delivery Partner 097,Haveri,Karnataka,Bicycle,8,3.9
+KAD098,Delivery Partner 098,Belagavi,Karnataka,Bike,52,3.8
+KAD099,Delivery Partner 099,Bengaluru Urban,Karnataka,Scooter,84,4.8
+KAD100,Delivery Partner 100,Tumakuru,Karnataka,Electric Scooter,69,4.3
+KAD101,Delivery Partner 101,Bengaluru Rural,Karnataka,Scooter,10,3.6
+KAD102,Delivery Partner 102,Koppal,Karnataka,Scooter,63,4.5
+KAD103,Delivery Partner 103,Hubballi-Dharwad,Karnataka,Bike,61,4.9
+KAD104,Delivery Partner 104,Mysuru,Karnataka,Bike,32,4.5
+KAD105,Delivery Partner 105,Chikkamagaluru,Karnataka,Scooter,2,3.5
+KAD106,Delivery Partner 106,Bengaluru Urban,Karnataka,Bike,40,3.9
+KAD107,Delivery Partner 107,Davanagere,Karnataka,Electric Scooter,79,4.6
+KAD108,Delivery Partner 108,Mangaluru,Karnataka,Bike,14,3.8
+KAD109,Delivery Partner 109,Bengaluru Urban,Karnataka,Electric Scooter,77,4.3
+KAD110,Delivery Partner 110,Mysuru,Karnataka,Scooter,9,4.4
+KAD111,Delivery Partner 111,Bengaluru Urban,Karnataka,Electric Scooter,44,3.7
+KAD112,Delivery Partner 112,Udupi,Karnataka,Electric Scooter,42,4.1
+KAD113,Delivery Partner 113,Yadgir,Karnataka,Scooter,42,2.8
+KAD114,Delivery Partner 114,Bengaluru Urban,Karnataka,Bike,76,3.7
+KAD115,Delivery Partner 115,Bagalkot,Karnataka,Bicycle,9,4.0
+KAD116,Delivery Partner 116,Bengaluru Urban,Karnataka,Bicycle,19,3.6
+KAD117,Delivery Partner 117,Tumakuru,Karnataka,Scooter,48,4.8
+KAD118,Delivery Partner 118,Bengaluru Urban,Karnataka,Scooter,57,3.5
+KAD119,Delivery Partner 119,Chamarajanagar,Karnataka,Bike,18,3.9
+KAD120,Delivery Partner 120,Kalaburagi,Karnataka,Electric Scooter,21,4.2
+KAD121,Delivery Partner 121,Ballari,Karnataka,Electric Scooter,11,4.7
+KAD122,Delivery Partner 122,Bagalkot,Karnataka,Bike,23,3.5
+KAD123,Delivery Partner 123,Davanagere,Karnataka,Bicycle,54,4.6
+KAD124,Delivery Partner 124,Haveri,Karnataka,Scooter,27,4.1
+KAD125,Delivery Partner 125,Vijayapura,Karnataka,Bicycle,67,3.7
+KAD126,Delivery Partner 126,Mandya,Karnataka,Electric Scooter,31,4.3
+KAD127,Delivery Partner 127,Belagavi,Karnataka,Bike,77,4.2
+KAD128,Delivery Partner 128,Bengaluru Urban,Karnataka,Electric Scooter,79,3.9
+KAD129,Delivery Partner 129,Belagavi,Karnataka,Bicycle,45,4.1
+KAD130,Delivery Partner 130,Bengaluru Urban,Karnataka,Bike,72,3.9
+KAD131,Delivery Partner 131,Shivamogga,Karnataka,Scooter,16,4.1
+KAD132,Delivery Partner 132,Belagavi,Karnataka,Bike,80,4.4
+KAD133,Delivery Partner 133,Davanagere,Karnataka,Scooter,60,4.7
+KAD134,Delivery Partner 134,Bengaluru Urban,Karnataka,Scooter,36,3.6
+KAD135,Delivery Partner 135,Bengaluru Urban,Karnataka,Scooter,15,5.0
+KAD136,Delivery Partner 136,Belagavi,Karnataka,Electric Scooter,64,3.3
+KAD137,Delivery Partner 137,Gadag,Karnataka,Scooter,6,4.0
+KAD138,Delivery Partner 138,Mangaluru,Karnataka,Bicycle,37,4.3
+KAD139,Delivery Partner 139,Hubballi-Dharwad,Karnataka,Electric Scooter,33,4.2
+KAD140,Delivery Partner 140,Vijayapura,Karnataka,Electric Scooter,6,3.9
+KAD141,Delivery Partner 141,Shivamogga,Karnataka,Bike,69,4.0
+KAD142,Delivery Partner 142,Mysuru,Karnataka,Scooter,4,3.9
+KAD143,Delivery Partner 143,Mangaluru,Karnataka,Bike,10,3.9
+KAD144,Delivery Partner 144,Bengaluru Urban,Karnataka,Electric Scooter,76,4.4
+KAD145,Delivery Partner 145,Haveri,Karnataka,Bicycle,54,4.2
+KAD146,Delivery Partner 146,Bengaluru Urban,Karnataka,Bicycle,30,3.8
+KAD147,Delivery Partner 147,Mangaluru,Karnataka,Bicycle,30,4.5
+KAD148,Delivery Partner 148,Bengaluru Urban,Karnataka,Scooter,53,4.2
+KAD149,Delivery Partner 149,Bengaluru Urban,Karnataka,Electric Scooter,29,4.4
+KAD150,Delivery Partner 150,Raichur,Karnataka,Electric Scooter,75,4.4
+KAD151,Delivery Partner 151,Bengaluru Urban,Karnataka,Bike,56,3.8
+KAD152,Delivery Partner 152,Bengaluru Urban,Karnataka,Scooter,79,3.9
+KAD153,Delivery Partner 153,Hubballi-Dharwad,Karnataka,Scooter,50,4.4
+KAD154,Delivery Partner 154,Bengaluru Urban,Karnataka,Scooter,59,4.3
+KAD155,Delivery Partner 155,Bengaluru Urban,Karnataka,Bicycle,35,4.1
+KAD156,Delivery Partner 156,Bidar,Karnataka,Bicycle,17,4.1
+KAD157,Delivery Partner 157,Raichur,Karnataka,Bike,36,4.6
+KAD158,Delivery Partner 158,Kodagu,Karnataka,Bike,60,3.9
+KAD159,Delivery Partner 159,Ramanagara,Karnataka,Electric Scooter,22,4.3
+KAD160,Delivery Partner 160,Udupi,Karnataka,Scooter,38,4.0
+KAD161,Delivery Partner 161,Bengaluru Urban,Karnataka,Scooter,82,4.0
+KAD162,Delivery Partner 162,Raichur,Karnataka,Scooter,74,4.5
+KAD163,Delivery Partner 163,Bengaluru Rural,Karnataka,Scooter,12,4.4
+KAD164,Delivery Partner 164,Bidar,Karnataka,Electric Scooter,28,4.4
+KAD165,Delivery Partner 165,Belagavi,Karnataka,Electric Scooter,60,4.6
+KAD166,Delivery Partner 166,Bengaluru Urban,Karnataka,Bike,55,4.1
+KAD167,Delivery Partner 167,Bengaluru Rural,Karnataka,Scooter,42,4.4
+KAD168,Delivery Partner 168,Vijayapura,Karnataka,Scooter,76,4.0
+KAD169,Delivery Partner 169,Uttara Kannada,Karnataka,Bike,54,4.2
+KAD170,Delivery Partner 170,Bengaluru Urban,Karnataka,Bike,61,4.0
+KAD171,Delivery Partner 171,Bengaluru Urban,Karnataka,Bike,55,4.1
+KAD172,Delivery Partner 172,Bengaluru Urban,Karnataka,Electric Scooter,62,4.3
+KAD173,Delivery Partner 173,Bidar,Karnataka,Electric Scooter,64,3.8
+KAD174,Delivery Partner 174,Bengaluru Urban,Karnataka,Bike,72,4.9
+KAD175,Delivery Partner 175,Bengaluru Urban,Karnataka,Electric Scooter,28,3.7
+KAD176,Delivery Partner 176,Koppal,Karnataka,Bicycle,38,3.6
+KAD177,Delivery Partner 177,Bengaluru Urban,Karnataka,Bike,3,4.6
+KAD178,Delivery Partner 178,Bengaluru Rural,Karnataka,Bicycle,21,4.4
+KAD179,Delivery Partner 179,Mangaluru,Karnataka,Bike,59,4.3
+KAD180,Delivery Partner 180,Bengaluru Rural,Karnataka,Scooter,52,4.4
+KAD181,Delivery Partner 181,Tumakuru,Karnataka,Bicycle,81,4.1
+KAD182,Delivery Partner 182,Chikkamagaluru,Karnataka,Bike,81,3.7
+KAD183,Delivery Partner 183,Mandya,Karnataka,Electric Scooter,43,4.1
+KAD184,Delivery Partner 184,Bengaluru Urban,Karnataka,Bike,38,3.8
+KAD185,Delivery Partner 185,Bengaluru Urban,Karnataka,Bicycle,79,4.5
+KAD186,Delivery Partner 186,Bengaluru Urban,Karnataka,Scooter,11,4.0
+KAD187,Delivery Partner 187,Ballari,Karnataka,Bicycle,8,3.8
+KAD188,Delivery Partner 188,Chitradurga,Karnataka,Bicycle,7,4.0
+KAD189,Delivery Partner 189,Hubballi-Dharwad,Karnataka,Electric Scooter,47,4.3
+KAD190,Delivery Partner 190,Shivamogga,Karnataka,Bike,47,3.9
+KAD191,Delivery Partner 191,Bengaluru Urban,Karnataka,Scooter,83,3.8
+KAD192,Delivery Partner 192,Bidar,Karnataka,Bike,72,4.2
+KAD193,Delivery Partner 193,Haveri,Karnataka,Scooter,43,4.2
+KAD194,Delivery Partner 194,Bengaluru Urban,Karnataka,Bike,84,3.9
+KAD195,Delivery Partner 195,Belagavi,Karnataka,Scooter,29,3.9
+KAD196,Delivery Partner 196,Bengaluru Urban,Karnataka,Bicycle,35,4.2
+KAD197,Delivery Partner 197,Tumakuru,Karnataka,Electric Scooter,36,3.5
+KAD198,Delivery Partner 198,Belagavi,Karnataka,Bike,48,3.5
+KAD199,Delivery Partner 199,Bengaluru Urban,Karnataka,Electric Scooter,63,3.8
+KAD200,Delivery Partner 200,Hubballi-Dharwad,Karnataka,Bike,61,4.0
+KAD201,Delivery Partner 201,Mysuru,Karnataka,Bicycle,58,4.2
+KAD202,Delivery Partner 202,Belagavi,Karnataka,Bicycle,9,4.7
+KAD203,Delivery Partner 203,Shivamogga,Karnataka,Electric Scooter,12,4.4
+KAD204,Delivery Partner 204,Bengaluru Urban,Karnataka,Electric Scooter,23,4.0
+KAD205,Delivery Partner 205,Kalaburagi,Karnataka,Bike,14,4.1
+KAD206,Delivery Partner 206,Vijayapura,Karnataka,Bicycle,15,3.7
+KAD207,Delivery Partner 207,Mangaluru,Karnataka,Electric Scooter,20,4.1
+KAD208,Delivery Partner 208,Bengaluru Urban,Karnataka,Bike,38,4.0
+KAD209,Delivery Partner 209,Kalaburagi,Karnataka,Scooter,61,4.2
+KAD210,Delivery Partner 210,Gadag,Karnataka,Electric Scooter,57,3.8
+KAD211,Delivery Partner 211,Bengaluru Urban,Karnataka,Bike,38,4.3
+KAD212,Delivery Partner 212,Mysuru,Karnataka,Bike,3,4.7
+KAD213,Delivery Partner 213,Bengaluru Urban,Karnataka,Bicycle,53,4.1
+KAD214,Delivery Partner 214,Shivamogga,Karnataka,Bicycle,84,4.3
+KAD215,Delivery Partner 215,Bengaluru Urban,Karnataka,Bicycle,63,4.4
+KAD216,Delivery Partner 216,Mangaluru,Karnataka,Electric Scooter,59,3.9
+KAD217,Delivery Partner 217,Udupi,Karnataka,Scooter,40,4.2
+KAD218,Delivery Partner 218,Tumakuru,Karnataka,Bicycle,30,4.1
+KAD219,Delivery Partner 219,Mangaluru,Karnataka,Bicycle,37,4.1
+KAD220,Delivery Partner 220,Hubballi-Dharwad,Karnataka,Scooter,46,3.8
+KAD221,Delivery Partner 221,Tumakuru,Karnataka,Electric Scooter,22,4.1
+KAD222,Delivery Partner 222,Bengaluru Urban,Karnataka,Scooter,69,4.3
+KAD223,Delivery Partner 223,Bengaluru Urban,Karnataka,Scooter,23,4.7
+KAD224,Delivery Partner 224,Chitradurga,Karnataka,Scooter,21,4.5
+KAD225,Delivery Partner 225,Bengaluru Urban,Karnataka,Bike,6,5.0
+KAD226,Delivery Partner 226,Udupi,Karnataka,Scooter,57,3.8
+KAD227,Delivery Partner 227,Mandya,Karnataka,Bicycle,24,4.4
+KAD228,Delivery Partner 228,Bengaluru Urban,Karnataka,Bike,41,4.2
+KAD229,Delivery Partner 229,Mangaluru,Karnataka,Scooter,48,5.0
+KAD230,Delivery Partner 230,Tumakuru,Karnataka,Scooter,69,3.8
+KAD231,Delivery Partner 231,Chitradurga,Karnataka,Bike,4,3.8
+KAD232,Delivery Partner 232,Yadgir,Karnataka,Electric Scooter,19,3.9
+KAD233,Delivery Partner 233,Vijayapura,Karnataka,Bicycle,20,3.3
+KAD234,Delivery Partner 234,Bengaluru Urban,Karnataka,Bicycle,83,3.9
+KAD235,Delivery Partner 235,Ballari,Karnataka,Electric Scooter,38,3.8
+KAD236,Delivery Partner 236,Mangaluru,Karnataka,Scooter,73,4.2
+KAD237,Delivery Partner 237,Hubballi-Dharwad,Karnataka,Bicycle,15,4.2
+KAD238,Delivery Partner 238,Bengaluru Urban,Karnataka,Bike,18,4.9
+KAD239,Delivery Partner 239,Bengaluru Urban,Karnataka,Bike,40,4.5
+KAD240,Delivery Partner 240,Bidar,Karnataka,Electric Scooter,80,3.9
+KAD241,Delivery Partner 241,Hubballi-Dharwad,Karnataka,Electric Scooter,46,3.7
+KAD242,Delivery Partner 242,Mysuru,Karnataka,Bicycle,8,4.3
+KAD243,Delivery Partner 243,Mangaluru,Karnataka,Scooter,75,3.6
+KAD244,Delivery Partner 244,Ramanagara,Karnataka,Scooter,36,4.8
+KAD245,Delivery Partner 245,Kalaburagi,Karnataka,Bike,11,4.6
+KAD246,Delivery Partner 246,Bengaluru Urban,Karnataka,Electric Scooter,12,3.9
+KAD247,Delivery Partner 247,Bengaluru Urban,Karnataka,Electric Scooter,25,3.4
+KAD248,Delivery Partner 248,Bengaluru Urban,Karnataka,Bicycle,78,4.6
+KAD249,Delivery Partner 249,Mandya,Karnataka,Bike,47,4.1
+KAD250,Delivery Partner 250,Shivamogga,Karnataka,Scooter,55,4.6

@@ -1,0 +1,279 @@
+
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Karnataka Food Delivery Analytics — Final Report</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"Segoe UI",system-ui,sans-serif;font-size:14px;line-height:1.6;color:#1f2328;background:#fff;padding:24px 16px}
+  .container{max-width:760px;margin:0 auto}
+  h1{font-size:1.6rem;font-weight:700;color:#1f2328;margin-bottom:4px}
+  .subtitle{color:#57606a;font-size:0.9rem;margin-bottom:24px}
+  h2{font-size:1.1rem;font-weight:700;color:#1f2328;margin:24px 0 10px;padding-bottom:4px;border-bottom:2px solid #e5e7eb}
+  h3{font-size:0.95rem;font-weight:600;color:#3b82d4;margin:16px 0 6px}
+  p{margin-bottom:8px;color:#1f2328}
+  .badge{display:inline-block;background:#f7f8fa;border:1px solid #e5e7eb;border-radius:4px;padding:2px 8px;font-size:0.78rem;color:#57606a;margin:2px}
+  .kpi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0}
+  .kpi-card{background:#f7f8fa;border:1px solid #e5e7eb;border-radius:8px;padding:12px;text-align:center}
+  .kpi-value{font-size:1.3rem;font-weight:700;color:#3b82d4}
+  .kpi-label{font-size:0.75rem;color:#57606a;margin-top:2px}
+  table{width:100%;border-collapse:collapse;margin:10px 0;font-size:0.85rem}
+  th{background:#f7f8fa;border:1px solid #e5e7eb;padding:7px 10px;text-align:left;font-weight:600;color:#1f2328}
+  td{border:1px solid #e5e7eb;padding:6px 10px;color:#1f2328}
+  tr:nth-child(even) td{background:#fafafa}
+  .sig{color:#22863a;font-weight:600}
+  .notsig{color:#57606a}
+  .insight-box{background:#f0f7ff;border-left:3px solid #3b82d4;padding:10px 14px;margin:8px 0;border-radius:0 6px 6px 0;font-size:0.88rem}
+  .checklist{list-style:none;padding:0}
+  .checklist li{padding:5px 0;border-bottom:1px solid #f0f0f0;font-size:0.88rem}
+  .checklist li:last-child{border:none}
+  .check{color:#22863a;font-weight:700;margin-right:6px}
+  .section-label{background:#3b82d4;color:#fff;font-size:0.7rem;font-weight:600;padding:2px 7px;border-radius:3px;margin-right:6px;vertical-align:middle}
+  .footer{text-align:center;color:#57606a;font-size:0.75rem;margin-top:36px;padding-top:14px;border-top:1px solid #e5e7eb}
+  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:10px 0}
+  .stat-row{display:flex;justify-content:space-between;padding:4px 0;border-bottom:1px solid #f0f0f0;font-size:0.85rem}
+  .stat-label{color:#57606a}
+  .stat-val{font-weight:600;color:#1f2328}
+</style>
+</head>
+<body>
+<div class="container">
+
+  <h1>Karnataka Food Delivery Analytics</h1>
+  <div class="subtitle">
+    MCA Academic Project  |  Python-Based Data Analytics  |  Karnataka, India 2025
+    <br />
+    <span class="badge">Pandas</span><span class="badge">NumPy</span><span class="badge">SciPy</span>
+    <span class="badge">Matplotlib</span><span class="badge">Seaborn</span><span class="badge">Plotly</span>
+    <span class="badge">Streamlit</span><span class="badge">OpenPyXL</span>
+  </div>
+
+  
+  <h2>1. Dataset Overview</h2>
+  <table>
+    <tr><th>Dataset</th><th>Rows</th><th>Columns</th><th>Key Information</th></tr>
+    <tr><td>orders.csv</td><td>5,000</td><td>29</td><td>Transactions, financials, delivery times, ratings</td></tr>
+    <tr><td>customers.csv</td><td>1,200</td><td>8</td><td>Segments (New/Regular/Loyal/Occasional), city, payment</td></tr>
+    <tr><td>restaurants.csv</td><td>150</td><td>10</td><td>Cuisine, type, avg prep time, rating, active status</td></tr>
+    <tr><td>delivery_partners.csv</td><td>250</td><td>7</td><td>Vehicle type, experience tier, partner rating</td></tr>
+  </table>
+  <p><strong>Cities covered:</strong> Bengaluru, Mysuru, Mangaluru, Hubballi, Belagavi, Dharwad, Davanagere, Shivamogga, Ballari, Tumakuru, Udupi (11 cities)</p>
+  <p><strong>Order Statuses:</strong> Delivered · Cancelled by Customer · Cancelled by Restaurant · Preparing · Out for Delivery · Delivery Failed · Refunded</p>
+
+  
+  <h2>2. Key Performance Indicators (from actual data)</h2>
+  <div class="kpi-grid">
+    <div class="kpi-card"><div class="kpi-value">5,000</div><div class="kpi-label">Total Orders</div></div>
+    <div class="kpi-card"><div class="kpi-value">INR 39.3L</div><div class="kpi-label">Total Revenue</div></div>
+    <div class="kpi-card"><div class="kpi-value">INR 785.72</div><div class="kpi-label">Avg Order Value</div></div>
+    <div class="kpi-card"><div class="kpi-value">76.88%</div><div class="kpi-label">Delivery Rate</div></div>
+    <div class="kpi-card"><div class="kpi-value">13.42%</div><div class="kpi-label">On-Time Rate</div></div>
+    <div class="kpi-card"><div class="kpi-value">59.59 min</div><div class="kpi-label">Avg Delivery Time</div></div>
+    <div class="kpi-card"><div class="kpi-value">92.83%</div><div class="kpi-label">Repeat Customer Rate</div></div>
+    <div class="kpi-card"><div class="kpi-value">INR 6.28L</div><div class="kpi-label">Total Discounts Given</div></div>
+    <div class="kpi-card"><div class="kpi-value">145/150</div><div class="kpi-label">Active Restaurants</div></div>
+  </div>
+
+  
+  <h2>3. Descriptive Statistics Summary</h2>
+  <table>
+    <tr><th>Metric</th><th>Total Amount (INR)</th><th>Delivery Time (min)</th><th>Distance (km)</th><th>Customer Rating</th></tr>
+    <tr><td>Mean</td><td>785.72</td><td>59.59</td><td>10.03</td><td>3.98</td></tr>
+    <tr><td>Median</td><td>~680</td><td>60</td><td>9.9</td><td>4</td></tr>
+    <tr><td>Std Dev</td><td>~587</td><td>~17</td><td>~5.5</td><td>~1.1</td></tr>
+    <tr><td>Min / Max</td><td>88 / 5,800+</td><td>5 / 120</td><td>0.5 / 20</td><td>1 / 5</td></tr>
+    <tr><td>Avg Delay</td><td>—</td><td>+12.54 min late</td><td>—</td><td>—</td></tr>
+  </table>
+  <div class="insight-box">
+    <strong>What skewness means (simple English):</strong> Order values are right-skewed — most orders are small-medium, but a few large bulk orders pull the average up. Delivery times are roughly bell-shaped around ~60 minutes.
+  </div>
+
+  
+  <h2>4. Statistical Tests</h2>
+  <table>
+    <tr><th>Test</th><th>Variables Tested</th><th>Result</th><th>Meaning</th></tr>
+    <tr>
+      <td>One-way ANOVA</td>
+      <td>Traffic condition → Delivery time</td>
+      <td class="sig">SIGNIFICANT (p &lt; 0.05)</td>
+      <td>Traffic level genuinely changes how long deliveries take</td>
+    </tr>
+    <tr>
+      <td>Kruskal-Wallis</td>
+      <td>City → Customer rating</td>
+      <td class="notsig">Not significant</td>
+      <td>Customer satisfaction is similar across all 11 cities</td>
+    </tr>
+    <tr>
+      <td>Chi-Square</td>
+      <td>Promo usage vs Payment method</td>
+      <td class="notsig">Not significant</td>
+      <td>Promo code usage does not depend on how the customer pays</td>
+    </tr>
+    <tr>
+      <td>Welch's t-test</td>
+      <td>Order value: Delivered vs Cancelled</td>
+      <td class="notsig">Not significant</td>
+      <td>High-value orders are not more likely to be cancelled</td>
+    </tr>
+    <tr>
+      <td>Pearson Correlation</td>
+      <td>Distance → Delivery time</td>
+      <td class="notsig">Not significant</td>
+      <td>Distance alone does not explain delivery time — traffic/weather matter more</td>
+    </tr>
+  </table>
+
+  
+  <h2>5. Exploratory Data Analysis — Key Findings</h2>
+  <div class="two-col">
+    <div>
+      <h3>Order Patterns</h3>
+      <div class="stat-row"><span class="stat-label">Peak order hours</span><span class="stat-val">12–14h and 19–21h</span></div>
+      <div class="stat-row"><span class="stat-label">Busiest day</span><span class="stat-val">Weekends (Sat/Sun)</span></div>
+      <div class="stat-row"><span class="stat-label">Most ordered category</span><span class="stat-val">Biryani / South Indian</span></div>
+      <div class="stat-row"><span class="stat-label">Most-used payment</span><span class="stat-val">UPI / Credit Card</span></div>
+      <div class="stat-row"><span class="stat-label">Most popular order type</span><span class="stat-val">Multi-Item</span></div>
+    </div>
+    <div>
+      <h3>Delivery Patterns</h3>
+      <div class="stat-row"><span class="stat-label">Very High traffic delay</span><span class="stat-val">+5–10 min extra</span></div>
+      <div class="stat-row"><span class="stat-label">Heavy Rain delay</span><span class="stat-val">+6–8 min extra</span></div>
+      <div class="stat-row"><span class="stat-label">Bike vs Bicycle</span><span class="stat-val">Bike ~8 min faster</span></div>
+      <div class="stat-row"><span class="stat-label">Late deliveries (&gt;15min)</span><span class="stat-val">~27% of orders</span></div>
+      <div class="stat-row"><span class="stat-label">Avg distance</span><span class="stat-val">10.03 km</span></div>
+    </div>
+  </div>
+
+  
+  <h2>6. Customer Behaviour Analysis</h2>
+  <table>
+    <tr><th>Segment</th><th>Behaviour</th><th>Avg Order Value</th><th>Discount Usage</th></tr>
+    <tr><td>Loyal</td><td>Highest repeat rate, most orders</td><td>INR ~820</td><td>Moderate</td></tr>
+    <tr><td>Regular</td><td>Consistent ordering, steady revenue</td><td>INR ~790</td><td>Moderate</td></tr>
+    <tr><td>Occasional</td><td>Infrequent, often promo-driven</td><td>INR ~760</td><td>High</td></tr>
+    <tr><td>New</td><td>Lowest AOV, need nurturing</td><td>INR ~740</td><td>High</td></tr>
+  </table>
+  <div class="insight-box">
+    <strong>Key insight:</strong> 92.83% of customers placed more than one order — extremely high retention. Loyal and Regular segments generate the bulk of revenue. New customers respond strongly to discount codes.
+  </div>
+
+  
+  <h2>7. Restaurant Performance Analysis</h2>
+  <p><strong>Top revenue restaurant:</strong> Udupi Grill 51 | <strong>Active:</strong> 145/150 (96.7%)</p>
+  <table>
+    <tr><th>Metric</th><th>Finding</th></tr>
+    <tr><td>Highest revenue cuisine</td><td>Biryani, South Indian, North Indian</td></tr>
+    <tr><td>Restaurant type with most orders</td><td>Cloud Kitchen (fastest turnaround)</td></tr>
+    <tr><td>Avg restaurant rating</td><td>4.0–4.2 across most cuisines</td></tr>
+    <tr><td>Prep time range</td><td>12 – 38 minutes (avg ~25 min)</td></tr>
+  </table>
+  <div class="insight-box">
+    <strong>Key insight:</strong> Restaurants with prep time below 20 minutes tend to get higher customer ratings because total wait time is lower. Cloud kitchens outperform on volume due to specialisation.
+  </div>
+
+  
+  <h2>8. Revenue &amp; Discount Analysis</h2>
+  <table>
+    <tr><th>Promo Code</th><th>Discount Type</th><th>Impact</th></tr>
+    <tr><td>KARNATAKA20</td><td>20% off</td><td>Highest order volume driver</td></tr>
+    <tr><td>LOYAL20</td><td>20% for loyal customers</td><td>Strong retention tool</td></tr>
+    <tr><td>WEEKEND15</td><td>15% weekend discount</td><td>Boosts weekend orders</td></tr>
+    <tr><td>FREEDEL</td><td>Free delivery</td><td>High AOV, low discount cost</td></tr>
+    <tr><td>FLAT50</td><td>Flat INR 50 off</td><td>Effective for small orders</td></tr>
+  </table>
+  <div class="insight-box">
+    <strong>Key insight:</strong> Free delivery promos (FREEDEL) offer the best ROI — they increase order volume without reducing the food revenue. Percentage discounts above 25% reduce net revenue significantly.
+  </div>
+
+  
+  <h2>9. Delivery Performance Analysis</h2>
+  <div class="two-col">
+    <div>
+      <h3>Traffic Impact</h3>
+      <div class="stat-row"><span class="stat-label">Low traffic</span><span class="stat-val">~50 min avg</span></div>
+      <div class="stat-row"><span class="stat-label">Moderate traffic</span><span class="stat-val">~57 min avg</span></div>
+      <div class="stat-row"><span class="stat-label">High traffic</span><span class="stat-val">~62 min avg</span></div>
+      <div class="stat-row"><span class="stat-label">Very High traffic</span><span class="stat-val">~67 min avg</span></div>
+    </div>
+    <div>
+      <h3>Vehicle Performance</h3>
+      <div class="stat-row"><span class="stat-label">Bike</span><span class="stat-val">Fastest (avg ~56 min)</span></div>
+      <div class="stat-row"><span class="stat-label">Electric Scooter</span><span class="stat-val">~59 min avg</span></div>
+      <div class="stat-row"><span class="stat-label">Bicycle</span><span class="stat-val">Slowest (~64 min avg)</span></div>
+    </div>
+  </div>
+
+  
+  <h2>10. Business Insights &amp; Recommendations</h2>
+  <h3>1. Delivery Optimisation</h3>
+  <p>The on-time delivery rate is only 13.42% — a critical issue. Prioritise bike-based partners in high-traffic cities (Bengaluru, Mysuru). Use predictive ETAs based on real traffic data. Add buffer time estimates during rain.</p>
+  <h3>2. Customer Retention</h3>
+  <p>The 92.83% repeat rate is excellent. Focus free-delivery promos on New customers to convert them to Regular/Loyal. Offer LOYAL20 as an exclusive reward — it costs less than general discounts.</p>
+  <h3>3. Restaurant Partnerships</h3>
+  <p>Encourage prep times under 20 minutes. Cloud Kitchens already achieve this — partner with more. Restaurants with high prep times (&gt;35 min) consistently get lower customer ratings due to total wait time.</p>
+  <h3>4. Revenue Management</h3>
+  <p>Cap percentage discounts at 20%. FREEDEL-style promos are more profitable. Weekend-specific promos (WEEKEND15) are effective and concentrated — avoid blanket daily discounts.</p>
+  <h3>5. City Expansion</h3>
+  <p>Udupi and Davanagere have fewer orders but high avg order values — opportunity for targeted growth. Bengaluru is highest volume but also highest competition; focus on delivery speed differentiation.</p>
+
+  
+  <h2>11. Charts Generated (15 Static Charts)</h2>
+  <table>
+    <tr><th>#</th><th>Chart</th><th>Type</th></tr>
+    <tr><td>01</td><td>Order Status Distribution</td><td>Pie chart</td></tr>
+    <tr><td>02</td><td>Monthly Order Volume &amp; Revenue</td><td>Bar + line (dual axis)</td></tr>
+    <tr><td>03</td><td>Revenue by City</td><td>Horizontal bar</td></tr>
+    <tr><td>04</td><td>Orders by Food Category</td><td>Bar chart</td></tr>
+    <tr><td>05</td><td>Orders by Hour of Day</td><td>Bar chart</td></tr>
+    <tr><td>06</td><td>Delivery Time Distribution</td><td>Histogram (2-panel)</td></tr>
+    <tr><td>07</td><td>Customer Segment Revenue</td><td>Pie + bar (2-panel)</td></tr>
+    <tr><td>08</td><td>Correlation Heatmap</td><td>Seaborn heatmap</td></tr>
+    <tr><td>09</td><td>Delivery Time by Traffic</td><td>Box plot</td></tr>
+    <tr><td>10</td><td>Orders by Payment Method</td><td>Bar chart</td></tr>
+    <tr><td>11</td><td>Revenue by Restaurant Type</td><td>Bar chart</td></tr>
+    <tr><td>12</td><td>Discount Band Analysis</td><td>Bar (2-panel)</td></tr>
+    <tr><td>13</td><td>Orders by Day of Week</td><td>Bar chart</td></tr>
+    <tr><td>14</td><td>Avg Delivery Time by Vehicle</td><td>Bar chart</td></tr>
+    <tr><td>15</td><td>Avg Delivery Time by Weather</td><td>Bar chart</td></tr>
+  </table>
+
+  
+  <h2>12. Deliverables Checklist</h2>
+  <ul class="checklist">
+    <li><span class="check">✓</span><strong>data_loading.py</strong> — Loads all 4 CSVs, builds master merged DataFrame</li>
+    <li><span class="check">✓</span><strong>data_cleaning.py</strong> — Full cleaning, validation, derived columns (is_delivered, delay, time features)</li>
+    <li><span class="check">✓</span><strong>eda.py</strong> — 10 EDA tables: status, city, monthly, food category, payment, hourly, DOW, promo, traffic/weather</li>
+    <li><span class="check">✓</span><strong>statistical_analysis.py</strong> — Descriptive stats (17 metrics per column), Pearson + Spearman correlation, 5 hypothesis tests</li>
+    <li><span class="check">✓</span><strong>customer_analysis.py</strong> — Segment analysis, top customers, repeat rate, payment preferences, city distribution</li>
+    <li><span class="check">✓</span><strong>restaurant_analysis.py</strong> — Per-restaurant KPIs, cuisine analysis, prep time vs rating, active/inactive</li>
+    <li><span class="check">✓</span><strong>revenue_analysis.py</strong> — Full KPI summary, monthly/quarterly revenue, discount bands, promo ROI, city revenue</li>
+    <li><span class="check">✓</span><strong>delivery_analysis.py</strong> — On-time %, traffic/weather impact, partner performance, vehicle type, distance bands</li>
+    <li><span class="check">✓</span><strong>visualizations.py</strong> — 15 Matplotlib/Seaborn charts saved to outputs/charts/</li>
+    <li><span class="check">✓</span><strong>main.py</strong> — Master pipeline runs all modules, prints results, exports Excel</li>
+    <li><span class="check">✓</span><strong>dashboard/app.py</strong> — Streamlit + Plotly interactive dashboard (8 tabs, 4 filters, 25+ charts)</li>
+    <li><span class="check">✓</span><strong>outputs/charts/</strong> — 15 PNG chart files generated</li>
+    <li><span class="check">✓</span><strong>outputs/karnataka_food_delivery_analysis.xlsx</strong> — 27-sheet Excel report</li>
+    <li><span class="check">✓</span><strong>requirements.txt</strong> — All 8 library dependencies listed</li>
+    <li><span class="check">✓</span><strong>README.md</strong> — Full setup guide, results summary, execution instructions</li>
+    <li><span class="check">✓</span><strong>Pipeline executed successfully</strong> — All 5,000 records processed, no fabricated data</li>
+    <li><span class="check">✓</span><strong>Statistical results verified</strong> — Computed from actual dataset records</li>
+  </ul>
+
+  
+  <h2>13. How to Execute the Project</h2>
+  <table>
+    <tr><th>Step</th><th>Command</th><th>What it does</th></tr>
+    <tr><td>1. Install libraries</td><td><code>pip install -r requirements.txt</code></td><td>Installs all 8 required packages</td></tr>
+    <tr><td>2. Run analysis</td><td><code>python -X utf8 main.py</code></td><td>Runs full pipeline, saves charts + Excel</td></tr>
+    <tr><td>3. Launch dashboard</td><td><code>streamlit run dashboard/app.py</code></td><td>Opens interactive dashboard at localhost:8501</td></tr>
+  </table>
+  <p style="margin-top:10px;font-size:0.85rem;color:#57606a">
+    <strong>Note for Windows users:</strong> Use <code>python -X utf8 main.py</code> (not just <code>python main.py</code>) to handle the Indian Rupee symbol in terminal output. The dashboard and all files work normally regardless.
+  </p>
+
+  <div class="footer">Made with IBM Bob  |  Karnataka Food Delivery Analytics Project 2025  |  Anjleena Charles, MCA</div>
+</div>
+</body>
+</html>

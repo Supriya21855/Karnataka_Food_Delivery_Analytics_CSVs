@@ -1,0 +1,1201 @@
+customer_id,customer_name,city,state,area,signup_date,customer_segment,preferred_payment
+KAC0001,Customer 0001,Mangaluru,Karnataka,Deralakatte,2025-11-24,Regular,UPI
+KAC0002,Customer 0002,Hubballi-Dharwad,Karnataka,Keshwapur,2025-08-24,Loyal,Net Banking
+KAC0003,Customer 0003,Ramanagara,Karnataka,Magadi,2024-09-13,Occasional,Debit Card
+KAC0004,Customer 0004,Mysuru,Karnataka,Nazarbad,2026-05-23,Occasional,UPI
+KAC0005,Customer 0005,Chikkaballapura,Karnataka,Sidlaghatta,2025-08-08,Loyal,Wallet
+KAC0006,Customer 0006,Bengaluru Urban,Karnataka,Marathahalli,2024-10-29,New,Net Banking
+KAC0007,Customer 0007,Raichur,Karnataka,Deosugur,2024-01-09,New,Wallet
+KAC0008,Customer 0008,Bengaluru Rural,Karnataka,Hoskote,2026-03-05,Regular,Wallet
+KAC0009,Customer 0009,Bengaluru Urban,Karnataka,Rajajinagar,2025-10-13,Regular,Wallet
+KAC0010,Customer 0010,Hubballi-Dharwad,Karnataka,Vidyanagar,2026-02-12,Regular,Net Banking
+KAC0011,Customer 0011,Bengaluru Urban,Karnataka,Hebbal,2024-11-12,Occasional,UPI
+KAC0012,Customer 0012,Udupi,Karnataka,Kunjibettu,2026-01-19,Regular,UPI
+KAC0013,Customer 0013,Tumakuru,Karnataka,SS Puram,2026-02-04,Occasional,Credit Card
+KAC0014,Customer 0014,Davanagere,Karnataka,Shamanur Road,2026-03-16,Loyal,Wallet
+KAC0015,Customer 0015,Bengaluru Urban,Karnataka,Whitefield,2026-04-30,Regular,Debit Card
+KAC0016,Customer 0016,Bengaluru Urban,Karnataka,Koramangala,2026-02-03,Loyal,UPI
+KAC0017,Customer 0017,Bengaluru Urban,Karnataka,Banashankari,2024-05-24,Regular,Net Banking
+KAC0018,Customer 0018,Mysuru,Karnataka,Vijayanagar,2026-05-16,Loyal,UPI
+KAC0019,Customer 0019,Tumakuru,Karnataka,Ashok Nagar,2024-09-27,New,Cash
+KAC0020,Customer 0020,Ramanagara,Karnataka,Bidadi,2026-02-05,Loyal,Wallet
+KAC0021,Customer 0021,Ballari,Karnataka,Gandhi Nagar,2025-01-15,New,Net Banking
+KAC0022,Customer 0022,Hubballi-Dharwad,Karnataka,Navanagar,2024-01-26,Loyal,Wallet
+KAC0023,Customer 0023,Gadag,Karnataka,Nargund,2024-03-05,Occasional,Net Banking
+KAC0024,Customer 0024,Vijayapura,Karnataka,Shivbasav Nagar,2025-02-22,New,Credit Card
+KAC0025,Customer 0025,Chamarajanagar,Karnataka,Kollegal,2024-11-07,Occasional,UPI
+KAC0026,Customer 0026,Belagavi,Karnataka,Vadgaon,2025-07-04,Regular,Cash
+KAC0027,Customer 0027,Bengaluru Urban,Karnataka,Rajajinagar,2025-11-17,Occasional,Wallet
+KAC0028,Customer 0028,Bengaluru Urban,Karnataka,Jayanagar,2025-11-01,New,Cash
+KAC0029,Customer 0029,Vijayapura,Karnataka,Shivbasav Nagar,2024-10-13,New,Net Banking
+KAC0030,Customer 0030,Bengaluru Urban,Karnataka,Rajajinagar,2025-03-30,Occasional,Credit Card
+KAC0031,Customer 0031,Mysuru,Karnataka,Hebbal,2025-12-03,Loyal,Wallet
+KAC0032,Customer 0032,Tumakuru,Karnataka,SS Puram,2024-03-03,Occasional,Debit Card
+KAC0033,Customer 0033,Tumakuru,Karnataka,Kyathsandra,2026-05-18,Occasional,UPI
+KAC0034,Customer 0034,Shivamogga,Karnataka,Gandhi Nagar,2025-10-19,New,UPI
+KAC0035,Customer 0035,Bengaluru Urban,Karnataka,Indiranagar,2024-05-08,Regular,UPI
+KAC0036,Customer 0036,Mangaluru,Karnataka,Urwa,2025-08-23,Regular,Credit Card
+KAC0037,Customer 0037,Davanagere,Karnataka,Avaragere,2026-03-18,New,Debit Card
+KAC0038,Customer 0038,Haveri,Karnataka,Ranebennur,2025-07-07,Loyal,Credit Card
+KAC0039,Customer 0039,Vijayapura,Karnataka,Shivbasav Nagar,2024-05-14,New,Debit Card
+KAC0040,Customer 0040,Mandya,Karnataka,Pandavapura,2024-11-27,New,Credit Card
+KAC0041,Customer 0041,Kalaburagi,Karnataka,Super Market Area,2024-05-09,Occasional,Wallet
+KAC0042,Customer 0042,Shivamogga,Karnataka,Gandhi Nagar,2025-05-02,Occasional,Debit Card
+KAC0043,Customer 0043,Bengaluru Urban,Karnataka,Marathahalli,2024-04-21,Occasional,Wallet
+KAC0044,Customer 0044,Ballari,Karnataka,Gandhinagar,2024-02-14,Loyal,Cash
+KAC0045,Customer 0045,Davanagere,Karnataka,P.J. Extension,2024-03-03,Occasional,Cash
+KAC0046,Customer 0046,Shivamogga,Karnataka,Shettihalli Road,2024-04-20,Occasional,Net Banking
+KAC0047,Customer 0047,Belagavi,Karnataka,Tilakwadi,2024-03-23,Loyal,Wallet
+KAC0048,Customer 0048,Belagavi,Karnataka,Tilakwadi,2024-05-09,Loyal,Wallet
+KAC0049,Customer 0049,Mysuru,Karnataka,Nazarbad,2025-07-15,Loyal,Cash
+KAC0050,Customer 0050,Belagavi,Karnataka,Camp Area,2024-10-28,Occasional,Wallet
+KAC0051,Customer 0051,Bengaluru Urban,Karnataka,HSR Layout,2024-04-11,New,Net Banking
+KAC0052,Customer 0052,Bidar,Karnataka,Ambedkar Nagar,2026-01-08,Regular,Cash
+KAC0053,Customer 0053,Bengaluru Urban,Karnataka,Malleshwaram,2025-02-27,Loyal,Cash
+KAC0054,Customer 0054,Bengaluru Urban,Karnataka,HSR Layout,2026-01-17,New,Debit Card
+KAC0055,Customer 0055,Hubballi-Dharwad,Karnataka,Tarihal,2025-11-12,Loyal,Debit Card
+KAC0056,Customer 0056,Ballari,Karnataka,Civil Station,2024-03-09,New,UPI
+KAC0057,Customer 0057,Hubballi-Dharwad,Karnataka,Malmaddi,2024-04-08,Loyal,Credit Card
+KAC0058,Customer 0058,Bengaluru Urban,Karnataka,Yeshwanthpur,2025-08-23,Loyal,Net Banking
+KAC0059,Customer 0059,Tumakuru,Karnataka,Siddhartha Layout,2024-12-28,Occasional,Net Banking
+KAC0060,Customer 0060,Mysuru,Karnataka,Nazarbad,2025-09-06,Loyal,Debit Card
+KAC0061,Customer 0061,Chamarajanagar,Karnataka,Yelandur,2024-06-07,Occasional,Credit Card
+KAC0062,Customer 0062,Mandya,Karnataka,Malavalli,2026-05-15,Loyal,UPI
+KAC0063,Customer 0063,Belagavi,Karnataka,Vadgaon,2024-08-19,Occasional,Wallet
+KAC0064,Customer 0064,Mysuru,Karnataka,Jayalakshmipuram,2025-11-22,New,Wallet
+KAC0065,Customer 0065,Vijayapura,Karnataka,Azad Nagar,2024-09-30,New,Credit Card
+KAC0066,Customer 0066,Bengaluru Urban,Karnataka,BTM Layout,2026-02-19,Loyal,Debit Card
+KAC0067,Customer 0067,Hubballi-Dharwad,Karnataka,Gokul Road,2024-07-04,Regular,Wallet
+KAC0068,Customer 0068,Mysuru,Karnataka,Nazarbad,2024-03-12,Regular,Net Banking
+KAC0069,Customer 0069,Mandya,Karnataka,Maddur,2024-04-03,Regular,Cash
+KAC0070,Customer 0070,Bengaluru Urban,Karnataka,Whitefield,2024-12-15,Regular,Debit Card
+KAC0071,Customer 0071,Tumakuru,Karnataka,Ashok Nagar,2024-11-28,New,UPI
+KAC0072,Customer 0072,Kalaburagi,Karnataka,Kapnoor,2026-02-11,New,Net Banking
+KAC0073,Customer 0073,Belagavi,Karnataka,Tilakwadi,2025-03-29,Occasional,Cash
+KAC0074,Customer 0074,Bengaluru Urban,Karnataka,Marathahalli,2025-02-28,Loyal,Credit Card
+KAC0075,Customer 0075,Dharwad,Karnataka,Saptapur,2024-12-19,Occasional,UPI
+KAC0076,Customer 0076,Belagavi,Karnataka,Shahapur,2025-11-25,Occasional,Wallet
+KAC0077,Customer 0077,Davanagere,Karnataka,P.J. Extension,2024-02-16,Regular,Cash
+KAC0078,Customer 0078,Bengaluru Urban,Karnataka,Hebbal,2024-01-08,Regular,Debit Card
+KAC0079,Customer 0079,Belagavi,Karnataka,Camp Area,2026-02-21,Loyal,Debit Card
+KAC0080,Customer 0080,Hubballi-Dharwad,Karnataka,Gokul Road,2024-01-08,Occasional,Net Banking
+KAC0081,Customer 0081,Bengaluru Urban,Karnataka,Whitefield,2024-05-12,Occasional,Wallet
+KAC0082,Customer 0082,Bengaluru Urban,Karnataka,Yeshwanthpur,2025-07-26,Loyal,UPI
+KAC0083,Customer 0083,Bengaluru Rural,Karnataka,Nelamangala,2024-02-13,Occasional,UPI
+KAC0084,Customer 0084,Bengaluru Urban,Karnataka,Koramangala,2026-06-01,Loyal,Wallet
+KAC0085,Customer 0085,Bengaluru Urban,Karnataka,Electronic City,2025-02-18,Occasional,Debit Card
+KAC0086,Customer 0086,Belagavi,Karnataka,Shahapur,2024-01-22,Loyal,Credit Card
+KAC0087,Customer 0087,Kalaburagi,Karnataka,Ashok Nagar,2026-05-01,Loyal,UPI
+KAC0088,Customer 0088,Bengaluru Urban,Karnataka,Koramangala,2024-09-06,Occasional,Wallet
+KAC0089,Customer 0089,Shivamogga,Karnataka,Sagar Road,2024-03-21,Occasional,Debit Card
+KAC0090,Customer 0090,Bengaluru Urban,Karnataka,Bellandur,2024-12-07,Regular,UPI
+KAC0091,Customer 0091,Bengaluru Urban,Karnataka,Electronic City,2024-04-26,Regular,Debit Card
+KAC0092,Customer 0092,Bengaluru Urban,Karnataka,Yeshwanthpur,2026-04-18,Regular,Credit Card
+KAC0093,Customer 0093,Bengaluru Rural,Karnataka,Devanahalli,2024-09-19,Regular,Credit Card
+KAC0094,Customer 0094,Bengaluru Urban,Karnataka,Rajajinagar,2026-02-17,New,Credit Card
+KAC0095,Customer 0095,Bengaluru Urban,Karnataka,Bellandur,2025-04-20,Occasional,Net Banking
+KAC0096,Customer 0096,Hubballi-Dharwad,Karnataka,Tarihal,2025-10-12,Loyal,Net Banking
+KAC0097,Customer 0097,Bengaluru Rural,Karnataka,Nelamangala,2025-03-26,New,Cash
+KAC0098,Customer 0098,Bengaluru Urban,Karnataka,BTM Layout,2024-11-06,Loyal,Wallet
+KAC0099,Customer 0099,Hubballi-Dharwad,Karnataka,Malmaddi,2025-06-03,New,Debit Card
+KAC0100,Customer 0100,Bengaluru Urban,Karnataka,Yeshwanthpur,2024-02-08,New,Debit Card
+KAC0101,Customer 0101,Hubballi-Dharwad,Karnataka,Keshwapur,2025-10-22,New,Wallet
+KAC0102,Customer 0102,Shivamogga,Karnataka,Durgigudi,2025-01-28,Occasional,Wallet
+KAC0103,Customer 0103,Shivamogga,Karnataka,Vinoba Nagar,2024-02-12,Occasional,Wallet
+KAC0104,Customer 0104,Mysuru,Karnataka,Chamundi Hill Road,2024-11-25,Occasional,Wallet
+KAC0105,Customer 0105,Mysuru,Karnataka,Nazarbad,2025-04-06,New,Debit Card
+KAC0106,Customer 0106,Bengaluru Urban,Karnataka,Electronic City,2024-02-10,Regular,Net Banking
+KAC0107,Customer 0107,Mangaluru,Karnataka,Urwa,2025-06-20,Regular,Debit Card
+KAC0108,Customer 0108,Bengaluru Urban,Karnataka,Whitefield,2025-01-31,Occasional,Debit Card
+KAC0109,Customer 0109,Kalaburagi,Karnataka,Kapnoor,2024-02-23,Loyal,UPI
+KAC0110,Customer 0110,Haveri,Karnataka,Shiggaon,2025-07-25,Occasional,Debit Card
+KAC0111,Customer 0111,Dharwad,Karnataka,Kalyan Nagar,2026-05-22,Regular,Debit Card
+KAC0112,Customer 0112,Chikkaballapura,Karnataka,Gauribidanur,2024-12-24,Loyal,Net Banking
+KAC0113,Customer 0113,Shivamogga,Karnataka,Gandhi Nagar,2024-05-12,New,Debit Card
+KAC0114,Customer 0114,Udupi,Karnataka,Indrali,2025-10-20,Loyal,Credit Card
+KAC0115,Customer 0115,Mysuru,Karnataka,Hebbal,2026-04-28,New,Net Banking
+KAC0116,Customer 0116,Davanagere,Karnataka,Shamanur Road,2025-06-04,Loyal,UPI
+KAC0117,Customer 0117,Hubballi-Dharwad,Karnataka,Vidyanagar,2024-07-03,Regular,Debit Card
+KAC0118,Customer 0118,Belagavi,Karnataka,Camp Area,2024-08-19,Regular,Credit Card
+KAC0119,Customer 0119,Kalaburagi,Karnataka,Ashok Nagar,2026-05-14,New,Wallet
+KAC0120,Customer 0120,Mysuru,Karnataka,Jayalakshmipuram,2025-06-23,New,Net Banking
+KAC0121,Customer 0121,Mysuru,Karnataka,Nazarbad,2024-05-14,Occasional,Credit Card
+KAC0122,Customer 0122,Mandya,Karnataka,Pandavapura,2026-05-01,Regular,Net Banking
+KAC0123,Customer 0123,Bengaluru Urban,Karnataka,Electronic City,2025-02-24,Loyal,Net Banking
+KAC0124,Customer 0124,Belagavi,Karnataka,Camp Area,2025-09-17,Loyal,Net Banking
+KAC0125,Customer 0125,Kodagu,Karnataka,Somwarpet,2025-06-30,Regular,Debit Card
+KAC0126,Customer 0126,Davanagere,Karnataka,Vidyanagar,2025-01-11,Occasional,Cash
+KAC0127,Customer 0127,Tumakuru,Karnataka,Siddhartha Layout,2025-05-29,Occasional,Credit Card
+KAC0128,Customer 0128,Bengaluru Urban,Karnataka,Hebbal,2024-05-21,Loyal,UPI
+KAC0129,Customer 0129,Mysuru,Karnataka,Kuvempunagar,2026-06-14,Loyal,Wallet
+KAC0130,Customer 0130,Ramanagara,Karnataka,Magadi,2024-10-18,New,Credit Card
+KAC0131,Customer 0131,Tumakuru,Karnataka,SS Puram,2025-06-09,Regular,Cash
+KAC0132,Customer 0132,Belagavi,Karnataka,Tilakwadi,2026-04-16,Occasional,Debit Card
+KAC0133,Customer 0133,Bengaluru Urban,Karnataka,Banashankari,2024-02-24,Occasional,Wallet
+KAC0134,Customer 0134,Bengaluru Urban,Karnataka,Electronic City,2025-01-30,New,Debit Card
+KAC0135,Customer 0135,Haveri,Karnataka,Ranebennur,2024-11-22,New,Net Banking
+KAC0136,Customer 0136,Mangaluru,Karnataka,Urwa,2026-03-21,Regular,Credit Card
+KAC0137,Customer 0137,Shivamogga,Karnataka,Shettihalli Road,2026-04-29,Occasional,Net Banking
+KAC0138,Customer 0138,Bengaluru Urban,Karnataka,Bellandur,2025-04-04,New,UPI
+KAC0139,Customer 0139,Udupi,Karnataka,Indrali,2024-08-08,Regular,Wallet
+KAC0140,Customer 0140,Chamarajanagar,Karnataka,Kollegal,2025-03-09,New,Debit Card
+KAC0141,Customer 0141,Shivamogga,Karnataka,Vinoba Nagar,2024-05-04,New,Credit Card
+KAC0142,Customer 0142,Bengaluru Urban,Karnataka,Banashankari,2026-03-23,Occasional,UPI
+KAC0143,Customer 0143,Shivamogga,Karnataka,Durgigudi,2025-09-03,New,Net Banking
+KAC0144,Customer 0144,Kalaburagi,Karnataka,Sedam Road,2024-09-04,Regular,Debit Card
+KAC0145,Customer 0145,Mangaluru,Karnataka,Bejai,2025-09-21,Loyal,Credit Card
+KAC0146,Customer 0146,Kolar,Karnataka,Srinivaspur,2024-07-10,New,Wallet
+KAC0147,Customer 0147,Davanagere,Karnataka,P.J. Extension,2025-06-22,New,Cash
+KAC0148,Customer 0148,Hassan,Karnataka,Arsikere,2025-10-12,Occasional,Debit Card
+KAC0149,Customer 0149,Davanagere,Karnataka,MCC B Block,2024-01-17,Loyal,UPI
+KAC0150,Customer 0150,Bengaluru Urban,Karnataka,Bellandur,2026-01-20,New,Wallet
+KAC0151,Customer 0151,Mysuru,Karnataka,Hebbal,2024-02-15,Loyal,Wallet
+KAC0152,Customer 0152,Bengaluru Urban,Karnataka,Malleshwaram,2024-06-28,Occasional,Net Banking
+KAC0153,Customer 0153,Chikkamagaluru,Karnataka,Tarikere,2024-07-05,Regular,UPI
+KAC0154,Customer 0154,Kalaburagi,Karnataka,Kapnoor,2024-10-27,Regular,UPI
+KAC0155,Customer 0155,Ballari,Karnataka,Camp Area,2024-11-19,Loyal,Wallet
+KAC0156,Customer 0156,Mysuru,Karnataka,Kuvempunagar,2025-04-29,Loyal,UPI
+KAC0157,Customer 0157,Bengaluru Urban,Karnataka,BTM Layout,2024-10-19,Loyal,UPI
+KAC0158,Customer 0158,Kalaburagi,Karnataka,Super Market Area,2024-10-06,New,Debit Card
+KAC0159,Customer 0159,Hubballi-Dharwad,Karnataka,Navanagar,2026-01-31,Occasional,Cash
+KAC0160,Customer 0160,Bengaluru Urban,Karnataka,Bellandur,2025-05-23,Occasional,Debit Card
+KAC0161,Customer 0161,Davanagere,Karnataka,Vidyanagar,2026-03-31,New,Net Banking
+KAC0162,Customer 0162,Bengaluru Urban,Karnataka,Electronic City,2025-03-16,Regular,Wallet
+KAC0163,Customer 0163,Mysuru,Karnataka,Hebbal,2024-04-15,New,Debit Card
+KAC0164,Customer 0164,Hubballi-Dharwad,Karnataka,Vidyanagar,2024-11-09,Occasional,Wallet
+KAC0165,Customer 0165,Bengaluru Urban,Karnataka,Indiranagar,2025-12-07,Occasional,Debit Card
+KAC0166,Customer 0166,Uttara Kannada,Karnataka,Sirsi,2026-01-14,Loyal,Wallet
+KAC0167,Customer 0167,Bengaluru Urban,Karnataka,Rajajinagar,2025-10-16,New,UPI
+KAC0168,Customer 0168,Bengaluru Urban,Karnataka,Hebbal,2025-02-19,Loyal,Wallet
+KAC0169,Customer 0169,Bengaluru Urban,Karnataka,Hebbal,2024-02-01,Regular,Wallet
+KAC0170,Customer 0170,Kalaburagi,Karnataka,Super Market Area,2024-02-05,Regular,UPI
+KAC0171,Customer 0171,Hubballi-Dharwad,Karnataka,Tarihal,2025-01-10,Loyal,Cash
+KAC0172,Customer 0172,Tumakuru,Karnataka,SS Puram,2025-09-11,Regular,Net Banking
+KAC0173,Customer 0173,Bengaluru Urban,Karnataka,HSR Layout,2025-01-15,Occasional,UPI
+KAC0174,Customer 0174,Bengaluru Urban,Karnataka,Banashankari,2025-06-26,Loyal,Cash
+KAC0175,Customer 0175,Hubballi-Dharwad,Karnataka,Tarihal,2024-10-12,Regular,UPI
+KAC0176,Customer 0176,Bagalkot,Karnataka,Navanagar,2024-07-09,Occasional,Wallet
+KAC0177,Customer 0177,Chitradurga,Karnataka,Molakalmuru,2024-04-30,Loyal,Debit Card
+KAC0178,Customer 0178,Bengaluru Urban,Karnataka,Marathahalli,2025-09-18,Loyal,Net Banking
+KAC0179,Customer 0179,Tumakuru,Karnataka,SS Puram,2024-05-05,Regular,UPI
+KAC0180,Customer 0180,Kodagu,Karnataka,Kushalnagar,2025-12-31,Occasional,UPI
+KAC0181,Customer 0181,Mangaluru,Karnataka,Hampankatta,2025-11-14,Loyal,Net Banking
+KAC0182,Customer 0182,Bagalkot,Karnataka,Jamkhandi Road,2024-11-03,Regular,Net Banking
+KAC0183,Customer 0183,Bengaluru Urban,Karnataka,Malleshwaram,2026-03-23,Loyal,Wallet
+KAC0184,Customer 0184,Chamarajanagar,Karnataka,Kollegal,2024-07-24,Regular,Credit Card
+KAC0185,Customer 0185,Kalaburagi,Karnataka,Ashok Nagar,2025-01-04,Loyal,Cash
+KAC0186,Customer 0186,Yadgir,Karnataka,Shorapur,2025-09-18,New,UPI
+KAC0187,Customer 0187,Ballari,Karnataka,Gandhinagar,2026-01-04,Occasional,Wallet
+KAC0188,Customer 0188,Mangaluru,Karnataka,Falnir,2026-04-23,New,Credit Card
+KAC0189,Customer 0189,Chamarajanagar,Karnataka,Kollegal,2024-03-16,Occasional,Cash
+KAC0190,Customer 0190,Bengaluru Urban,Karnataka,Indiranagar,2024-12-18,Regular,Wallet
+KAC0191,Customer 0191,Mysuru,Karnataka,Vijayanagar,2024-07-05,Regular,Cash
+KAC0192,Customer 0192,Udupi,Karnataka,Kunjibettu,2026-05-01,New,Wallet
+KAC0193,Customer 0193,Kalaburagi,Karnataka,Ashok Nagar,2024-06-17,Regular,Debit Card
+KAC0194,Customer 0194,Mandya,Karnataka,Pandavapura,2025-06-15,Loyal,UPI
+KAC0195,Customer 0195,Bengaluru Urban,Karnataka,Hebbal,2025-10-12,Loyal,Credit Card
+KAC0196,Customer 0196,Bidar,Karnataka,Udgir Road,2025-09-21,New,Wallet
+KAC0197,Customer 0197,Vijayapura,Karnataka,Mahaveer Nagar,2025-08-29,Regular,Credit Card
+KAC0198,Customer 0198,Bengaluru Urban,Karnataka,Malleshwaram,2026-01-07,Loyal,Wallet
+KAC0199,Customer 0199,Mangaluru,Karnataka,Urwa,2024-03-24,New,Net Banking
+KAC0200,Customer 0200,Mysuru,Karnataka,Saraswathipuram,2025-10-28,Regular,Wallet
+KAC0201,Customer 0201,Mysuru,Karnataka,Kuvempunagar,2025-10-16,New,Cash
+KAC0202,Customer 0202,Uttara Kannada,Karnataka,Honnavar,2024-10-23,Loyal,Cash
+KAC0203,Customer 0203,Davanagere,Karnataka,Shamanur Road,2025-02-19,Loyal,Cash
+KAC0204,Customer 0204,Vijayapura,Karnataka,Devapur,2024-06-10,Occasional,Cash
+KAC0205,Customer 0205,Dharwad,Karnataka,Vidyanagar,2024-07-27,Loyal,Wallet
+KAC0206,Customer 0206,Mangaluru,Karnataka,Falnir,2026-06-01,Loyal,Net Banking
+KAC0207,Customer 0207,Bidar,Karnataka,Udgir Road,2024-05-13,Loyal,Wallet
+KAC0208,Customer 0208,Hubballi-Dharwad,Karnataka,Deshpande Nagar,2024-11-22,Regular,Cash
+KAC0209,Customer 0209,Chikkaballapura,Karnataka,Sidlaghatta,2025-04-05,Regular,Credit Card
+KAC0210,Customer 0210,Bengaluru Urban,Karnataka,Indiranagar,2024-10-24,Occasional,Wallet
+KAC0211,Customer 0211,Yadgir,Karnataka,Gurmatkal,2026-06-05,Regular,Debit Card
+KAC0212,Customer 0212,Bengaluru Urban,Karnataka,Koramangala,2024-11-16,Regular,Credit Card
+KAC0213,Customer 0213,Mysuru,Karnataka,Nazarbad,2025-04-23,Occasional,Debit Card
+KAC0214,Customer 0214,Kalaburagi,Karnataka,Kapnoor,2024-04-02,Occasional,Wallet
+KAC0215,Customer 0215,Mangaluru,Karnataka,Bejai,2024-08-08,Loyal,UPI
+KAC0216,Customer 0216,Shivamogga,Karnataka,Shettihalli Road,2025-05-21,Occasional,Debit Card
+KAC0217,Customer 0217,Hubballi-Dharwad,Karnataka,Vidyanagar,2026-05-17,New,Cash
+KAC0218,Customer 0218,Kalaburagi,Karnataka,Super Market Area,2026-01-14,Loyal,Cash
+KAC0219,Customer 0219,Bengaluru Urban,Karnataka,Electronic City,2025-02-14,New,Wallet
+KAC0220,Customer 0220,Bengaluru Urban,Karnataka,Bellandur,2025-01-06,Loyal,UPI
+KAC0221,Customer 0221,Mysuru,Karnataka,Hebbal,2025-04-06,Loyal,Wallet
+KAC0222,Customer 0222,Hubballi-Dharwad,Karnataka,Vidyanagar,2024-05-01,Regular,UPI
+KAC0223,Customer 0223,Bengaluru Urban,Karnataka,Jayanagar,2026-03-24,Loyal,Wallet
+KAC0224,Customer 0224,Mangaluru,Karnataka,Attavar,2024-07-22,Occasional,Wallet
+KAC0225,Customer 0225,Mangaluru,Karnataka,Bejai,2024-02-09,Regular,Net Banking
+KAC0226,Customer 0226,Bengaluru Urban,Karnataka,Jayanagar,2025-06-15,Occasional,Credit Card
+KAC0227,Customer 0227,Shivamogga,Karnataka,Gandhi Nagar,2024-05-23,Loyal,Wallet
+KAC0228,Customer 0228,Chitradurga,Karnataka,Hiriyur,2025-02-06,Loyal,Wallet
+KAC0229,Customer 0229,Bengaluru Urban,Karnataka,Marathahalli,2026-04-28,Occasional,Net Banking
+KAC0230,Customer 0230,Shivamogga,Karnataka,Vinoba Nagar,2025-05-01,New,Debit Card
+KAC0231,Customer 0231,Ballari,Karnataka,Gandhinagar,2024-04-22,Occasional,Wallet
+KAC0232,Customer 0232,Mangaluru,Karnataka,Kankanady,2026-06-12,New,Wallet
+KAC0233,Customer 0233,Udupi,Karnataka,Indrali,2025-11-02,Regular,Net Banking
+KAC0234,Customer 0234,Mangaluru,Karnataka,Urwa,2025-05-06,Regular,Wallet
+KAC0235,Customer 0235,Belagavi,Karnataka,Hindwadi,2025-09-26,Occasional,Credit Card
+KAC0236,Customer 0236,Bengaluru Urban,Karnataka,JP Nagar,2024-02-02,New,Credit Card
+KAC0237,Customer 0237,Udupi,Karnataka,Ajjarakad,2024-11-17,Occasional,Credit Card
+KAC0238,Customer 0238,Ballari,Karnataka,Camp Area,2024-07-27,Occasional,Wallet
+KAC0239,Customer 0239,Bengaluru Urban,Karnataka,Jayanagar,2026-06-12,New,Net Banking
+KAC0240,Customer 0240,Mangaluru,Karnataka,Kankanady,2025-07-28,Loyal,Net Banking
+KAC0241,Customer 0241,Dharwad,Karnataka,Vidyanagar,2025-01-20,Loyal,Credit Card
+KAC0242,Customer 0242,Hubballi-Dharwad,Karnataka,Tarihal,2024-12-16,Loyal,Net Banking
+KAC0243,Customer 0243,Belagavi,Karnataka,Vadgaon,2026-04-02,Loyal,Wallet
+KAC0244,Customer 0244,Chikkamagaluru,Karnataka,Tarikere,2024-09-09,Loyal,Wallet
+KAC0245,Customer 0245,Vijayapura,Karnataka,Managuli,2024-10-31,Loyal,Net Banking
+KAC0246,Customer 0246,Shivamogga,Karnataka,Shettihalli Road,2025-12-22,Occasional,Debit Card
+KAC0247,Customer 0247,Bidar,Karnataka,Naubad,2025-07-27,Loyal,Debit Card
+KAC0248,Customer 0248,Chikkaballapura,Karnataka,Gauribidanur,2025-02-08,Loyal,Credit Card
+KAC0249,Customer 0249,Hubballi-Dharwad,Karnataka,Vidyanagar,2024-10-21,New,Debit Card
+KAC0250,Customer 0250,Hubballi-Dharwad,Karnataka,Vidyanagar,2024-09-19,Occasional,Credit Card
+KAC0251,Customer 0251,Mangaluru,Karnataka,Hampankatta,2024-10-04,Loyal,Credit Card
+KAC0252,Customer 0252,Haveri,Karnataka,Shiggaon,2024-09-05,New,Net Banking
+KAC0253,Customer 0253,Udupi,Karnataka,Manipal,2025-10-15,Regular,UPI
+KAC0254,Customer 0254,Bengaluru Urban,Karnataka,HSR Layout,2024-12-04,Occasional,UPI
+KAC0255,Customer 0255,Chikkaballapura,Karnataka,Sidlaghatta,2024-01-06,Regular,Cash
+KAC0256,Customer 0256,Belagavi,Karnataka,Vadgaon,2025-05-03,Regular,Debit Card
+KAC0257,Customer 0257,Bengaluru Urban,Karnataka,Bellandur,2025-10-23,New,UPI
+KAC0258,Customer 0258,Tumakuru,Karnataka,Kyathsandra,2024-08-25,New,Credit Card
+KAC0259,Customer 0259,Mangaluru,Karnataka,Urwa,2024-02-07,Occasional,Cash
+KAC0260,Customer 0260,Kolar,Karnataka,Srinivaspur,2026-06-16,New,UPI
+KAC0261,Customer 0261,Bengaluru Urban,Karnataka,Bellandur,2025-09-09,New,Debit Card
+KAC0262,Customer 0262,Bagalkot,Karnataka,Jamkhandi Road,2025-10-18,Occasional,Credit Card
+KAC0263,Customer 0263,Tumakuru,Karnataka,Siddhartha Layout,2024-10-06,Regular,UPI
+KAC0264,Customer 0264,Bengaluru Urban,Karnataka,Whitefield,2026-01-18,Occasional,Net Banking
+KAC0265,Customer 0265,Dharwad,Karnataka,Saptapur,2024-07-09,New,Net Banking
+KAC0266,Customer 0266,Belagavi,Karnataka,Hindwadi,2025-08-04,Regular,Credit Card
+KAC0267,Customer 0267,Mysuru,Karnataka,Jayalakshmipuram,2025-02-19,Occasional,Wallet
+KAC0268,Customer 0268,Hubballi-Dharwad,Karnataka,Keshwapur,2025-02-14,New,Credit Card
+KAC0269,Customer 0269,Ramanagara,Karnataka,Bidadi,2024-11-27,Regular,UPI
+KAC0270,Customer 0270,Mysuru,Karnataka,Jayalakshmipuram,2024-08-29,Occasional,Debit Card
+KAC0271,Customer 0271,Bengaluru Urban,Karnataka,Indiranagar,2025-08-19,New,Debit Card
+KAC0272,Customer 0272,Bengaluru Urban,Karnataka,Whitefield,2025-12-10,Regular,UPI
+KAC0273,Customer 0273,Mysuru,Karnataka,Nazarbad,2025-04-21,Loyal,Credit Card
+KAC0274,Customer 0274,Raichur,Karnataka,Gandhi Nagar,2025-05-29,Loyal,Net Banking
+KAC0275,Customer 0275,Hubballi-Dharwad,Karnataka,Malmaddi,2025-01-11,Regular,Credit Card
+KAC0276,Customer 0276,Bengaluru Urban,Karnataka,Rajajinagar,2024-06-05,Occasional,Net Banking
+KAC0277,Customer 0277,Bengaluru Urban,Karnataka,Bellandur,2025-03-01,Occasional,Wallet
+KAC0278,Customer 0278,Mysuru,Karnataka,Hebbal,2026-02-19,Regular,Net Banking
+KAC0279,Customer 0279,Chamarajanagar,Karnataka,Gundlupet,2025-06-22,Occasional,Wallet
+KAC0280,Customer 0280,Mysuru,Karnataka,Nazarbad,2025-07-31,New,UPI
+KAC0281,Customer 0281,Uttara Kannada,Karnataka,Karwar,2024-07-26,Regular,Credit Card
+KAC0282,Customer 0282,Belagavi,Karnataka,Camp Area,2025-03-28,New,Net Banking
+KAC0283,Customer 0283,Bengaluru Urban,Karnataka,Banashankari,2025-08-20,Occasional,UPI
+KAC0284,Customer 0284,Hassan,Karnataka,Belur,2026-04-08,New,Cash
+KAC0285,Customer 0285,Hubballi-Dharwad,Karnataka,Navanagar,2025-04-12,New,Wallet
+KAC0286,Customer 0286,Udupi,Karnataka,Kunjibettu,2026-04-06,Loyal,Net Banking
+KAC0287,Customer 0287,Uttara Kannada,Karnataka,Sirsi,2024-09-17,New,Net Banking
+KAC0288,Customer 0288,Bengaluru Urban,Karnataka,JP Nagar,2024-03-15,New,Cash
+KAC0289,Customer 0289,Bengaluru Urban,Karnataka,Yeshwanthpur,2024-03-06,New,UPI
+KAC0290,Customer 0290,Vijayapura,Karnataka,Devapur,2024-10-20,Occasional,Credit Card
+KAC0291,Customer 0291,Mysuru,Karnataka,Saraswathipuram,2025-01-18,Occasional,Cash
+KAC0292,Customer 0292,Bengaluru Urban,Karnataka,Electronic City,2024-03-23,Regular,Net Banking
+KAC0293,Customer 0293,Bengaluru Urban,Karnataka,Whitefield,2024-07-01,Occasional,Wallet
+KAC0294,Customer 0294,Bengaluru Urban,Karnataka,Banashankari,2026-05-04,New,UPI
+KAC0295,Customer 0295,Raichur,Karnataka,Station Road,2025-11-20,Occasional,Wallet
+KAC0296,Customer 0296,Bengaluru Urban,Karnataka,Indiranagar,2024-09-10,Occasional,Debit Card
+KAC0297,Customer 0297,Hubballi-Dharwad,Karnataka,Navanagar,2024-07-12,New,UPI
+KAC0298,Customer 0298,Shivamogga,Karnataka,Shettihalli Road,2025-09-21,New,Credit Card
+KAC0299,Customer 0299,Hubballi-Dharwad,Karnataka,Vidyanagar,2024-04-13,New,Cash
+KAC0300,Customer 0300,Bengaluru Urban,Karnataka,Bellandur,2025-12-21,New,Credit Card
+KAC0301,Customer 0301,Raichur,Karnataka,Station Road,2025-03-25,Regular,Wallet
+KAC0302,Customer 0302,Bengaluru Urban,Karnataka,Electronic City,2024-05-23,Loyal,Credit Card
+KAC0303,Customer 0303,Kalaburagi,Karnataka,Sedam Road,2025-08-14,Loyal,Credit Card
+KAC0304,Customer 0304,Hassan,Karnataka,Channarayapatna,2025-11-07,Regular,Cash
+KAC0305,Customer 0305,Hubballi-Dharwad,Karnataka,Navanagar,2024-03-03,Regular,Net Banking
+KAC0306,Customer 0306,Tumakuru,Karnataka,Siddhartha Layout,2025-07-23,Occasional,UPI
+KAC0307,Customer 0307,Hubballi-Dharwad,Karnataka,Tarihal,2025-11-18,Occasional,Wallet
+KAC0308,Customer 0308,Mangaluru,Karnataka,Attavar,2025-03-02,Occasional,Credit Card
+KAC0309,Customer 0309,Chitradurga,Karnataka,Molakalmuru,2024-07-07,Occasional,Credit Card
+KAC0310,Customer 0310,Hassan,Karnataka,Sakaleshpur,2026-05-28,Regular,Cash
+KAC0311,Customer 0311,Mysuru,Karnataka,Hebbal,2025-02-26,Occasional,Wallet
+KAC0312,Customer 0312,Davanagere,Karnataka,Avaragere,2025-02-01,Regular,Debit Card
+KAC0313,Customer 0313,Mandya,Karnataka,Pandavapura,2025-10-24,New,Cash
+KAC0314,Customer 0314,Haveri,Karnataka,Savanur,2025-07-02,Regular,UPI
+KAC0315,Customer 0315,Belagavi,Karnataka,Shahapur,2025-11-20,New,UPI
+KAC0316,Customer 0316,Hubballi-Dharwad,Karnataka,Gokul Road,2026-01-11,Regular,Cash
+KAC0317,Customer 0317,Bengaluru Urban,Karnataka,Koramangala,2024-11-06,New,Credit Card
+KAC0318,Customer 0318,Gadag,Karnataka,Nargund,2024-04-30,Occasional,Credit Card
+KAC0319,Customer 0319,Bengaluru Urban,Karnataka,HSR Layout,2024-07-28,Occasional,Credit Card
+KAC0320,Customer 0320,Shivamogga,Karnataka,Sagar Road,2026-03-05,Loyal,Cash
+KAC0321,Customer 0321,Mysuru,Karnataka,Nazarbad,2025-10-26,Loyal,Debit Card
+KAC0322,Customer 0322,Bengaluru Urban,Karnataka,JP Nagar,2025-06-09,Occasional,Cash
+KAC0323,Customer 0323,Mangaluru,Karnataka,Hampankatta,2026-02-18,Loyal,Credit Card
+KAC0324,Customer 0324,Koppal,Karnataka,Kushtagi,2025-02-27,New,Wallet
+KAC0325,Customer 0325,Bengaluru Urban,Karnataka,Malleshwaram,2024-05-29,New,Debit Card
+KAC0326,Customer 0326,Shivamogga,Karnataka,Durgigudi,2025-08-16,Occasional,Debit Card
+KAC0327,Customer 0327,Bengaluru Urban,Karnataka,Whitefield,2024-12-03,Regular,Cash
+KAC0328,Customer 0328,Bengaluru Urban,Karnataka,Banashankari,2025-05-26,Loyal,Debit Card
+KAC0329,Customer 0329,Hubballi-Dharwad,Karnataka,Tarihal,2025-10-19,Occasional,Cash
+KAC0330,Customer 0330,Belagavi,Karnataka,Camp Area,2024-06-22,Regular,Net Banking
+KAC0331,Customer 0331,Bengaluru Urban,Karnataka,Bellandur,2024-07-07,New,Wallet
+KAC0332,Customer 0332,Mysuru,Karnataka,Kuvempunagar,2026-04-17,New,UPI
+KAC0333,Customer 0333,Bengaluru Urban,Karnataka,BTM Layout,2026-05-12,Regular,UPI
+KAC0334,Customer 0334,Mysuru,Karnataka,Kuvempunagar,2024-08-11,Occasional,Debit Card
+KAC0335,Customer 0335,Haveri,Karnataka,Savanur,2025-10-15,Occasional,Net Banking
+KAC0336,Customer 0336,Yadgir,Karnataka,Shahpur,2024-01-07,Occasional,UPI
+KAC0337,Customer 0337,Mysuru,Karnataka,Kuvempunagar,2026-01-09,Loyal,Wallet
+KAC0338,Customer 0338,Shivamogga,Karnataka,Shettihalli Road,2025-05-29,Occasional,Credit Card
+KAC0339,Customer 0339,Chikkamagaluru,Karnataka,Mudigere,2025-06-20,Regular,Credit Card
+KAC0340,Customer 0340,Bengaluru Urban,Karnataka,Whitefield,2025-06-23,Loyal,Debit Card
+KAC0341,Customer 0341,Bagalkot,Karnataka,Jamkhandi Road,2024-03-21,Loyal,Cash
+KAC0342,Customer 0342,Yadgir,Karnataka,Gurmatkal,2024-09-06,Regular,Debit Card
+KAC0343,Customer 0343,Bengaluru Urban,Karnataka,Indiranagar,2025-10-31,New,UPI
+KAC0344,Customer 0344,Bengaluru Urban,Karnataka,Malleshwaram,2025-01-21,Occasional,UPI
+KAC0345,Customer 0345,Haveri,Karnataka,Savanur,2025-12-20,Regular,UPI
+KAC0346,Customer 0346,Tumakuru,Karnataka,Ashok Nagar,2025-10-22,Loyal,Wallet
+KAC0347,Customer 0347,Bengaluru Urban,Karnataka,Bellandur,2024-08-23,Regular,Net Banking
+KAC0348,Customer 0348,Bengaluru Urban,Karnataka,Hebbal,2024-10-04,New,UPI
+KAC0349,Customer 0349,Hubballi-Dharwad,Karnataka,Gokul Road,2025-07-10,New,Credit Card
+KAC0350,Customer 0350,Udupi,Karnataka,Manipal,2024-07-31,Regular,Net Banking
+KAC0351,Customer 0351,Vijayapura,Karnataka,Managuli,2024-11-02,Regular,Wallet
+KAC0352,Customer 0352,Koppal,Karnataka,Yelburga,2026-05-04,Occasional,Net Banking
+KAC0353,Customer 0353,Mysuru,Karnataka,Vijayanagar,2025-01-28,Regular,Net Banking
+KAC0354,Customer 0354,Tumakuru,Karnataka,SS Puram,2024-02-24,New,Cash
+KAC0355,Customer 0355,Tumakuru,Karnataka,Siddhartha Layout,2024-12-14,Occasional,Debit Card
+KAC0356,Customer 0356,Mangaluru,Karnataka,Kadri,2024-10-06,Occasional,Cash
+KAC0357,Customer 0357,Bengaluru Urban,Karnataka,Malleshwaram,2025-07-20,Occasional,Cash
+KAC0358,Customer 0358,Dharwad,Karnataka,Kalyan Nagar,2024-03-28,Loyal,Credit Card
+KAC0359,Customer 0359,Ramanagara,Karnataka,Magadi,2024-10-01,Regular,Cash
+KAC0360,Customer 0360,Belagavi,Karnataka,Shahapur,2026-01-27,Occasional,Debit Card
+KAC0361,Customer 0361,Shivamogga,Karnataka,Shettihalli Road,2024-04-03,New,Debit Card
+KAC0362,Customer 0362,Bengaluru Urban,Karnataka,HSR Layout,2026-02-18,Loyal,UPI
+KAC0363,Customer 0363,Tumakuru,Karnataka,SS Puram,2024-07-10,Occasional,Cash
+KAC0364,Customer 0364,Udupi,Karnataka,Indrali,2025-06-08,Occasional,UPI
+KAC0365,Customer 0365,Belagavi,Karnataka,Camp Area,2024-12-28,New,Wallet
+KAC0366,Customer 0366,Koppal,Karnataka,Yelburga,2026-06-03,Occasional,UPI
+KAC0367,Customer 0367,Davanagere,Karnataka,Avaragere,2025-02-01,New,Net Banking
+KAC0368,Customer 0368,Mangaluru,Karnataka,Deralakatte,2025-08-08,Regular,Net Banking
+KAC0369,Customer 0369,Raichur,Karnataka,Station Road,2024-05-22,Loyal,Debit Card
+KAC0370,Customer 0370,Bengaluru Urban,Karnataka,Electronic City,2024-05-29,New,Credit Card
+KAC0371,Customer 0371,Mangaluru,Karnataka,Hampankatta,2025-03-07,Loyal,Cash
+KAC0372,Customer 0372,Mysuru,Karnataka,Jayalakshmipuram,2024-09-14,Regular,Net Banking
+KAC0373,Customer 0373,Hubballi-Dharwad,Karnataka,Malmaddi,2025-08-31,Regular,Cash
+KAC0374,Customer 0374,Raichur,Karnataka,Deosugur,2024-11-07,New,Cash
+KAC0375,Customer 0375,Belagavi,Karnataka,Hindwadi,2025-01-24,Loyal,Cash
+KAC0376,Customer 0376,Bidar,Karnataka,Ambedkar Nagar,2026-04-15,Regular,Debit Card
+KAC0377,Customer 0377,Shivamogga,Karnataka,Shettihalli Road,2025-12-12,Regular,Cash
+KAC0378,Customer 0378,Mysuru,Karnataka,Hebbal,2025-02-11,Loyal,Debit Card
+KAC0379,Customer 0379,Bidar,Karnataka,Udgir Road,2025-08-12,Regular,Debit Card
+KAC0380,Customer 0380,Bengaluru Urban,Karnataka,Marathahalli,2026-04-16,Occasional,Debit Card
+KAC0381,Customer 0381,Bengaluru Urban,Karnataka,Electronic City,2025-08-29,Regular,Net Banking
+KAC0382,Customer 0382,Belagavi,Karnataka,Udyambag,2026-01-14,Occasional,Net Banking
+KAC0383,Customer 0383,Bengaluru Urban,Karnataka,Koramangala,2026-03-27,Loyal,Net Banking
+KAC0384,Customer 0384,Bengaluru Urban,Karnataka,Banashankari,2025-11-20,Occasional,Credit Card
+KAC0385,Customer 0385,Davanagere,Karnataka,Vidyanagar,2024-09-04,Loyal,Net Banking
+KAC0386,Customer 0386,Belagavi,Karnataka,Udyambag,2026-03-19,Occasional,UPI
+KAC0387,Customer 0387,Hubballi-Dharwad,Karnataka,Tarihal,2025-05-05,Occasional,Wallet
+KAC0388,Customer 0388,Haveri,Karnataka,Byadagi,2025-03-04,New,Debit Card
+KAC0389,Customer 0389,Shivamogga,Karnataka,Shettihalli Road,2025-10-15,New,UPI
+KAC0390,Customer 0390,Chikkaballapura,Karnataka,Gauribidanur,2025-11-11,Loyal,Credit Card
+KAC0391,Customer 0391,Bengaluru Urban,Karnataka,BTM Layout,2024-02-15,Occasional,Debit Card
+KAC0392,Customer 0392,Tumakuru,Karnataka,Ashok Nagar,2024-01-11,New,Debit Card
+KAC0393,Customer 0393,Chikkaballapura,Karnataka,Gauribidanur,2026-02-03,Regular,Cash
+KAC0394,Customer 0394,Shivamogga,Karnataka,Shettihalli Road,2025-04-19,Regular,Debit Card
+KAC0395,Customer 0395,Vijayapura,Karnataka,Mahaveer Nagar,2024-04-17,Loyal,Cash
+KAC0396,Customer 0396,Mangaluru,Karnataka,Kankanady,2026-05-01,Regular,Debit Card
+KAC0397,Customer 0397,Bengaluru Urban,Karnataka,JP Nagar,2025-04-11,Regular,Wallet
+KAC0398,Customer 0398,Hubballi-Dharwad,Karnataka,Tarihal,2025-05-02,New,Cash
+KAC0399,Customer 0399,Mangaluru,Karnataka,Deralakatte,2024-03-09,Loyal,UPI
+KAC0400,Customer 0400,Chikkaballapura,Karnataka,Chintamani,2026-05-19,Loyal,Net Banking
+KAC0401,Customer 0401,Bengaluru Urban,Karnataka,Koramangala,2026-01-28,Regular,Wallet
+KAC0402,Customer 0402,Haveri,Karnataka,Byadagi,2024-12-04,Occasional,Cash
+KAC0403,Customer 0403,Gadag,Karnataka,Ron,2025-10-06,Regular,Credit Card
+KAC0404,Customer 0404,Bengaluru Urban,Karnataka,HSR Layout,2025-03-18,Occasional,UPI
+KAC0405,Customer 0405,Mysuru,Karnataka,Vijayanagar,2025-04-05,Occasional,Cash
+KAC0406,Customer 0406,Hassan,Karnataka,Arsikere,2024-08-07,Regular,Debit Card
+KAC0407,Customer 0407,Haveri,Karnataka,Savanur,2026-03-29,Regular,Debit Card
+KAC0408,Customer 0408,Hubballi-Dharwad,Karnataka,Gokul Road,2025-04-13,New,Debit Card
+KAC0409,Customer 0409,Mysuru,Karnataka,Vijayanagar,2025-06-24,Loyal,Wallet
+KAC0410,Customer 0410,Belagavi,Karnataka,Vadgaon,2025-02-05,New,Debit Card
+KAC0411,Customer 0411,Udupi,Karnataka,Malpe,2025-09-24,Regular,Net Banking
+KAC0412,Customer 0412,Bengaluru Urban,Karnataka,Hebbal,2025-08-27,New,Net Banking
+KAC0413,Customer 0413,Vijayapura,Karnataka,Azad Nagar,2024-04-30,Regular,Debit Card
+KAC0414,Customer 0414,Bengaluru Urban,Karnataka,Marathahalli,2025-01-17,Regular,Wallet
+KAC0415,Customer 0415,Bengaluru Urban,Karnataka,BTM Layout,2025-09-02,Regular,Wallet
+KAC0416,Customer 0416,Mangaluru,Karnataka,Deralakatte,2024-07-09,Occasional,Net Banking
+KAC0417,Customer 0417,Mangaluru,Karnataka,Kadri,2025-10-22,Regular,Wallet
+KAC0418,Customer 0418,Mysuru,Karnataka,Vijayanagar,2024-10-22,Regular,Credit Card
+KAC0419,Customer 0419,Belagavi,Karnataka,Vadgaon,2025-09-26,New,Debit Card
+KAC0420,Customer 0420,Mysuru,Karnataka,Saraswathipuram,2024-05-19,Regular,Cash
+KAC0421,Customer 0421,Bengaluru Urban,Karnataka,Indiranagar,2025-10-30,Occasional,Cash
+KAC0422,Customer 0422,Mysuru,Karnataka,Nazarbad,2025-03-01,Occasional,Cash
+KAC0423,Customer 0423,Dharwad,Karnataka,Kalyan Nagar,2025-08-01,New,Credit Card
+KAC0424,Customer 0424,Mangaluru,Karnataka,Attavar,2024-10-08,Regular,Wallet
+KAC0425,Customer 0425,Hubballi-Dharwad,Karnataka,Malmaddi,2026-03-10,Occasional,Wallet
+KAC0426,Customer 0426,Shivamogga,Karnataka,Durgigudi,2025-06-07,New,Wallet
+KAC0427,Customer 0427,Uttara Kannada,Karnataka,Sirsi,2026-03-04,Loyal,Wallet
+KAC0428,Customer 0428,Bengaluru Urban,Karnataka,Marathahalli,2025-03-27,Regular,Cash
+KAC0429,Customer 0429,Udupi,Karnataka,Ajjarakad,2024-10-31,New,Cash
+KAC0430,Customer 0430,Vijayapura,Karnataka,Azad Nagar,2026-06-01,New,Cash
+KAC0431,Customer 0431,Shivamogga,Karnataka,Shettihalli Road,2024-08-02,Loyal,Net Banking
+KAC0432,Customer 0432,Bengaluru Urban,Karnataka,Banashankari,2025-03-14,Regular,Wallet
+KAC0433,Customer 0433,Ballari,Karnataka,Brucepet,2026-04-13,Regular,UPI
+KAC0434,Customer 0434,Bengaluru Urban,Karnataka,Hebbal,2025-06-29,Loyal,Wallet
+KAC0435,Customer 0435,Shivamogga,Karnataka,Durgigudi,2024-11-27,Loyal,Debit Card
+KAC0436,Customer 0436,Vijayapura,Karnataka,Devapur,2026-05-28,New,Credit Card
+KAC0437,Customer 0437,Bengaluru Urban,Karnataka,Bellandur,2024-10-10,Regular,Net Banking
+KAC0438,Customer 0438,Bengaluru Rural,Karnataka,Doddaballapur,2024-05-29,Loyal,Credit Card
+KAC0439,Customer 0439,Bengaluru Urban,Karnataka,Hebbal,2025-05-16,Regular,Wallet
+KAC0440,Customer 0440,Bengaluru Rural,Karnataka,Hoskote,2025-10-04,Occasional,Cash
+KAC0441,Customer 0441,Hubballi-Dharwad,Karnataka,Navanagar,2025-10-10,New,Cash
+KAC0442,Customer 0442,Bengaluru Urban,Karnataka,Malleshwaram,2024-10-11,Loyal,Cash
+KAC0443,Customer 0443,Bengaluru Urban,Karnataka,Malleshwaram,2025-08-18,New,Net Banking
+KAC0444,Customer 0444,Gadag,Karnataka,Nargund,2025-10-12,Loyal,UPI
+KAC0445,Customer 0445,Bengaluru Urban,Karnataka,BTM Layout,2024-08-11,Occasional,Credit Card
+KAC0446,Customer 0446,Bengaluru Urban,Karnataka,Rajajinagar,2024-11-26,Loyal,Debit Card
+KAC0447,Customer 0447,Mysuru,Karnataka,Kuvempunagar,2024-05-13,Occasional,Debit Card
+KAC0448,Customer 0448,Davanagere,Karnataka,Avaragere,2024-02-17,New,Net Banking
+KAC0449,Customer 0449,Tumakuru,Karnataka,SS Puram,2024-05-07,Regular,Cash
+KAC0450,Customer 0450,Bengaluru Urban,Karnataka,Hebbal,2025-03-14,Regular,Net Banking
+KAC0451,Customer 0451,Mysuru,Karnataka,Jayalakshmipuram,2024-06-11,Loyal,UPI
+KAC0452,Customer 0452,Bengaluru Urban,Karnataka,BTM Layout,2024-09-13,New,Debit Card
+KAC0453,Customer 0453,Bengaluru Urban,Karnataka,Whitefield,2024-06-18,New,Cash
+KAC0454,Customer 0454,Mangaluru,Karnataka,Urwa,2026-01-13,Regular,Cash
+KAC0455,Customer 0455,Udupi,Karnataka,Kunjibettu,2025-12-21,New,UPI
+KAC0456,Customer 0456,Bengaluru Urban,Karnataka,Hebbal,2024-03-20,Regular,Wallet
+KAC0457,Customer 0457,Mangaluru,Karnataka,Attavar,2025-11-27,Occasional,UPI
+KAC0458,Customer 0458,Mangaluru,Karnataka,Urwa,2024-12-17,New,Cash
+KAC0459,Customer 0459,Dharwad,Karnataka,Saptapur,2024-03-13,Regular,Cash
+KAC0460,Customer 0460,Gadag,Karnataka,Shirhatti,2024-04-15,Loyal,Debit Card
+KAC0461,Customer 0461,Bidar,Karnataka,Naubad,2025-01-26,Regular,Net Banking
+KAC0462,Customer 0462,Bengaluru Urban,Karnataka,Electronic City,2024-03-11,New,Wallet
+KAC0463,Customer 0463,Bengaluru Urban,Karnataka,Yeshwanthpur,2025-03-26,Loyal,Net Banking
+KAC0464,Customer 0464,Mysuru,Karnataka,Nazarbad,2026-02-05,Regular,Cash
+KAC0465,Customer 0465,Bengaluru Urban,Karnataka,Malleshwaram,2025-03-29,Regular,UPI
+KAC0466,Customer 0466,Belagavi,Karnataka,Tilakwadi,2026-02-09,New,Wallet
+KAC0467,Customer 0467,Raichur,Karnataka,Station Road,2025-03-15,Loyal,Credit Card
+KAC0468,Customer 0468,Ramanagara,Karnataka,Bidadi,2025-10-22,New,Credit Card
+KAC0469,Customer 0469,Bengaluru Rural,Karnataka,Nelamangala,2025-09-06,Loyal,Net Banking
+KAC0470,Customer 0470,Mangaluru,Karnataka,Bejai,2026-06-15,Loyal,Credit Card
+KAC0471,Customer 0471,Udupi,Karnataka,Ajjarakad,2025-06-05,Regular,Net Banking
+KAC0472,Customer 0472,Mysuru,Karnataka,Nazarbad,2025-10-23,New,Credit Card
+KAC0473,Customer 0473,Bengaluru Urban,Karnataka,BTM Layout,2024-04-25,Regular,Cash
+KAC0474,Customer 0474,Udupi,Karnataka,Ajjarakad,2024-03-13,New,Debit Card
+KAC0475,Customer 0475,Bengaluru Urban,Karnataka,HSR Layout,2025-01-31,Occasional,Debit Card
+KAC0476,Customer 0476,Mangaluru,Karnataka,Kankanady,2024-06-25,Occasional,UPI
+KAC0477,Customer 0477,Mysuru,Karnataka,Nazarbad,2024-03-10,New,Debit Card
+KAC0478,Customer 0478,Udupi,Karnataka,Ajjarakad,2024-03-02,Occasional,Wallet
+KAC0479,Customer 0479,Kalaburagi,Karnataka,Super Market Area,2025-12-30,Occasional,Cash
+KAC0480,Customer 0480,Mysuru,Karnataka,Jayalakshmipuram,2025-10-17,Regular,Debit Card
+KAC0481,Customer 0481,Bagalkot,Karnataka,Navanagar,2024-03-21,Regular,Credit Card
+KAC0482,Customer 0482,Mysuru,Karnataka,Jayalakshmipuram,2025-02-04,New,Debit Card
+KAC0483,Customer 0483,Hubballi-Dharwad,Karnataka,Keshwapur,2026-05-16,Regular,UPI
+KAC0484,Customer 0484,Vijayapura,Karnataka,Mahaveer Nagar,2025-03-20,New,Cash
+KAC0485,Customer 0485,Udupi,Karnataka,Malpe,2024-02-26,Loyal,Net Banking
+KAC0486,Customer 0486,Uttara Kannada,Karnataka,Sirsi,2024-06-28,New,UPI
+KAC0487,Customer 0487,Bengaluru Urban,Karnataka,Banashankari,2024-06-16,Occasional,Debit Card
+KAC0488,Customer 0488,Ballari,Karnataka,Camp Area,2026-03-12,Loyal,Credit Card
+KAC0489,Customer 0489,Shivamogga,Karnataka,Vinoba Nagar,2026-02-06,Loyal,Net Banking
+KAC0490,Customer 0490,Kodagu,Karnataka,Kushalnagar,2024-12-09,Occasional,Debit Card
+KAC0491,Customer 0491,Bengaluru Urban,Karnataka,Koramangala,2024-09-26,New,Cash
+KAC0492,Customer 0492,Kalaburagi,Karnataka,Ashok Nagar,2025-01-03,New,Cash
+KAC0493,Customer 0493,Tumakuru,Karnataka,Kyathsandra,2025-01-11,Regular,Debit Card
+KAC0494,Customer 0494,Bengaluru Urban,Karnataka,Bellandur,2024-08-21,New,UPI
+KAC0495,Customer 0495,Hubballi-Dharwad,Karnataka,Gokul Road,2024-02-17,Occasional,Debit Card
+KAC0496,Customer 0496,Mysuru,Karnataka,Hebbal,2024-07-02,New,Wallet
+KAC0497,Customer 0497,Shivamogga,Karnataka,Gandhi Nagar,2024-08-17,Loyal,Credit Card
+KAC0498,Customer 0498,Chitradurga,Karnataka,Molakalmuru,2024-11-23,Loyal,UPI
+KAC0499,Customer 0499,Tumakuru,Karnataka,Siddhartha Layout,2024-05-02,New,Credit Card
+KAC0500,Customer 0500,Davanagere,Karnataka,MCC B Block,2024-02-17,Occasional,UPI
+KAC0501,Customer 0501,Belagavi,Karnataka,Vadgaon,2026-03-03,Loyal,Debit Card
+KAC0502,Customer 0502,Bengaluru Urban,Karnataka,JP Nagar,2024-01-09,Loyal,Credit Card
+KAC0503,Customer 0503,Bengaluru Urban,Karnataka,Banashankari,2026-03-14,Loyal,Net Banking
+KAC0504,Customer 0504,Belagavi,Karnataka,Camp Area,2025-04-20,Loyal,Wallet
+KAC0505,Customer 0505,Mysuru,Karnataka,Vijayanagar,2026-01-20,Regular,Credit Card
+KAC0506,Customer 0506,Bengaluru Urban,Karnataka,HSR Layout,2024-01-25,Regular,Wallet
+KAC0507,Customer 0507,Belagavi,Karnataka,Shahapur,2026-05-09,New,Debit Card
+KAC0508,Customer 0508,Mysuru,Karnataka,Hebbal,2025-01-20,Loyal,UPI
+KAC0509,Customer 0509,Bengaluru Urban,Karnataka,BTM Layout,2024-08-31,Occasional,Cash
+KAC0510,Customer 0510,Hubballi-Dharwad,Karnataka,Malmaddi,2025-12-29,Loyal,UPI
+KAC0511,Customer 0511,Bengaluru Urban,Karnataka,BTM Layout,2026-05-15,Occasional,Net Banking
+KAC0512,Customer 0512,Mandya,Karnataka,Malavalli,2026-02-04,New,Wallet
+KAC0513,Customer 0513,Chikkaballapura,Karnataka,Gauribidanur,2025-10-14,Occasional,UPI
+KAC0514,Customer 0514,Udupi,Karnataka,Ajjarakad,2024-03-04,Occasional,Net Banking
+KAC0515,Customer 0515,Bengaluru Urban,Karnataka,Yeshwanthpur,2024-10-25,Loyal,Debit Card
+KAC0516,Customer 0516,Raichur,Karnataka,Station Road,2026-05-01,Loyal,Debit Card
+KAC0517,Customer 0517,Bidar,Karnataka,Naubad,2024-08-27,New,Credit Card
+KAC0518,Customer 0518,Kalaburagi,Karnataka,Kapnoor,2024-06-08,New,Credit Card
+KAC0519,Customer 0519,Bengaluru Urban,Karnataka,Banashankari,2024-11-17,Occasional,UPI
+KAC0520,Customer 0520,Davanagere,Karnataka,Avaragere,2026-02-27,Regular,Cash
+KAC0521,Customer 0521,Bengaluru Rural,Karnataka,Nelamangala,2024-09-28,New,UPI
+KAC0522,Customer 0522,Shivamogga,Karnataka,Sagar Road,2026-04-26,New,Credit Card
+KAC0523,Customer 0523,Davanagere,Karnataka,P.J. Extension,2024-04-03,Regular,Debit Card
+KAC0524,Customer 0524,Hubballi-Dharwad,Karnataka,Deshpande Nagar,2024-02-20,Loyal,Debit Card
+KAC0525,Customer 0525,Belagavi,Karnataka,Udyambag,2025-02-18,Occasional,Wallet
+KAC0526,Customer 0526,Bengaluru Urban,Karnataka,Yeshwanthpur,2024-04-06,Occasional,UPI
+KAC0527,Customer 0527,Davanagere,Karnataka,MCC B Block,2024-01-13,New,Credit Card
+KAC0528,Customer 0528,Bengaluru Urban,Karnataka,HSR Layout,2026-04-23,Occasional,Debit Card
+KAC0529,Customer 0529,Hubballi-Dharwad,Karnataka,Deshpande Nagar,2025-10-22,New,Wallet
+KAC0530,Customer 0530,Mysuru,Karnataka,Kuvempunagar,2026-04-12,New,UPI
+KAC0531,Customer 0531,Tumakuru,Karnataka,Ashok Nagar,2025-10-23,Occasional,Credit Card
+KAC0532,Customer 0532,Bengaluru Urban,Karnataka,Indiranagar,2024-05-05,New,Cash
+KAC0533,Customer 0533,Udupi,Karnataka,Kunjibettu,2025-08-10,Occasional,Net Banking
+KAC0534,Customer 0534,Bidar,Karnataka,Naubad,2024-01-31,Occasional,Net Banking
+KAC0535,Customer 0535,Bengaluru Urban,Karnataka,Hebbal,2024-12-28,Regular,Credit Card
+KAC0536,Customer 0536,Bengaluru Urban,Karnataka,Malleshwaram,2025-04-01,Regular,UPI
+KAC0537,Customer 0537,Bengaluru Urban,Karnataka,Bellandur,2025-09-23,Regular,Net Banking
+KAC0538,Customer 0538,Kolar,Karnataka,Malur,2025-02-25,Occasional,UPI
+KAC0539,Customer 0539,Belagavi,Karnataka,Vadgaon,2025-01-27,Regular,Cash
+KAC0540,Customer 0540,Hubballi-Dharwad,Karnataka,Deshpande Nagar,2026-03-27,Regular,Net Banking
+KAC0541,Customer 0541,Bengaluru Urban,Karnataka,Malleshwaram,2025-01-26,Loyal,Cash
+KAC0542,Customer 0542,Davanagere,Karnataka,Vidyanagar,2024-12-18,Loyal,Cash
+KAC0543,Customer 0543,Chikkaballapura,Karnataka,Sidlaghatta,2024-01-27,Loyal,Wallet
+KAC0544,Customer 0544,Bagalkot,Karnataka,Navanagar,2026-04-10,Loyal,UPI
+KAC0545,Customer 0545,Davanagere,Karnataka,Vidyanagar,2025-01-01,Regular,Credit Card
+KAC0546,Customer 0546,Bengaluru Urban,Karnataka,BTM Layout,2025-11-03,Regular,Debit Card
+KAC0547,Customer 0547,Bengaluru Urban,Karnataka,Bellandur,2024-02-27,Regular,Wallet
+KAC0548,Customer 0548,Bengaluru Urban,Karnataka,Yeshwanthpur,2026-05-09,Regular,Credit Card
+KAC0549,Customer 0549,Bengaluru Urban,Karnataka,Yeshwanthpur,2024-11-21,Loyal,Wallet
+KAC0550,Customer 0550,Bengaluru Urban,Karnataka,Koramangala,2025-12-18,Loyal,Wallet
+KAC0551,Customer 0551,Bengaluru Urban,Karnataka,Bellandur,2025-07-30,Regular,Cash
+KAC0552,Customer 0552,Mangaluru,Karnataka,Bejai,2024-06-28,Occasional,UPI
+KAC0553,Customer 0553,Yadgir,Karnataka,Shorapur,2024-08-26,Regular,UPI
+KAC0554,Customer 0554,Davanagere,Karnataka,Shamanur Road,2024-01-01,Loyal,Wallet
+KAC0555,Customer 0555,Bengaluru Rural,Karnataka,Doddaballapur,2024-12-14,Regular,Debit Card
+KAC0556,Customer 0556,Vijayapura,Karnataka,Mahaveer Nagar,2024-05-31,Regular,UPI
+KAC0557,Customer 0557,Bengaluru Urban,Karnataka,Hebbal,2024-03-15,Loyal,Net Banking
+KAC0558,Customer 0558,Vijayapura,Karnataka,Managuli,2025-08-23,New,Debit Card
+KAC0559,Customer 0559,Bengaluru Urban,Karnataka,Bellandur,2024-05-19,Regular,Net Banking
+KAC0560,Customer 0560,Davanagere,Karnataka,Shamanur Road,2025-05-13,Loyal,Credit Card
+KAC0561,Customer 0561,Mysuru,Karnataka,Hebbal,2025-09-20,Loyal,Credit Card
+KAC0562,Customer 0562,Koppal,Karnataka,Kushtagi,2026-04-14,Regular,Cash
+KAC0563,Customer 0563,Bengaluru Urban,Karnataka,Electronic City,2025-12-06,Loyal,Credit Card
+KAC0564,Customer 0564,Bengaluru Urban,Karnataka,Malleshwaram,2025-12-19,Occasional,Wallet
+KAC0565,Customer 0565,Chamarajanagar,Karnataka,Kollegal,2025-09-08,Loyal,Wallet
+KAC0566,Customer 0566,Bengaluru Urban,Karnataka,JP Nagar,2025-08-02,New,Cash
+KAC0567,Customer 0567,Udupi,Karnataka,Indrali,2026-02-02,New,Credit Card
+KAC0568,Customer 0568,Vijayapura,Karnataka,Devapur,2024-06-20,New,Net Banking
+KAC0569,Customer 0569,Bengaluru Rural,Karnataka,Doddaballapur,2026-01-16,Loyal,Cash
+KAC0570,Customer 0570,Dharwad,Karnataka,Vidyanagar,2024-08-02,Regular,Net Banking
+KAC0571,Customer 0571,Dharwad,Karnataka,Vidyanagar,2024-09-19,New,Net Banking
+KAC0572,Customer 0572,Bengaluru Urban,Karnataka,Electronic City,2025-01-30,Occasional,Net Banking
+KAC0573,Customer 0573,Bagalkot,Karnataka,Jamkhandi Road,2025-02-27,Occasional,Cash
+KAC0574,Customer 0574,Davanagere,Karnataka,Avaragere,2025-01-19,New,Cash
+KAC0575,Customer 0575,Davanagere,Karnataka,MCC B Block,2026-02-15,Regular,Credit Card
+KAC0576,Customer 0576,Bengaluru Urban,Karnataka,Marathahalli,2026-03-29,New,Debit Card
+KAC0577,Customer 0577,Ballari,Karnataka,Gandhi Nagar,2024-09-24,New,UPI
+KAC0578,Customer 0578,Uttara Kannada,Karnataka,Kumta,2025-01-19,Regular,Net Banking
+KAC0579,Customer 0579,Kodagu,Karnataka,Virajpet,2024-12-12,Occasional,Net Banking
+KAC0580,Customer 0580,Hubballi-Dharwad,Karnataka,Malmaddi,2025-10-31,Regular,Wallet
+KAC0581,Customer 0581,Bengaluru Urban,Karnataka,HSR Layout,2024-02-24,New,Debit Card
+KAC0582,Customer 0582,Mangaluru,Karnataka,Bejai,2025-02-23,Loyal,Net Banking
+KAC0583,Customer 0583,Bagalkot,Karnataka,Gandhi Nagar,2024-08-31,New,UPI
+KAC0584,Customer 0584,Udupi,Karnataka,Indrali,2025-07-16,Occasional,Credit Card
+KAC0585,Customer 0585,Hubballi-Dharwad,Karnataka,Keshwapur,2024-01-04,Occasional,UPI
+KAC0586,Customer 0586,Bengaluru Urban,Karnataka,Marathahalli,2025-10-02,Occasional,Credit Card
+KAC0587,Customer 0587,Hubballi-Dharwad,Karnataka,Navanagar,2024-07-30,Regular,Net Banking
+KAC0588,Customer 0588,Hubballi-Dharwad,Karnataka,Gokul Road,2025-04-29,New,Debit Card
+KAC0589,Customer 0589,Mandya,Karnataka,Maddur,2025-05-15,Loyal,UPI
+KAC0590,Customer 0590,Davanagere,Karnataka,MCC B Block,2025-01-31,Regular,Debit Card
+KAC0591,Customer 0591,Mysuru,Karnataka,Hebbal,2024-07-10,Occasional,UPI
+KAC0592,Customer 0592,Belagavi,Karnataka,Udyambag,2025-04-21,Loyal,Credit Card
+KAC0593,Customer 0593,Bengaluru Urban,Karnataka,Indiranagar,2024-03-04,Regular,Net Banking
+KAC0594,Customer 0594,Dharwad,Karnataka,Kalyan Nagar,2024-03-28,Loyal,Wallet
+KAC0595,Customer 0595,Mangaluru,Karnataka,Kadri,2024-08-20,New,Cash
+KAC0596,Customer 0596,Hubballi-Dharwad,Karnataka,Deshpande Nagar,2025-07-02,Occasional,Wallet
+KAC0597,Customer 0597,Mangaluru,Karnataka,Urwa,2024-11-02,New,Cash
+KAC0598,Customer 0598,Udupi,Karnataka,Manipal,2025-08-07,Regular,UPI
+KAC0599,Customer 0599,Ballari,Karnataka,Gandhinagar,2024-06-20,Regular,Credit Card
+KAC0600,Customer 0600,Vijayapura,Karnataka,Azad Nagar,2025-03-09,New,Net Banking
+KAC0601,Customer 0601,Bengaluru Urban,Karnataka,Indiranagar,2026-04-22,Regular,Wallet
+KAC0602,Customer 0602,Mysuru,Karnataka,Jayalakshmipuram,2026-01-14,New,UPI
+KAC0603,Customer 0603,Bengaluru Urban,Karnataka,Marathahalli,2025-02-10,Loyal,Debit Card
+KAC0604,Customer 0604,Ballari,Karnataka,Camp Area,2026-06-13,New,Net Banking
+KAC0605,Customer 0605,Bengaluru Urban,Karnataka,Jayanagar,2025-06-19,Occasional,UPI
+KAC0606,Customer 0606,Shivamogga,Karnataka,Durgigudi,2024-05-31,New,UPI
+KAC0607,Customer 0607,Chikkaballapura,Karnataka,Sidlaghatta,2026-03-15,Loyal,Wallet
+KAC0608,Customer 0608,Hassan,Karnataka,Channarayapatna,2024-09-27,Occasional,Net Banking
+KAC0609,Customer 0609,Hubballi-Dharwad,Karnataka,Keshwapur,2025-09-15,Occasional,UPI
+KAC0610,Customer 0610,Hubballi-Dharwad,Karnataka,Navanagar,2025-02-16,Regular,Wallet
+KAC0611,Customer 0611,Bengaluru Urban,Karnataka,Yeshwanthpur,2025-12-11,Occasional,UPI
+KAC0612,Customer 0612,Ballari,Karnataka,Civil Station,2025-12-08,Regular,UPI
+KAC0613,Customer 0613,Bagalkot,Karnataka,Jamkhandi Road,2025-01-16,New,Debit Card
+KAC0614,Customer 0614,Bengaluru Urban,Karnataka,Marathahalli,2024-10-14,Occasional,Net Banking
+KAC0615,Customer 0615,Hubballi-Dharwad,Karnataka,Malmaddi,2026-06-08,Regular,Credit Card
+KAC0616,Customer 0616,Bengaluru Rural,Karnataka,Doddaballapur,2025-03-29,Loyal,Debit Card
+KAC0617,Customer 0617,Kolar,Karnataka,Srinivaspur,2025-10-23,New,Credit Card
+KAC0618,Customer 0618,Bengaluru Urban,Karnataka,Hebbal,2026-04-23,Occasional,Net Banking
+KAC0619,Customer 0619,Tumakuru,Karnataka,Siddhartha Layout,2026-06-07,Loyal,UPI
+KAC0620,Customer 0620,Bengaluru Urban,Karnataka,BTM Layout,2024-03-08,Loyal,Net Banking
+KAC0621,Customer 0621,Bengaluru Urban,Karnataka,Whitefield,2024-05-18,New,Credit Card
+KAC0622,Customer 0622,Kodagu,Karnataka,Somwarpet,2026-05-07,New,Credit Card
+KAC0623,Customer 0623,Bagalkot,Karnataka,Jamkhandi Road,2024-02-21,Loyal,Net Banking
+KAC0624,Customer 0624,Kalaburagi,Karnataka,Kapnoor,2025-01-12,Occasional,Wallet
+KAC0625,Customer 0625,Bengaluru Urban,Karnataka,BTM Layout,2024-05-06,New,Credit Card
+KAC0626,Customer 0626,Bengaluru Rural,Karnataka,Nelamangala,2025-08-31,Occasional,Credit Card
+KAC0627,Customer 0627,Hubballi-Dharwad,Karnataka,Navanagar,2025-07-18,Loyal,Debit Card
+KAC0628,Customer 0628,Mysuru,Karnataka,Hebbal,2026-02-05,New,Debit Card
+KAC0629,Customer 0629,Tumakuru,Karnataka,Kyathsandra,2024-02-20,Regular,Wallet
+KAC0630,Customer 0630,Bengaluru Urban,Karnataka,Rajajinagar,2025-10-24,Regular,Net Banking
+KAC0631,Customer 0631,Kalaburagi,Karnataka,Sedam Road,2025-10-29,Occasional,Wallet
+KAC0632,Customer 0632,Shivamogga,Karnataka,Sagar Road,2024-01-10,Occasional,Credit Card
+KAC0633,Customer 0633,Bengaluru Urban,Karnataka,Malleshwaram,2025-09-07,New,Credit Card
+KAC0634,Customer 0634,Bengaluru Urban,Karnataka,Malleshwaram,2026-04-04,Loyal,Net Banking
+KAC0635,Customer 0635,Bengaluru Urban,Karnataka,Banashankari,2025-03-09,Occasional,Debit Card
+KAC0636,Customer 0636,Bengaluru Urban,Karnataka,Indiranagar,2024-08-11,Occasional,Debit Card
+KAC0637,Customer 0637,Shivamogga,Karnataka,Sagar Road,2026-04-24,Occasional,Wallet
+KAC0638,Customer 0638,Bengaluru Rural,Karnataka,Hoskote,2025-06-07,Loyal,Wallet
+KAC0639,Customer 0639,Bengaluru Urban,Karnataka,Rajajinagar,2025-09-15,Loyal,Debit Card
+KAC0640,Customer 0640,Bengaluru Urban,Karnataka,JP Nagar,2025-05-08,New,Debit Card
+KAC0641,Customer 0641,Shivamogga,Karnataka,Sagar Road,2024-11-28,Loyal,Debit Card
+KAC0642,Customer 0642,Bagalkot,Karnataka,Navanagar,2025-10-29,Loyal,Credit Card
+KAC0643,Customer 0643,Mysuru,Karnataka,Jayalakshmipuram,2024-02-28,Occasional,Net Banking
+KAC0644,Customer 0644,Mysuru,Karnataka,Hebbal,2024-05-23,New,Net Banking
+KAC0645,Customer 0645,Shivamogga,Karnataka,Gandhi Nagar,2024-09-22,Occasional,Cash
+KAC0646,Customer 0646,Bengaluru Urban,Karnataka,Rajajinagar,2024-02-06,Regular,Debit Card
+KAC0647,Customer 0647,Bengaluru Urban,Karnataka,Electronic City,2025-07-01,Occasional,Net Banking
+KAC0648,Customer 0648,Vijayapura,Karnataka,Mahaveer Nagar,2024-11-03,Regular,Net Banking
+KAC0649,Customer 0649,Davanagere,Karnataka,Avaragere,2024-10-27,New,Cash
+KAC0650,Customer 0650,Shivamogga,Karnataka,Vinoba Nagar,2026-01-12,Regular,Net Banking
+KAC0651,Customer 0651,Kalaburagi,Karnataka,Ashok Nagar,2024-04-01,Regular,Debit Card
+KAC0652,Customer 0652,Ballari,Karnataka,Gandhinagar,2026-06-11,Loyal,Cash
+KAC0653,Customer 0653,Bengaluru Urban,Karnataka,Banashankari,2024-09-23,Loyal,Cash
+KAC0654,Customer 0654,Mangaluru,Karnataka,Kadri,2024-02-24,New,Cash
+KAC0655,Customer 0655,Bengaluru Urban,Karnataka,Rajajinagar,2024-05-02,Occasional,Wallet
+KAC0656,Customer 0656,Bengaluru Urban,Karnataka,Indiranagar,2024-02-25,Regular,Credit Card
+KAC0657,Customer 0657,Ballari,Karnataka,Gandhi Nagar,2025-02-23,Occasional,Credit Card
+KAC0658,Customer 0658,Ramanagara,Karnataka,Bidadi,2024-07-03,New,Cash
+KAC0659,Customer 0659,Haveri,Karnataka,Ranebennur,2024-06-30,Loyal,Net Banking
+KAC0660,Customer 0660,Davanagere,Karnataka,MCC B Block,2025-04-07,Loyal,Credit Card
+KAC0661,Customer 0661,Bengaluru Urban,Karnataka,Indiranagar,2025-05-16,New,Credit Card
+KAC0662,Customer 0662,Bengaluru Urban,Karnataka,Jayanagar,2025-10-10,Occasional,Cash
+KAC0663,Customer 0663,Bagalkot,Karnataka,Navanagar,2025-01-27,New,UPI
+KAC0664,Customer 0664,Shivamogga,Karnataka,Durgigudi,2026-01-18,Loyal,UPI
+KAC0665,Customer 0665,Davanagere,Karnataka,MCC B Block,2024-07-14,New,Net Banking
+KAC0666,Customer 0666,Raichur,Karnataka,Gandhi Nagar,2026-01-21,Regular,Credit Card
+KAC0667,Customer 0667,Udupi,Karnataka,Ajjarakad,2024-05-12,New,Cash
+KAC0668,Customer 0668,Bengaluru Rural,Karnataka,Hoskote,2024-11-09,Regular,UPI
+KAC0669,Customer 0669,Bengaluru Urban,Karnataka,Yeshwanthpur,2024-10-24,Occasional,Net Banking
+KAC0670,Customer 0670,Kalaburagi,Karnataka,Kapnoor,2025-06-20,Loyal,Cash
+KAC0671,Customer 0671,Ramanagara,Karnataka,Bidadi,2024-12-16,Occasional,Debit Card
+KAC0672,Customer 0672,Mysuru,Karnataka,Nazarbad,2026-04-11,Occasional,UPI
+KAC0673,Customer 0673,Davanagere,Karnataka,Avaragere,2026-01-14,Regular,Credit Card
+KAC0674,Customer 0674,Mysuru,Karnataka,Vijayanagar,2025-05-31,Regular,UPI
+KAC0675,Customer 0675,Gadag,Karnataka,Shirhatti,2025-10-28,New,Cash
+KAC0676,Customer 0676,Bengaluru Urban,Karnataka,Banashankari,2026-02-28,New,Wallet
+KAC0677,Customer 0677,Shivamogga,Karnataka,Gandhi Nagar,2024-04-20,New,UPI
+KAC0678,Customer 0678,Bengaluru Urban,Karnataka,BTM Layout,2025-03-30,Occasional,UPI
+KAC0679,Customer 0679,Vijayapura,Karnataka,Managuli,2025-04-30,Regular,Credit Card
+KAC0680,Customer 0680,Bengaluru Urban,Karnataka,HSR Layout,2024-01-10,Loyal,Cash
+KAC0681,Customer 0681,Bengaluru Urban,Karnataka,Malleshwaram,2025-11-09,Loyal,Wallet
+KAC0682,Customer 0682,Belagavi,Karnataka,Vadgaon,2024-05-20,Occasional,UPI
+KAC0683,Customer 0683,Kodagu,Karnataka,Somwarpet,2025-09-24,New,Debit Card
+KAC0684,Customer 0684,Bengaluru Urban,Karnataka,HSR Layout,2025-05-24,Regular,Wallet
+KAC0685,Customer 0685,Bengaluru Urban,Karnataka,Koramangala,2026-05-01,Regular,Debit Card
+KAC0686,Customer 0686,Kalaburagi,Karnataka,Kapnoor,2024-06-13,New,Wallet
+KAC0687,Customer 0687,Belagavi,Karnataka,Udyambag,2025-12-05,Occasional,Debit Card
+KAC0688,Customer 0688,Kodagu,Karnataka,Kushalnagar,2024-01-14,New,UPI
+KAC0689,Customer 0689,Bengaluru Urban,Karnataka,Yeshwanthpur,2025-05-20,Regular,UPI
+KAC0690,Customer 0690,Davanagere,Karnataka,Vidyanagar,2026-01-10,New,Debit Card
+KAC0691,Customer 0691,Bengaluru Urban,Karnataka,Banashankari,2025-04-12,Loyal,Debit Card
+KAC0692,Customer 0692,Bengaluru Urban,Karnataka,Koramangala,2024-04-12,Regular,UPI
+KAC0693,Customer 0693,Udupi,Karnataka,Manipal,2026-03-31,Loyal,Cash
+KAC0694,Customer 0694,Shivamogga,Karnataka,Sagar Road,2026-05-21,New,UPI
+KAC0695,Customer 0695,Kalaburagi,Karnataka,Super Market Area,2024-12-02,Loyal,Cash
+KAC0696,Customer 0696,Mysuru,Karnataka,Jayalakshmipuram,2026-06-18,New,Debit Card
+KAC0697,Customer 0697,Hubballi-Dharwad,Karnataka,Vidyanagar,2024-04-26,Occasional,Cash
+KAC0698,Customer 0698,Mangaluru,Karnataka,Attavar,2026-05-05,Occasional,Net Banking
+KAC0699,Customer 0699,Uttara Kannada,Karnataka,Honnavar,2025-10-26,Regular,UPI
+KAC0700,Customer 0700,Mysuru,Karnataka,Saraswathipuram,2026-05-14,Regular,UPI
+KAC0701,Customer 0701,Mysuru,Karnataka,Nazarbad,2025-05-09,Occasional,Credit Card
+KAC0702,Customer 0702,Mangaluru,Karnataka,Hampankatta,2026-03-08,Loyal,Wallet
+KAC0703,Customer 0703,Tumakuru,Karnataka,Gandhi Nagar,2026-05-08,Regular,Cash
+KAC0704,Customer 0704,Bengaluru Urban,Karnataka,Yeshwanthpur,2025-02-25,Occasional,UPI
+KAC0705,Customer 0705,Kodagu,Karnataka,Kushalnagar,2025-11-01,Loyal,UPI
+KAC0706,Customer 0706,Bengaluru Urban,Karnataka,Hebbal,2026-02-24,Regular,Net Banking
+KAC0707,Customer 0707,Hassan,Karnataka,Belur,2025-06-19,New,Cash
+KAC0708,Customer 0708,Bengaluru Urban,Karnataka,JP Nagar,2024-09-11,Occasional,Debit Card
+KAC0709,Customer 0709,Ballari,Karnataka,Brucepet,2025-10-18,Occasional,Credit Card
+KAC0710,Customer 0710,Chikkamagaluru,Karnataka,Mudigere,2024-02-25,New,Net Banking
+KAC0711,Customer 0711,Bengaluru Urban,Karnataka,Hebbal,2026-05-22,Occasional,Credit Card
+KAC0712,Customer 0712,Haveri,Karnataka,Savanur,2024-11-24,Regular,Debit Card
+KAC0713,Customer 0713,Hubballi-Dharwad,Karnataka,Tarihal,2025-06-03,Regular,Wallet
+KAC0714,Customer 0714,Yadgir,Karnataka,Gurmatkal,2025-02-16,Regular,UPI
+KAC0715,Customer 0715,Ballari,Karnataka,Camp Area,2026-03-31,Occasional,UPI
+KAC0716,Customer 0716,Mysuru,Karnataka,Saraswathipuram,2024-11-19,New,Cash
+KAC0717,Customer 0717,Bengaluru Urban,Karnataka,Electronic City,2024-04-15,Occasional,Cash
+KAC0718,Customer 0718,Mysuru,Karnataka,Chamundi Hill Road,2025-07-16,New,UPI
+KAC0719,Customer 0719,Bengaluru Urban,Karnataka,Jayanagar,2025-10-14,Loyal,Wallet
+KAC0720,Customer 0720,Bengaluru Urban,Karnataka,HSR Layout,2025-11-01,Occasional,Debit Card
+KAC0721,Customer 0721,Bengaluru Urban,Karnataka,Yeshwanthpur,2026-04-16,Regular,Cash
+KAC0722,Customer 0722,Hubballi-Dharwad,Karnataka,Gokul Road,2026-02-24,Occasional,Net Banking
+KAC0723,Customer 0723,Bidar,Karnataka,Ambedkar Nagar,2026-01-03,Occasional,UPI
+KAC0724,Customer 0724,Bengaluru Urban,Karnataka,Bellandur,2024-01-03,Loyal,Debit Card
+KAC0725,Customer 0725,Bengaluru Urban,Karnataka,Marathahalli,2025-07-14,Loyal,Net Banking
+KAC0726,Customer 0726,Davanagere,Karnataka,Avaragere,2024-06-17,Occasional,Credit Card
+KAC0727,Customer 0727,Bengaluru Urban,Karnataka,Koramangala,2024-09-17,Regular,Credit Card
+KAC0728,Customer 0728,Bengaluru Urban,Karnataka,Jayanagar,2024-08-08,Occasional,Credit Card
+KAC0729,Customer 0729,Bengaluru Urban,Karnataka,Whitefield,2026-02-14,Occasional,UPI
+KAC0730,Customer 0730,Mandya,Karnataka,Srirangapatna,2025-08-25,New,Cash
+KAC0731,Customer 0731,Bagalkot,Karnataka,Jamkhandi Road,2025-08-26,Regular,Cash
+KAC0732,Customer 0732,Mangaluru,Karnataka,Bejai,2026-01-23,New,Wallet
+KAC0733,Customer 0733,Ballari,Karnataka,Camp Area,2025-05-09,Regular,Net Banking
+KAC0734,Customer 0734,Tumakuru,Karnataka,SS Puram,2026-01-18,Regular,UPI
+KAC0735,Customer 0735,Ballari,Karnataka,Camp Area,2025-09-06,Loyal,Wallet
+KAC0736,Customer 0736,Udupi,Karnataka,Manipal,2025-09-15,Regular,Debit Card
+KAC0737,Customer 0737,Davanagere,Karnataka,P.J. Extension,2024-10-28,Occasional,Credit Card
+KAC0738,Customer 0738,Bengaluru Urban,Karnataka,Indiranagar,2025-09-08,Loyal,Net Banking
+KAC0739,Customer 0739,Bengaluru Urban,Karnataka,Rajajinagar,2025-12-29,Regular,Credit Card
+KAC0740,Customer 0740,Hubballi-Dharwad,Karnataka,Keshwapur,2026-01-01,Loyal,Net Banking
+KAC0741,Customer 0741,Hassan,Karnataka,Arsikere,2024-05-15,Regular,Wallet
+KAC0742,Customer 0742,Tumakuru,Karnataka,Siddhartha Layout,2025-10-14,Loyal,Net Banking
+KAC0743,Customer 0743,Bengaluru Rural,Karnataka,Nelamangala,2025-07-29,Occasional,Wallet
+KAC0744,Customer 0744,Koppal,Karnataka,Yelburga,2025-12-28,Occasional,Net Banking
+KAC0745,Customer 0745,Bengaluru Urban,Karnataka,BTM Layout,2026-06-17,Occasional,UPI
+KAC0746,Customer 0746,Udupi,Karnataka,Ajjarakad,2024-01-26,Occasional,Credit Card
+KAC0747,Customer 0747,Ballari,Karnataka,Camp Area,2024-02-27,Regular,Debit Card
+KAC0748,Customer 0748,Dharwad,Karnataka,Vidyanagar,2025-11-30,Loyal,Credit Card
+KAC0749,Customer 0749,Uttara Kannada,Karnataka,Sirsi,2026-03-14,Loyal,Credit Card
+KAC0750,Customer 0750,Udupi,Karnataka,Manipal,2025-01-02,Occasional,UPI
+KAC0751,Customer 0751,Bengaluru Urban,Karnataka,Rajajinagar,2026-01-27,Regular,Net Banking
+KAC0752,Customer 0752,Bidar,Karnataka,Ambedkar Nagar,2025-02-02,Regular,Wallet
+KAC0753,Customer 0753,Bengaluru Urban,Karnataka,Banashankari,2025-11-11,New,Cash
+KAC0754,Customer 0754,Raichur,Karnataka,Hyderabad Road,2026-03-18,Loyal,Wallet
+KAC0755,Customer 0755,Kodagu,Karnataka,Madikeri,2026-01-31,Loyal,Credit Card
+KAC0756,Customer 0756,Mangaluru,Karnataka,Deralakatte,2026-04-29,Regular,Net Banking
+KAC0757,Customer 0757,Davanagere,Karnataka,MCC B Block,2026-02-12,Regular,Net Banking
+KAC0758,Customer 0758,Hubballi-Dharwad,Karnataka,Navanagar,2025-04-04,Regular,Net Banking
+KAC0759,Customer 0759,Hubballi-Dharwad,Karnataka,Vidyanagar,2024-06-26,New,Cash
+KAC0760,Customer 0760,Mysuru,Karnataka,Kuvempunagar,2024-10-12,Loyal,Credit Card
+KAC0761,Customer 0761,Kalaburagi,Karnataka,Ashok Nagar,2024-01-06,Loyal,Cash
+KAC0762,Customer 0762,Chamarajanagar,Karnataka,Yelandur,2024-06-06,Loyal,Wallet
+KAC0763,Customer 0763,Yadgir,Karnataka,Gurmatkal,2025-09-22,Loyal,Cash
+KAC0764,Customer 0764,Bengaluru Urban,Karnataka,HSR Layout,2025-01-01,New,Net Banking
+KAC0765,Customer 0765,Kolar,Karnataka,Srinivaspur,2024-08-13,Regular,Wallet
+KAC0766,Customer 0766,Vijayapura,Karnataka,Devapur,2025-03-01,Occasional,UPI
+KAC0767,Customer 0767,Bengaluru Urban,Karnataka,Electronic City,2024-08-06,Loyal,Debit Card
+KAC0768,Customer 0768,Bengaluru Urban,Karnataka,Hebbal,2024-08-11,Occasional,Wallet
+KAC0769,Customer 0769,Bengaluru Urban,Karnataka,Hebbal,2024-04-27,Loyal,Cash
+KAC0770,Customer 0770,Kodagu,Karnataka,Madikeri,2025-09-20,Regular,UPI
+KAC0771,Customer 0771,Davanagere,Karnataka,P.J. Extension,2025-01-25,New,Cash
+KAC0772,Customer 0772,Vijayapura,Karnataka,Shivbasav Nagar,2026-01-11,Loyal,UPI
+KAC0773,Customer 0773,Bengaluru Urban,Karnataka,Jayanagar,2025-06-10,Occasional,Cash
+KAC0774,Customer 0774,Vijayapura,Karnataka,Managuli,2025-10-29,Regular,Debit Card
+KAC0775,Customer 0775,Bengaluru Urban,Karnataka,Marathahalli,2024-04-08,Regular,Wallet
+KAC0776,Customer 0776,Mangaluru,Karnataka,Falnir,2025-10-03,New,Credit Card
+KAC0777,Customer 0777,Davanagere,Karnataka,MCC B Block,2026-03-03,Regular,Net Banking
+KAC0778,Customer 0778,Bengaluru Urban,Karnataka,Hebbal,2024-07-29,Occasional,Net Banking
+KAC0779,Customer 0779,Bagalkot,Karnataka,Navanagar,2024-01-25,Occasional,Net Banking
+KAC0780,Customer 0780,Bengaluru Urban,Karnataka,BTM Layout,2024-03-30,New,UPI
+KAC0781,Customer 0781,Ballari,Karnataka,Civil Station,2025-07-25,New,Wallet
+KAC0782,Customer 0782,Mangaluru,Karnataka,Falnir,2025-02-21,Occasional,Cash
+KAC0783,Customer 0783,Shivamogga,Karnataka,Sagar Road,2025-03-19,Loyal,UPI
+KAC0784,Customer 0784,Bengaluru Urban,Karnataka,Bellandur,2024-05-01,New,Net Banking
+KAC0785,Customer 0785,Bengaluru Urban,Karnataka,Yeshwanthpur,2026-02-13,New,Net Banking
+KAC0786,Customer 0786,Chikkamagaluru,Karnataka,Tarikere,2025-05-29,New,Debit Card
+KAC0787,Customer 0787,Bengaluru Urban,Karnataka,Whitefield,2025-09-13,New,Debit Card
+KAC0788,Customer 0788,Bagalkot,Karnataka,Jamkhandi Road,2025-02-08,New,Cash
+KAC0789,Customer 0789,Koppal,Karnataka,Yelburga,2024-05-19,Occasional,Wallet
+KAC0790,Customer 0790,Bengaluru Urban,Karnataka,Bellandur,2024-05-27,Loyal,Net Banking
+KAC0791,Customer 0791,Bengaluru Urban,Karnataka,Bellandur,2024-01-12,Regular,UPI
+KAC0792,Customer 0792,Ballari,Karnataka,Gandhi Nagar,2025-08-09,Occasional,Wallet
+KAC0793,Customer 0793,Haveri,Karnataka,Ranebennur,2024-11-08,Regular,Net Banking
+KAC0794,Customer 0794,Kodagu,Karnataka,Kushalnagar,2025-02-26,Regular,Credit Card
+KAC0795,Customer 0795,Belagavi,Karnataka,Hindwadi,2025-09-23,Loyal,Credit Card
+KAC0796,Customer 0796,Bidar,Karnataka,Naubad,2025-11-18,New,Wallet
+KAC0797,Customer 0797,Bengaluru Urban,Karnataka,Malleshwaram,2025-07-16,New,Debit Card
+KAC0798,Customer 0798,Dharwad,Karnataka,Vidyanagar,2024-09-13,New,Credit Card
+KAC0799,Customer 0799,Haveri,Karnataka,Byadagi,2024-12-04,Loyal,Credit Card
+KAC0800,Customer 0800,Bengaluru Urban,Karnataka,HSR Layout,2024-08-28,New,Debit Card
+KAC0801,Customer 0801,Mysuru,Karnataka,Jayalakshmipuram,2024-07-17,Loyal,Cash
+KAC0802,Customer 0802,Bengaluru Urban,Karnataka,Malleshwaram,2025-09-23,Loyal,Net Banking
+KAC0803,Customer 0803,Bengaluru Urban,Karnataka,HSR Layout,2025-08-02,Loyal,Debit Card
+KAC0804,Customer 0804,Bagalkot,Karnataka,Jamkhandi Road,2024-01-05,Loyal,Credit Card
+KAC0805,Customer 0805,Mangaluru,Karnataka,Falnir,2026-01-27,Occasional,Debit Card
+KAC0806,Customer 0806,Bengaluru Urban,Karnataka,Whitefield,2025-11-26,Loyal,Cash
+KAC0807,Customer 0807,Mysuru,Karnataka,Chamundi Hill Road,2025-01-02,Loyal,Cash
+KAC0808,Customer 0808,Uttara Kannada,Karnataka,Karwar,2024-06-28,New,Debit Card
+KAC0809,Customer 0809,Davanagere,Karnataka,MCC B Block,2024-09-26,New,Net Banking
+KAC0810,Customer 0810,Mangaluru,Karnataka,Bejai,2026-05-19,New,Wallet
+KAC0811,Customer 0811,Bengaluru Urban,Karnataka,Banashankari,2026-02-26,Regular,UPI
+KAC0812,Customer 0812,Uttara Kannada,Karnataka,Honnavar,2025-07-10,Occasional,Net Banking
+KAC0813,Customer 0813,Bagalkot,Karnataka,Jamkhandi Road,2025-02-05,Regular,Wallet
+KAC0814,Customer 0814,Mysuru,Karnataka,Vijayanagar,2025-04-20,New,Cash
+KAC0815,Customer 0815,Bengaluru Urban,Karnataka,Rajajinagar,2024-01-11,Regular,Wallet
+KAC0816,Customer 0816,Bengaluru Urban,Karnataka,Malleshwaram,2026-02-14,Regular,Cash
+KAC0817,Customer 0817,Bengaluru Urban,Karnataka,Hebbal,2025-08-02,Regular,Net Banking
+KAC0818,Customer 0818,Shivamogga,Karnataka,Vinoba Nagar,2024-02-11,Regular,Cash
+KAC0819,Customer 0819,Mandya,Karnataka,Srirangapatna,2024-09-27,Loyal,Credit Card
+KAC0820,Customer 0820,Belagavi,Karnataka,Camp Area,2024-07-30,Loyal,Cash
+KAC0821,Customer 0821,Bengaluru Rural,Karnataka,Nelamangala,2024-02-17,New,Net Banking
+KAC0822,Customer 0822,Hubballi-Dharwad,Karnataka,Deshpande Nagar,2025-12-21,Loyal,Net Banking
+KAC0823,Customer 0823,Udupi,Karnataka,Indrali,2025-07-11,Regular,Cash
+KAC0824,Customer 0824,Vijayapura,Karnataka,Azad Nagar,2025-01-09,New,Wallet
+KAC0825,Customer 0825,Bengaluru Urban,Karnataka,BTM Layout,2024-08-16,Occasional,Debit Card
+KAC0826,Customer 0826,Mangaluru,Karnataka,Kankanady,2026-03-22,Occasional,Wallet
+KAC0827,Customer 0827,Davanagere,Karnataka,Avaragere,2024-05-22,Occasional,Credit Card
+KAC0828,Customer 0828,Bengaluru Urban,Karnataka,Jayanagar,2025-06-10,Loyal,Credit Card
+KAC0829,Customer 0829,Mangaluru,Karnataka,Hampankatta,2024-06-10,Loyal,Wallet
+KAC0830,Customer 0830,Tumakuru,Karnataka,Ashok Nagar,2025-02-28,Loyal,Net Banking
+KAC0831,Customer 0831,Koppal,Karnataka,Yelburga,2025-11-22,Occasional,Cash
+KAC0832,Customer 0832,Hubballi-Dharwad,Karnataka,Gokul Road,2024-06-14,Occasional,UPI
+KAC0833,Customer 0833,Bagalkot,Karnataka,Navanagar,2024-05-10,Regular,Credit Card
+KAC0834,Customer 0834,Hubballi-Dharwad,Karnataka,Keshwapur,2024-02-10,Regular,UPI
+KAC0835,Customer 0835,Bidar,Karnataka,Ambedkar Nagar,2024-07-03,Occasional,Wallet
+KAC0836,Customer 0836,Shivamogga,Karnataka,Gandhi Nagar,2024-01-20,Loyal,UPI
+KAC0837,Customer 0837,Chitradurga,Karnataka,Molakalmuru,2025-09-13,Occasional,Cash
+KAC0838,Customer 0838,Mangaluru,Karnataka,Kadri,2026-04-30,Occasional,Wallet
+KAC0839,Customer 0839,Shivamogga,Karnataka,Shettihalli Road,2025-09-30,Loyal,Credit Card
+KAC0840,Customer 0840,Davanagere,Karnataka,P.J. Extension,2025-04-09,New,Credit Card
+KAC0841,Customer 0841,Mangaluru,Karnataka,Hampankatta,2024-05-15,New,UPI
+KAC0842,Customer 0842,Bengaluru Urban,Karnataka,Malleshwaram,2026-05-30,Occasional,Credit Card
+KAC0843,Customer 0843,Bengaluru Urban,Karnataka,Banashankari,2024-06-30,Occasional,Wallet
+KAC0844,Customer 0844,Bengaluru Urban,Karnataka,Rajajinagar,2026-06-17,New,UPI
+KAC0845,Customer 0845,Kolar,Karnataka,KGF,2024-05-13,New,Net Banking
+KAC0846,Customer 0846,Bengaluru Urban,Karnataka,BTM Layout,2025-06-18,Occasional,Debit Card
+KAC0847,Customer 0847,Bengaluru Urban,Karnataka,Indiranagar,2025-06-26,Occasional,Credit Card
+KAC0848,Customer 0848,Vijayapura,Karnataka,Mahaveer Nagar,2024-12-24,New,Cash
+KAC0849,Customer 0849,Mysuru,Karnataka,Kuvempunagar,2025-05-03,Regular,UPI
+KAC0850,Customer 0850,Belagavi,Karnataka,Camp Area,2026-06-16,Occasional,Debit Card
+KAC0851,Customer 0851,Bengaluru Urban,Karnataka,JP Nagar,2025-12-27,New,Wallet
+KAC0852,Customer 0852,Gadag,Karnataka,Betgeri,2025-06-16,New,Cash
+KAC0853,Customer 0853,Ramanagara,Karnataka,Channapatna,2025-12-05,Loyal,Cash
+KAC0854,Customer 0854,Chikkaballapura,Karnataka,Sidlaghatta,2024-06-07,Occasional,Net Banking
+KAC0855,Customer 0855,Mangaluru,Karnataka,Urwa,2024-09-24,Occasional,Wallet
+KAC0856,Customer 0856,Kalaburagi,Karnataka,Sedam Road,2024-10-09,Occasional,Credit Card
+KAC0857,Customer 0857,Bengaluru Urban,Karnataka,Yeshwanthpur,2026-03-13,Occasional,Credit Card
+KAC0858,Customer 0858,Bengaluru Urban,Karnataka,Indiranagar,2025-07-22,Occasional,Debit Card
+KAC0859,Customer 0859,Bengaluru Urban,Karnataka,Electronic City,2024-12-18,Occasional,Net Banking
+KAC0860,Customer 0860,Shivamogga,Karnataka,Durgigudi,2026-02-04,Regular,Cash
+KAC0861,Customer 0861,Hubballi-Dharwad,Karnataka,Keshwapur,2024-08-07,Occasional,Debit Card
+KAC0862,Customer 0862,Belagavi,Karnataka,Camp Area,2025-12-14,New,Credit Card
+KAC0863,Customer 0863,Bengaluru Urban,Karnataka,Whitefield,2024-01-06,New,Credit Card
+KAC0864,Customer 0864,Hubballi-Dharwad,Karnataka,Keshwapur,2025-03-21,New,UPI
+KAC0865,Customer 0865,Vijayapura,Karnataka,Azad Nagar,2025-01-14,New,Wallet
+KAC0866,Customer 0866,Hubballi-Dharwad,Karnataka,Gokul Road,2025-01-28,Occasional,Wallet
+KAC0867,Customer 0867,Vijayapura,Karnataka,Azad Nagar,2024-10-20,New,Credit Card
+KAC0868,Customer 0868,Bengaluru Urban,Karnataka,BTM Layout,2025-03-25,New,Credit Card
+KAC0869,Customer 0869,Bagalkot,Karnataka,Jamkhandi Road,2024-10-19,Regular,UPI
+KAC0870,Customer 0870,Shivamogga,Karnataka,Durgigudi,2025-06-12,Regular,Wallet
+KAC0871,Customer 0871,Bengaluru Urban,Karnataka,Electronic City,2025-01-03,Regular,Net Banking
+KAC0872,Customer 0872,Bengaluru Urban,Karnataka,Whitefield,2024-03-29,Loyal,Cash
+KAC0873,Customer 0873,Davanagere,Karnataka,Shamanur Road,2025-02-08,Occasional,Wallet
+KAC0874,Customer 0874,Bagalkot,Karnataka,Gandhi Nagar,2024-01-16,New,UPI
+KAC0875,Customer 0875,Mangaluru,Karnataka,Urwa,2026-01-13,Loyal,Debit Card
+KAC0876,Customer 0876,Bengaluru Urban,Karnataka,Marathahalli,2025-09-12,Regular,Cash
+KAC0877,Customer 0877,Chikkaballapura,Karnataka,Sidlaghatta,2024-01-05,Loyal,Credit Card
+KAC0878,Customer 0878,Ballari,Karnataka,Civil Station,2024-04-19,New,Wallet
+KAC0879,Customer 0879,Hubballi-Dharwad,Karnataka,Navanagar,2024-04-29,Loyal,Wallet
+KAC0880,Customer 0880,Belagavi,Karnataka,Shahapur,2025-12-11,Occasional,Cash
+KAC0881,Customer 0881,Bengaluru Urban,Karnataka,Jayanagar,2026-02-27,Regular,Debit Card
+KAC0882,Customer 0882,Davanagere,Karnataka,Shamanur Road,2025-04-16,New,Cash
+KAC0883,Customer 0883,Mangaluru,Karnataka,Kankanady,2024-03-10,Occasional,Net Banking
+KAC0884,Customer 0884,Koppal,Karnataka,Yelburga,2025-12-19,Regular,Debit Card
+KAC0885,Customer 0885,Belagavi,Karnataka,Hindwadi,2025-06-12,New,Net Banking
+KAC0886,Customer 0886,Belagavi,Karnataka,Udyambag,2024-10-21,New,Cash
+KAC0887,Customer 0887,Tumakuru,Karnataka,Ashok Nagar,2026-04-20,Loyal,UPI
+KAC0888,Customer 0888,Kodagu,Karnataka,Madikeri,2025-05-02,Loyal,Debit Card
+KAC0889,Customer 0889,Bidar,Karnataka,Chidri,2024-10-02,Regular,Net Banking
+KAC0890,Customer 0890,Hubballi-Dharwad,Karnataka,Malmaddi,2025-05-25,Regular,Credit Card
+KAC0891,Customer 0891,Vijayapura,Karnataka,Shivbasav Nagar,2024-07-30,Regular,Credit Card
+KAC0892,Customer 0892,Shivamogga,Karnataka,Shettihalli Road,2024-12-30,Regular,UPI
+KAC0893,Customer 0893,Belagavi,Karnataka,Shahapur,2025-11-23,Occasional,Wallet
+KAC0894,Customer 0894,Bengaluru Urban,Karnataka,Malleshwaram,2024-02-13,Occasional,Debit Card
+KAC0895,Customer 0895,Hubballi-Dharwad,Karnataka,Deshpande Nagar,2025-05-19,Loyal,Cash
+KAC0896,Customer 0896,Bengaluru Urban,Karnataka,HSR Layout,2025-02-11,Regular,Wallet
+KAC0897,Customer 0897,Kodagu,Karnataka,Kushalnagar,2025-06-22,Occasional,Cash
+KAC0898,Customer 0898,Mysuru,Karnataka,Chamundi Hill Road,2025-05-29,Loyal,Cash
+KAC0899,Customer 0899,Gadag,Karnataka,Shirhatti,2025-04-13,New,Net Banking
+KAC0900,Customer 0900,Tumakuru,Karnataka,Gandhi Nagar,2024-11-19,New,UPI
+KAC0901,Customer 0901,Davanagere,Karnataka,MCC B Block,2025-01-23,New,Debit Card
+KAC0902,Customer 0902,Tumakuru,Karnataka,Ashok Nagar,2026-06-01,Loyal,Credit Card
+KAC0903,Customer 0903,Bengaluru Urban,Karnataka,Marathahalli,2024-08-30,Loyal,Cash
+KAC0904,Customer 0904,Mangaluru,Karnataka,Deralakatte,2025-01-09,Regular,Cash
+KAC0905,Customer 0905,Bengaluru Urban,Karnataka,Whitefield,2025-03-05,Loyal,Debit Card
+KAC0906,Customer 0906,Davanagere,Karnataka,Avaragere,2025-04-06,Regular,Wallet
+KAC0907,Customer 0907,Hubballi-Dharwad,Karnataka,Keshwapur,2026-04-13,New,Net Banking
+KAC0908,Customer 0908,Raichur,Karnataka,Deosugur,2025-07-22,Occasional,Cash
+KAC0909,Customer 0909,Bengaluru Urban,Karnataka,Rajajinagar,2026-03-30,Regular,Cash
+KAC0910,Customer 0910,Bengaluru Urban,Karnataka,BTM Layout,2025-03-07,Occasional,Credit Card
+KAC0911,Customer 0911,Mangaluru,Karnataka,Attavar,2025-06-30,Loyal,Cash
+KAC0912,Customer 0912,Mandya,Karnataka,Pandavapura,2025-07-29,New,Cash
+KAC0913,Customer 0913,Vijayapura,Karnataka,Mahaveer Nagar,2024-03-02,Regular,Debit Card
+KAC0914,Customer 0914,Mangaluru,Karnataka,Kadri,2024-04-08,Occasional,Net Banking
+KAC0915,Customer 0915,Belagavi,Karnataka,Shahapur,2025-01-04,Loyal,Wallet
+KAC0916,Customer 0916,Bengaluru Urban,Karnataka,Indiranagar,2024-12-18,New,Cash
+KAC0917,Customer 0917,Uttara Kannada,Karnataka,Sirsi,2026-06-07,Regular,Wallet
+KAC0918,Customer 0918,Ballari,Karnataka,Brucepet,2025-10-26,Regular,Debit Card
+KAC0919,Customer 0919,Mysuru,Karnataka,Jayalakshmipuram,2025-11-20,Occasional,Net Banking
+KAC0920,Customer 0920,Shivamogga,Karnataka,Durgigudi,2025-01-25,Loyal,Cash
+KAC0921,Customer 0921,Bengaluru Urban,Karnataka,BTM Layout,2026-06-08,Regular,Net Banking
+KAC0922,Customer 0922,Haveri,Karnataka,Shiggaon,2025-10-08,Occasional,UPI
+KAC0923,Customer 0923,Bengaluru Urban,Karnataka,BTM Layout,2024-12-17,Regular,Debit Card
+KAC0924,Customer 0924,Davanagere,Karnataka,P.J. Extension,2024-10-25,Loyal,Wallet
+KAC0925,Customer 0925,Bengaluru Urban,Karnataka,Jayanagar,2024-10-04,Occasional,Debit Card
+KAC0926,Customer 0926,Vijayapura,Karnataka,Azad Nagar,2025-04-06,Occasional,Credit Card
+KAC0927,Customer 0927,Raichur,Karnataka,Deosugur,2024-05-08,Regular,Net Banking
+KAC0928,Customer 0928,Ballari,Karnataka,Camp Area,2025-12-18,New,Credit Card
+KAC0929,Customer 0929,Davanagere,Karnataka,Avaragere,2024-04-15,New,UPI
+KAC0930,Customer 0930,Hassan,Karnataka,Arsikere,2024-02-25,New,Cash
+KAC0931,Customer 0931,Bengaluru Urban,Karnataka,Electronic City,2024-04-16,Loyal,Wallet
+KAC0932,Customer 0932,Mysuru,Karnataka,Vijayanagar,2025-11-01,Occasional,Debit Card
+KAC0933,Customer 0933,Bengaluru Urban,Karnataka,Marathahalli,2026-01-25,Loyal,Cash
+KAC0934,Customer 0934,Uttara Kannada,Karnataka,Karwar,2024-05-14,Regular,UPI
+KAC0935,Customer 0935,Mangaluru,Karnataka,Falnir,2024-12-31,Loyal,Cash
+KAC0936,Customer 0936,Vijayapura,Karnataka,Mahaveer Nagar,2024-10-05,Occasional,Credit Card
+KAC0937,Customer 0937,Udupi,Karnataka,Malpe,2025-08-28,Occasional,Net Banking
+KAC0938,Customer 0938,Bengaluru Urban,Karnataka,Yeshwanthpur,2025-03-21,Loyal,Debit Card
+KAC0939,Customer 0939,Bengaluru Urban,Karnataka,Yeshwanthpur,2024-08-20,New,Cash
+KAC0940,Customer 0940,Mysuru,Karnataka,Nazarbad,2025-02-26,Loyal,Credit Card
+KAC0941,Customer 0941,Mangaluru,Karnataka,Kankanady,2024-01-01,Regular,Debit Card
+KAC0942,Customer 0942,Bengaluru Urban,Karnataka,Rajajinagar,2025-07-01,New,Net Banking
+KAC0943,Customer 0943,Bengaluru Urban,Karnataka,Jayanagar,2024-11-02,New,Cash
+KAC0944,Customer 0944,Kolar,Karnataka,Srinivaspur,2024-08-24,New,Wallet
+KAC0945,Customer 0945,Haveri,Karnataka,Savanur,2025-02-25,Occasional,Cash
+KAC0946,Customer 0946,Mysuru,Karnataka,Nazarbad,2026-01-02,Occasional,Cash
+KAC0947,Customer 0947,Mysuru,Karnataka,Hebbal,2024-03-22,Occasional,Net Banking
+KAC0948,Customer 0948,Bengaluru Urban,Karnataka,BTM Layout,2026-02-21,Loyal,Debit Card
+KAC0949,Customer 0949,Udupi,Karnataka,Ajjarakad,2025-06-28,Loyal,Cash
+KAC0950,Customer 0950,Bagalkot,Karnataka,Navanagar,2024-07-05,Regular,Debit Card
+KAC0951,Customer 0951,Bengaluru Urban,Karnataka,Marathahalli,2025-09-24,Occasional,Debit Card
+KAC0952,Customer 0952,Bengaluru Urban,Karnataka,Yeshwanthpur,2024-07-11,Loyal,UPI
+KAC0953,Customer 0953,Bidar,Karnataka,Chidri,2025-07-01,New,Credit Card
+KAC0954,Customer 0954,Davanagere,Karnataka,Shamanur Road,2024-10-02,Regular,Net Banking
+KAC0955,Customer 0955,Bengaluru Urban,Karnataka,Banashankari,2024-01-09,Regular,UPI
+KAC0956,Customer 0956,Davanagere,Karnataka,Vidyanagar,2025-05-20,Regular,Debit Card
+KAC0957,Customer 0957,Mysuru,Karnataka,Chamundi Hill Road,2026-03-15,Occasional,Debit Card
+KAC0958,Customer 0958,Mangaluru,Karnataka,Kankanady,2026-03-21,New,Debit Card
+KAC0959,Customer 0959,Kalaburagi,Karnataka,Brundavan Nagar,2024-02-27,Loyal,Cash
+KAC0960,Customer 0960,Bagalkot,Karnataka,Gandhi Nagar,2024-07-04,Regular,Debit Card
+KAC0961,Customer 0961,Mangaluru,Karnataka,Hampankatta,2024-05-04,Regular,Cash
+KAC0962,Customer 0962,Yadgir,Karnataka,Shorapur,2026-01-25,New,Credit Card
+KAC0963,Customer 0963,Mangaluru,Karnataka,Bejai,2026-02-28,New,Wallet
+KAC0964,Customer 0964,Raichur,Karnataka,Station Road,2025-04-29,Occasional,Net Banking
+KAC0965,Customer 0965,Belagavi,Karnataka,Camp Area,2024-06-11,New,Net Banking
+KAC0966,Customer 0966,Hassan,Karnataka,Sakaleshpur,2024-05-05,Loyal,Cash
+KAC0967,Customer 0967,Chikkamagaluru,Karnataka,Tarikere,2024-07-22,Loyal,UPI
+KAC0968,Customer 0968,Bengaluru Urban,Karnataka,Electronic City,2024-04-25,Regular,Net Banking
+KAC0969,Customer 0969,Chamarajanagar,Karnataka,Yelandur,2024-01-16,Regular,Debit Card
+KAC0970,Customer 0970,Bagalkot,Karnataka,Gandhi Nagar,2025-02-09,Regular,UPI
+KAC0971,Customer 0971,Bidar,Karnataka,Chidri,2026-03-13,Occasional,Net Banking
+KAC0972,Customer 0972,Bengaluru Urban,Karnataka,Yeshwanthpur,2025-01-15,New,Credit Card
+KAC0973,Customer 0973,Bidar,Karnataka,Ambedkar Nagar,2024-04-03,Loyal,Net Banking
+KAC0974,Customer 0974,Ramanagara,Karnataka,Bidadi,2024-12-30,Regular,Net Banking
+KAC0975,Customer 0975,Mysuru,Karnataka,Kuvempunagar,2024-05-08,Occasional,Credit Card
+KAC0976,Customer 0976,Gadag,Karnataka,Nargund,2026-03-18,Loyal,Cash
+KAC0977,Customer 0977,Bengaluru Urban,Karnataka,JP Nagar,2025-12-06,Occasional,Debit Card
+KAC0978,Customer 0978,Bengaluru Urban,Karnataka,Yeshwanthpur,2024-02-10,Occasional,Net Banking
+KAC0979,Customer 0979,Tumakuru,Karnataka,Siddhartha Layout,2024-10-28,Occasional,Credit Card
+KAC0980,Customer 0980,Shivamogga,Karnataka,Gandhi Nagar,2025-07-10,Loyal,Debit Card
+KAC0981,Customer 0981,Davanagere,Karnataka,Shamanur Road,2026-06-07,Regular,UPI
+KAC0982,Customer 0982,Bengaluru Urban,Karnataka,Whitefield,2025-04-05,Loyal,Debit Card
+KAC0983,Customer 0983,Haveri,Karnataka,Byadagi,2025-04-09,New,Net Banking
+KAC0984,Customer 0984,Bengaluru Urban,Karnataka,Malleshwaram,2026-01-21,Regular,UPI
+KAC0985,Customer 0985,Bengaluru Urban,Karnataka,Koramangala,2026-03-05,Regular,Debit Card
+KAC0986,Customer 0986,Bengaluru Urban,Karnataka,Whitefield,2024-07-13,Occasional,Wallet
+KAC0987,Customer 0987,Tumakuru,Karnataka,Ashok Nagar,2024-11-26,Occasional,Net Banking
+KAC0988,Customer 0988,Chamarajanagar,Karnataka,Yelandur,2024-04-08,New,UPI
+KAC0989,Customer 0989,Ballari,Karnataka,Civil Station,2026-06-13,New,Credit Card
+KAC0990,Customer 0990,Bagalkot,Karnataka,Jamkhandi Road,2024-07-15,New,UPI
+KAC0991,Customer 0991,Bengaluru Urban,Karnataka,JP Nagar,2026-05-06,Occasional,Net Banking
+KAC0992,Customer 0992,Tumakuru,Karnataka,SS Puram,2025-09-30,Loyal,UPI
+KAC0993,Customer 0993,Hubballi-Dharwad,Karnataka,Gokul Road,2025-09-12,New,UPI
+KAC0994,Customer 0994,Belagavi,Karnataka,Hindwadi,2025-05-18,New,Cash
+KAC0995,Customer 0995,Bengaluru Urban,Karnataka,Marathahalli,2025-01-04,Occasional,Debit Card
+KAC0996,Customer 0996,Udupi,Karnataka,Kunjibettu,2024-09-29,New,Net Banking
+KAC0997,Customer 0997,Belagavi,Karnataka,Tilakwadi,2024-03-20,Regular,Wallet
+KAC0998,Customer 0998,Kalaburagi,Karnataka,Super Market Area,2026-01-12,Regular,Wallet
+KAC0999,Customer 0999,Belagavi,Karnataka,Shahapur,2024-07-16,Regular,Wallet
+KAC1000,Customer 1000,Bengaluru Urban,Karnataka,Hebbal,2025-07-25,Occasional,Net Banking
+KAC1001,Customer 1001,Davanagere,Karnataka,MCC B Block,2025-11-21,Occasional,Net Banking
+KAC1002,Customer 1002,Bengaluru Urban,Karnataka,Koramangala,2024-04-16,Regular,Credit Card
+KAC1003,Customer 1003,Kolar,Karnataka,Srinivaspur,2025-05-31,Loyal,Net Banking
+KAC1004,Customer 1004,Davanagere,Karnataka,Avaragere,2024-12-26,Loyal,Wallet
+KAC1005,Customer 1005,Bengaluru Urban,Karnataka,Rajajinagar,2025-02-26,Occasional,Net Banking
+KAC1006,Customer 1006,Haveri,Karnataka,Shiggaon,2024-09-03,Regular,Cash
+KAC1007,Customer 1007,Belagavi,Karnataka,Tilakwadi,2024-09-17,Loyal,Cash
+KAC1008,Customer 1008,Bengaluru Urban,Karnataka,Jayanagar,2024-01-01,New,Debit Card
+KAC1009,Customer 1009,Davanagere,Karnataka,Avaragere,2025-06-14,Regular,Debit Card
+KAC1010,Customer 1010,Bengaluru Urban,Karnataka,Whitefield,2024-08-15,Regular,Debit Card
+KAC1011,Customer 1011,Bidar,Karnataka,Udgir Road,2026-04-22,Loyal,Wallet
+KAC1012,Customer 1012,Bagalkot,Karnataka,Jamkhandi Road,2025-08-07,Regular,UPI
+KAC1013,Customer 1013,Dharwad,Karnataka,Vidyanagar,2024-12-30,Regular,Credit Card
+KAC1014,Customer 1014,Belagavi,Karnataka,Camp Area,2025-08-19,Regular,Credit Card
+KAC1015,Customer 1015,Hubballi-Dharwad,Karnataka,Gokul Road,2024-04-04,Occasional,Wallet
+KAC1016,Customer 1016,Kalaburagi,Karnataka,Ashok Nagar,2024-03-20,Loyal,Cash
+KAC1017,Customer 1017,Bengaluru Urban,Karnataka,JP Nagar,2026-04-25,New,Wallet
+KAC1018,Customer 1018,Tumakuru,Karnataka,Kyathsandra,2024-02-08,Occasional,UPI
+KAC1019,Customer 1019,Tumakuru,Karnataka,Gandhi Nagar,2024-12-22,Occasional,Cash
+KAC1020,Customer 1020,Bengaluru Urban,Karnataka,Banashankari,2026-02-04,New,Net Banking
+KAC1021,Customer 1021,Mangaluru,Karnataka,Kankanady,2024-02-25,Loyal,Wallet
+KAC1022,Customer 1022,Ramanagara,Karnataka,Channapatna,2025-07-06,Regular,Debit Card
+KAC1023,Customer 1023,Ramanagara,Karnataka,Magadi,2024-08-14,Regular,UPI
+KAC1024,Customer 1024,Bengaluru Urban,Karnataka,Malleshwaram,2025-02-06,Occasional,Wallet
+KAC1025,Customer 1025,Bengaluru Urban,Karnataka,Whitefield,2024-04-02,Regular,Cash
+KAC1026,Customer 1026,Bengaluru Urban,Karnataka,Koramangala,2024-05-31,Regular,Debit Card
+KAC1027,Customer 1027,Kolar,Karnataka,KGF,2025-08-08,New,Wallet
+KAC1028,Customer 1028,Bengaluru Urban,Karnataka,Banashankari,2024-03-28,Occasional,Wallet
+KAC1029,Customer 1029,Vijayapura,Karnataka,Azad Nagar,2024-05-13,Regular,Cash
+KAC1030,Customer 1030,Bengaluru Urban,Karnataka,Malleshwaram,2025-05-14,Occasional,Net Banking
+KAC1031,Customer 1031,Davanagere,Karnataka,P.J. Extension,2025-07-28,Regular,Credit Card
+KAC1032,Customer 1032,Mangaluru,Karnataka,Deralakatte,2026-03-06,Occasional,Debit Card
+KAC1033,Customer 1033,Raichur,Karnataka,Hyderabad Road,2024-04-01,New,Net Banking
+KAC1034,Customer 1034,Bengaluru Urban,Karnataka,Malleshwaram,2025-01-09,Loyal,Credit Card
+KAC1035,Customer 1035,Davanagere,Karnataka,Avaragere,2025-08-31,New,Debit Card
+KAC1036,Customer 1036,Bengaluru Urban,Karnataka,Bellandur,2025-09-23,Occasional,Wallet
+KAC1037,Customer 1037,Vijayapura,Karnataka,Azad Nagar,2024-02-15,Regular,Credit Card
+KAC1038,Customer 1038,Kolar,Karnataka,Malur,2024-06-08,New,UPI
+KAC1039,Customer 1039,Bengaluru Urban,Karnataka,BTM Layout,2025-09-27,Regular,Debit Card
+KAC1040,Customer 1040,Chikkaballapura,Karnataka,Gauribidanur,2025-12-11,New,Debit Card
+KAC1041,Customer 1041,Shivamogga,Karnataka,Shettihalli Road,2024-01-24,Loyal,Credit Card
+KAC1042,Customer 1042,Bengaluru Urban,Karnataka,Whitefield,2024-07-27,Loyal,Wallet
+KAC1043,Customer 1043,Hubballi-Dharwad,Karnataka,Keshwapur,2026-01-17,Regular,Net Banking
+KAC1044,Customer 1044,Bengaluru Urban,Karnataka,Yeshwanthpur,2025-01-20,New,Debit Card
+KAC1045,Customer 1045,Udupi,Karnataka,Ajjarakad,2024-10-17,Regular,Net Banking
+KAC1046,Customer 1046,Kalaburagi,Karnataka,Kapnoor,2024-02-24,Occasional,Net Banking
+KAC1047,Customer 1047,Bengaluru Urban,Karnataka,Marathahalli,2025-02-01,Loyal,Net Banking
+KAC1048,Customer 1048,Belagavi,Karnataka,Udyambag,2026-06-04,New,UPI
+KAC1049,Customer 1049,Bagalkot,Karnataka,Jamkhandi Road,2025-01-30,Regular,Cash
+KAC1050,Customer 1050,Chamarajanagar,Karnataka,Yelandur,2024-04-11,Loyal,Cash
+KAC1051,Customer 1051,Belagavi,Karnataka,Udyambag,2024-03-31,Regular,Credit Card
+KAC1052,Customer 1052,Gadag,Karnataka,Nargund,2025-07-28,New,UPI
+KAC1053,Customer 1053,Tumakuru,Karnataka,Kyathsandra,2024-11-08,Loyal,Cash
+KAC1054,Customer 1054,Mangaluru,Karnataka,Deralakatte,2024-06-09,New,Debit Card
+KAC1055,Customer 1055,Bengaluru Rural,Karnataka,Doddaballapur,2024-12-29,Loyal,Credit Card
+KAC1056,Customer 1056,Belagavi,Karnataka,Tilakwadi,2026-04-11,New,Net Banking
+KAC1057,Customer 1057,Hubballi-Dharwad,Karnataka,Deshpande Nagar,2026-04-14,New,Wallet
+KAC1058,Customer 1058,Belagavi,Karnataka,Camp Area,2024-06-04,Loyal,Cash
+KAC1059,Customer 1059,Bengaluru Rural,Karnataka,Nelamangala,2024-03-30,Occasional,Wallet
+KAC1060,Customer 1060,Bengaluru Rural,Karnataka,Hoskote,2026-06-12,Regular,Cash
+KAC1061,Customer 1061,Mangaluru,Karnataka,Attavar,2024-06-05,Occasional,Debit Card
+KAC1062,Customer 1062,Mysuru,Karnataka,Jayalakshmipuram,2025-04-04,Regular,Credit Card
+KAC1063,Customer 1063,Belagavi,Karnataka,Camp Area,2025-08-17,Regular,Credit Card
+KAC1064,Customer 1064,Shivamogga,Karnataka,Vinoba Nagar,2025-12-23,Regular,Cash
+KAC1065,Customer 1065,Bengaluru Urban,Karnataka,Koramangala,2024-11-21,New,Wallet
+KAC1066,Customer 1066,Bidar,Karnataka,Naubad,2024-05-01,Regular,Debit Card
+KAC1067,Customer 1067,Belagavi,Karnataka,Camp Area,2026-02-22,Loyal,Cash
+KAC1068,Customer 1068,Mysuru,Karnataka,Saraswathipuram,2025-03-29,Loyal,Credit Card
+KAC1069,Customer 1069,Bengaluru Urban,Karnataka,BTM Layout,2024-05-14,Regular,UPI
+KAC1070,Customer 1070,Bengaluru Urban,Karnataka,Hebbal,2024-09-30,Regular,Wallet
+KAC1071,Customer 1071,Yadgir,Karnataka,Shorapur,2025-12-04,New,Debit Card
+KAC1072,Customer 1072,Mysuru,Karnataka,Nazarbad,2024-05-17,Occasional,Net Banking
+KAC1073,Customer 1073,Bengaluru Urban,Karnataka,Bellandur,2024-07-07,Occasional,Cash
+KAC1074,Customer 1074,Hubballi-Dharwad,Karnataka,Deshpande Nagar,2024-06-16,Regular,Credit Card
+KAC1075,Customer 1075,Mysuru,Karnataka,Chamundi Hill Road,2026-02-21,New,Debit Card
+KAC1076,Customer 1076,Bengaluru Urban,Karnataka,BTM Layout,2026-01-30,Regular,Credit Card
+KAC1077,Customer 1077,Mysuru,Karnataka,Saraswathipuram,2025-03-25,Occasional,Net Banking
+KAC1078,Customer 1078,Tumakuru,Karnataka,SS Puram,2024-09-09,Occasional,Cash
+KAC1079,Customer 1079,Tumakuru,Karnataka,Gandhi Nagar,2026-01-22,Occasional,Net Banking
+KAC1080,Customer 1080,Mangaluru,Karnataka,Attavar,2025-09-18,New,Wallet
+KAC1081,Customer 1081,Hubballi-Dharwad,Karnataka,Keshwapur,2025-04-12,New,Credit Card
+KAC1082,Customer 1082,Haveri,Karnataka,Byadagi,2025-02-09,New,Wallet
+KAC1083,Customer 1083,Mangaluru,Karnataka,Kadri,2026-02-22,New,Credit Card
+KAC1084,Customer 1084,Bengaluru Urban,Karnataka,Hebbal,2025-02-11,Loyal,Debit Card
+KAC1085,Customer 1085,Bengaluru Urban,Karnataka,Electronic City,2025-03-08,Loyal,Wallet
+KAC1086,Customer 1086,Hubballi-Dharwad,Karnataka,Gokul Road,2025-06-13,Regular,Cash
+KAC1087,Customer 1087,Kalaburagi,Karnataka,Sedam Road,2024-04-02,New,Credit Card
+KAC1088,Customer 1088,Bengaluru Urban,Karnataka,Bellandur,2025-07-13,Regular,Cash
+KAC1089,Customer 1089,Udupi,Karnataka,Indrali,2025-04-06,New,Credit Card
+KAC1090,Customer 1090,Bengaluru Urban,Karnataka,Marathahalli,2025-12-30,Regular,Cash
+KAC1091,Customer 1091,Mangaluru,Karnataka,Hampankatta,2024-11-27,Regular,Net Banking
+KAC1092,Customer 1092,Raichur,Karnataka,Station Road,2024-04-26,Occasional,Net Banking
+KAC1093,Customer 1093,Mysuru,Karnataka,Jayalakshmipuram,2025-06-20,Occasional,Net Banking
+KAC1094,Customer 1094,Tumakuru,Karnataka,Gandhi Nagar,2024-06-12,Occasional,Wallet
+KAC1095,Customer 1095,Bengaluru Urban,Karnataka,Malleshwaram,2026-02-25,Regular,Debit Card
+KAC1096,Customer 1096,Kalaburagi,Karnataka,Sedam Road,2026-06-02,Regular,Credit Card
+KAC1097,Customer 1097,Bengaluru Urban,Karnataka,HSR Layout,2026-02-26,New,Cash
+KAC1098,Customer 1098,Ramanagara,Karnataka,Bidadi,2026-01-17,Occasional,Debit Card
+KAC1099,Customer 1099,Bengaluru Urban,Karnataka,Indiranagar,2024-04-30,Regular,Credit Card
+KAC1100,Customer 1100,Kolar,Karnataka,Srinivaspur,2026-02-22,Loyal,UPI
+KAC1101,Customer 1101,Mangaluru,Karnataka,Urwa,2026-05-25,Occasional,Wallet
+KAC1102,Customer 1102,Vijayapura,Karnataka,Mahaveer Nagar,2025-05-20,Regular,Credit Card
+KAC1103,Customer 1103,Mysuru,Karnataka,Chamundi Hill Road,2025-05-02,Occasional,Cash
+KAC1104,Customer 1104,Chikkamagaluru,Karnataka,Tarikere,2025-09-07,New,Credit Card
+KAC1105,Customer 1105,Bengaluru Urban,Karnataka,Jayanagar,2025-09-26,Regular,UPI
+KAC1106,Customer 1106,Bengaluru Urban,Karnataka,Banashankari,2024-02-26,Loyal,UPI
+KAC1107,Customer 1107,Belagavi,Karnataka,Vadgaon,2025-11-14,Loyal,Debit Card
+KAC1108,Customer 1108,Bengaluru Urban,Karnataka,Hebbal,2024-04-21,Occasional,Credit Card
+KAC1109,Customer 1109,Bengaluru Urban,Karnataka,Rajajinagar,2025-09-17,Regular,Cash
+KAC1110,Customer 1110,Yadgir,Karnataka,Shahpur,2024-02-06,New,Debit Card
+KAC1111,Customer 1111,Dharwad,Karnataka,Vidyanagar,2025-01-23,New,Cash
+KAC1112,Customer 1112,Mangaluru,Karnataka,Urwa,2024-10-26,Occasional,Credit Card
+KAC1113,Customer 1113,Mandya,Karnataka,Maddur,2024-12-03,Occasional,Wallet
+KAC1114,Customer 1114,Tumakuru,Karnataka,Ashok Nagar,2024-08-02,New,UPI
+KAC1115,Customer 1115,Bengaluru Urban,Karnataka,Whitefield,2025-10-06,New,Cash
+KAC1116,Customer 1116,Udupi,Karnataka,Manipal,2024-10-21,Occasional,Wallet
+KAC1117,Customer 1117,Ballari,Karnataka,Brucepet,2025-06-22,Loyal,Credit Card
+KAC1118,Customer 1118,Uttara Kannada,Karnataka,Honnavar,2025-05-23,Occasional,Cash
+KAC1119,Customer 1119,Bengaluru Urban,Karnataka,Yeshwanthpur,2025-12-26,Loyal,Credit Card
+KAC1120,Customer 1120,Ballari,Karnataka,Gandhinagar,2024-01-25,Occasional,Net Banking
+KAC1121,Customer 1121,Bengaluru Urban,Karnataka,Jayanagar,2026-03-29,Occasional,Cash
+KAC1122,Customer 1122,Bengaluru Urban,Karnataka,JP Nagar,2024-12-24,Regular,UPI
+KAC1123,Customer 1123,Bengaluru Urban,Karnataka,Yeshwanthpur,2025-12-07,Loyal,Debit Card
+KAC1124,Customer 1124,Koppal,Karnataka,Kushtagi,2024-11-03,Loyal,UPI
+KAC1125,Customer 1125,Bidar,Karnataka,Naubad,2024-12-15,Occasional,Net Banking
+KAC1126,Customer 1126,Raichur,Karnataka,Deosugur,2024-01-30,Regular,Credit Card
+KAC1127,Customer 1127,Belagavi,Karnataka,Tilakwadi,2025-11-19,Occasional,Cash
+KAC1128,Customer 1128,Mysuru,Karnataka,Jayalakshmipuram,2024-05-19,Occasional,Credit Card
+KAC1129,Customer 1129,Bengaluru Urban,Karnataka,Koramangala,2026-06-04,Loyal,Cash
+KAC1130,Customer 1130,Mysuru,Karnataka,Hebbal,2024-02-27,Loyal,Wallet
+KAC1131,Customer 1131,Mangaluru,Karnataka,Kadri,2025-07-22,New,Credit Card
+KAC1132,Customer 1132,Kalaburagi,Karnataka,Ashok Nagar,2024-12-05,Loyal,UPI
+KAC1133,Customer 1133,Tumakuru,Karnataka,SS Puram,2026-05-10,New,Debit Card
+KAC1134,Customer 1134,Bengaluru Urban,Karnataka,Jayanagar,2025-07-01,Regular,Wallet
+KAC1135,Customer 1135,Bengaluru Urban,Karnataka,Jayanagar,2024-07-10,New,Debit Card
+KAC1136,Customer 1136,Bengaluru Urban,Karnataka,Whitefield,2024-02-02,Loyal,Cash
+KAC1137,Customer 1137,Mangaluru,Karnataka,Deralakatte,2026-06-17,Regular,Debit Card
+KAC1138,Customer 1138,Chamarajanagar,Karnataka,Yelandur,2024-08-09,Loyal,Credit Card
+KAC1139,Customer 1139,Davanagere,Karnataka,MCC B Block,2026-03-14,New,Credit Card
+KAC1140,Customer 1140,Bidar,Karnataka,Naubad,2025-06-02,New,Cash
+KAC1141,Customer 1141,Hubballi-Dharwad,Karnataka,Vidyanagar,2024-07-13,Loyal,Cash
+KAC1142,Customer 1142,Mangaluru,Karnataka,Kankanady,2026-03-05,Loyal,Credit Card
+KAC1143,Customer 1143,Bengaluru Urban,Karnataka,Koramangala,2024-07-29,New,Cash
+KAC1144,Customer 1144,Kolar,Karnataka,Srinivaspur,2026-06-04,New,UPI
+KAC1145,Customer 1145,Raichur,Karnataka,Station Road,2025-12-04,New,Debit Card
+KAC1146,Customer 1146,Bengaluru Urban,Karnataka,Electronic City,2024-04-15,Loyal,UPI
+KAC1147,Customer 1147,Belagavi,Karnataka,Shahapur,2025-10-16,Regular,Debit Card
+KAC1148,Customer 1148,Belagavi,Karnataka,Camp Area,2024-10-20,Loyal,Wallet
+KAC1149,Customer 1149,Davanagere,Karnataka,Shamanur Road,2025-11-18,New,Debit Card
+KAC1150,Customer 1150,Yadgir,Karnataka,Shahpur,2024-10-07,New,UPI
+KAC1151,Customer 1151,Shivamogga,Karnataka,Gandhi Nagar,2025-06-10,New,Credit Card
+KAC1152,Customer 1152,Tumakuru,Karnataka,SS Puram,2025-07-16,Loyal,Debit Card
+KAC1153,Customer 1153,Bengaluru Urban,Karnataka,Electronic City,2025-08-10,Regular,Credit Card
+KAC1154,Customer 1154,Bengaluru Urban,Karnataka,Indiranagar,2025-09-19,Loyal,Wallet
+KAC1155,Customer 1155,Bengaluru Urban,Karnataka,Malleshwaram,2024-05-13,New,Cash
+KAC1156,Customer 1156,Bengaluru Urban,Karnataka,Rajajinagar,2024-04-18,Occasional,UPI
+KAC1157,Customer 1157,Kalaburagi,Karnataka,Ashok Nagar,2025-02-05,Regular,Net Banking
+KAC1158,Customer 1158,Vijayapura,Karnataka,Managuli,2025-10-06,Occasional,Wallet
+KAC1159,Customer 1159,Bengaluru Urban,Karnataka,Jayanagar,2024-12-06,Regular,Net Banking
+KAC1160,Customer 1160,Bengaluru Rural,Karnataka,Hoskote,2024-03-21,Occasional,Wallet
+KAC1161,Customer 1161,Bengaluru Urban,Karnataka,Indiranagar,2026-04-12,Occasional,UPI
+KAC1162,Customer 1162,Mysuru,Karnataka,Hebbal,2025-12-01,Occasional,Cash
+KAC1163,Customer 1163,Bengaluru Urban,Karnataka,BTM Layout,2024-05-27,Loyal,Debit Card
+KAC1164,Customer 1164,Mangaluru,Karnataka,Kankanady,2025-12-17,Loyal,Debit Card
+KAC1165,Customer 1165,Bengaluru Urban,Karnataka,HSR Layout,2024-01-31,New,Cash
+KAC1166,Customer 1166,Belagavi,Karnataka,Camp Area,2025-05-05,Occasional,Credit Card
+KAC1167,Customer 1167,Mangaluru,Karnataka,Hampankatta,2025-09-10,Regular,Wallet
+KAC1168,Customer 1168,Uttara Kannada,Karnataka,Karwar,2026-04-17,New,Debit Card
+KAC1169,Customer 1169,Bengaluru Urban,Karnataka,Indiranagar,2024-03-13,Loyal,Wallet
+KAC1170,Customer 1170,Bengaluru Urban,Karnataka,Rajajinagar,2025-08-27,Occasional,Credit Card
+KAC1171,Customer 1171,Bengaluru Urban,Karnataka,JP Nagar,2025-07-15,Regular,Cash
+KAC1172,Customer 1172,Davanagere,Karnataka,Vidyanagar,2024-12-14,Regular,Net Banking
+KAC1173,Customer 1173,Bengaluru Urban,Karnataka,Marathahalli,2026-03-14,Occasional,Wallet
+KAC1174,Customer 1174,Bengaluru Rural,Karnataka,Hoskote,2025-12-11,Regular,Credit Card
+KAC1175,Customer 1175,Belagavi,Karnataka,Hindwadi,2024-03-20,Occasional,UPI
+KAC1176,Customer 1176,Belagavi,Karnataka,Vadgaon,2025-04-19,Loyal,Wallet
+KAC1177,Customer 1177,Tumakuru,Karnataka,SS Puram,2024-06-29,Loyal,Cash
+KAC1178,Customer 1178,Bengaluru Urban,Karnataka,HSR Layout,2025-12-02,Occasional,Debit Card
+KAC1179,Customer 1179,Bengaluru Urban,Karnataka,BTM Layout,2025-11-07,New,UPI
+KAC1180,Customer 1180,Mysuru,Karnataka,Nazarbad,2025-08-17,New,Credit Card
+KAC1181,Customer 1181,Shivamogga,Karnataka,Vinoba Nagar,2025-04-08,Loyal,Cash
+KAC1182,Customer 1182,Bengaluru Urban,Karnataka,Hebbal,2025-04-02,Regular,Credit Card
+KAC1183,Customer 1183,Bengaluru Urban,Karnataka,Banashankari,2024-11-02,Loyal,Cash
+KAC1184,Customer 1184,Dharwad,Karnataka,Saptapur,2025-08-19,New,Wallet
+KAC1185,Customer 1185,Bengaluru Urban,Karnataka,BTM Layout,2026-05-17,Regular,Debit Card
+KAC1186,Customer 1186,Bidar,Karnataka,Ambedkar Nagar,2025-07-16,New,UPI
+KAC1187,Customer 1187,Raichur,Karnataka,Deosugur,2024-04-22,Loyal,UPI
+KAC1188,Customer 1188,Mysuru,Karnataka,Saraswathipuram,2025-12-20,Occasional,Net Banking
+KAC1189,Customer 1189,Bengaluru Urban,Karnataka,Whitefield,2025-01-26,Occasional,Cash
+KAC1190,Customer 1190,Bengaluru Urban,Karnataka,Banashankari,2024-08-04,Regular,Cash
+KAC1191,Customer 1191,Udupi,Karnataka,Kunjibettu,2025-07-22,Occasional,Debit Card
+KAC1192,Customer 1192,Davanagere,Karnataka,Avaragere,2024-10-22,Regular,Credit Card
+KAC1193,Customer 1193,Raichur,Karnataka,Gandhi Nagar,2025-10-25,New,Credit Card
+KAC1194,Customer 1194,Chamarajanagar,Karnataka,Gundlupet,2025-03-23,Regular,UPI
+KAC1195,Customer 1195,Udupi,Karnataka,Ajjarakad,2026-05-30,Occasional,Net Banking
+KAC1196,Customer 1196,Bengaluru Urban,Karnataka,Banashankari,2025-09-30,Regular,Cash
+KAC1197,Customer 1197,Bengaluru Urban,Karnataka,Jayanagar,2025-07-19,Occasional,Cash
+KAC1198,Customer 1198,Bengaluru Rural,Karnataka,Doddaballapur,2024-07-09,Occasional,Wallet
+KAC1199,Customer 1199,Bengaluru Urban,Karnataka,Electronic City,2025-05-25,Regular,Net Banking
+KAC1200,Customer 1200,Bengaluru Urban,Karnataka,Bellandur,2025-02-24,Loyal,UPI

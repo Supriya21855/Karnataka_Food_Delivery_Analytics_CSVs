@@ -1,0 +1,151 @@
+restaurant_id,restaurant_name,city,state,area,primary_cuisine,restaurant_type,average_prep_time_min,restaurant_rating,is_active
+KR001,Udupi Kitchen 1,Kalaburagi,Karnataka,Super Market Area,Fast Food,Chain,17,4.2,Yes
+KR002,Udupi Bistro 2,Hubballi-Dharwad,Karnataka,Malmaddi,North Indian,Independent,12,3.9,Yes
+KR003,Spice Bistro 3,Yadgir,Karnataka,Gurmatkal,Street Food,Family Restaurant,23,4.3,Yes
+KR004,Coastal Kitchen 4,Vijayapura,Karnataka,Shivbasav Nagar,Street Food,Cafe,20,4.6,Yes
+KR005,Namma Kitchen 5,Bengaluru Urban,Karnataka,Indiranagar,Desserts,Independent,21,3.9,Yes
+KR006,Coastal Kitchen 6,Haveri,Karnataka,Byadagi,Bakery,Family Restaurant,13,3.9,No
+KR007,Udupi Bistro 7,Mysuru,Karnataka,Nazarbad,Andhra,Family Restaurant,38,4.6,Yes
+KR008,Green Grill 8,Mangaluru,Karnataka,Hampankatta,North Indian,Chain,34,4.3,Yes
+KR009,Green Kitchen 9,Hubballi-Dharwad,Karnataka,Navanagar,Fast Food,Cafe,30,3.8,Yes
+KR010,Namma Bowl 10,Bengaluru Urban,Karnataka,Koramangala,Mexican,Cloud Kitchen,32,4.2,Yes
+KR011,Udupi Bistro 11,Tumakuru,Karnataka,Ashok Nagar,Chinese,Family Restaurant,33,3.8,Yes
+KR012,Malnad Bowl 12,Bengaluru Urban,Karnataka,Rajajinagar,Street Food,Family Restaurant,17,3.8,Yes
+KR013,Green Kitchen 13,Hubballi-Dharwad,Karnataka,Navanagar,Desserts,Cloud Kitchen,12,4.1,Yes
+KR014,Namma Cafe 14,Mangaluru,Karnataka,Bejai,Bakery,Cafe,38,3.2,Yes
+KR015,Royal Bowl 15,Bagalkot,Karnataka,Gandhi Nagar,Italian,Family Restaurant,27,3.3,Yes
+KR016,Malnad Bistro 16,Ramanagara,Karnataka,Channapatna,Biryani,Chain,14,3.8,Yes
+KR017,Spice Kitchen 17,Bengaluru Urban,Karnataka,Koramangala,Mexican,Chain,35,3.6,Yes
+KR018,Udupi Express 18,Mangaluru,Karnataka,Kadri,Healthy Food,Cafe,26,4.1,Yes
+KR019,Spice Grill 19,Hubballi-Dharwad,Karnataka,Keshwapur,South Indian,Family Restaurant,34,3.6,Yes
+KR020,Namma Kitchen 20,Bengaluru Urban,Karnataka,Rajajinagar,Desserts,Chain,24,3.4,Yes
+KR021,Royal Bistro 21,Bengaluru Rural,Karnataka,Hoskote,Andhra,Cloud Kitchen,36,4.6,Yes
+KR022,Green Cafe 22,Kalaburagi,Karnataka,Kapnoor,Seafood,Chain,27,3.9,No
+KR023,Spice Bistro 23,Bengaluru Urban,Karnataka,Whitefield,Bakery,Independent,13,4.0,Yes
+KR024,Green Kitchen 24,Mangaluru,Karnataka,Falnir,Coastal Karnataka,Family Restaurant,40,3.4,Yes
+KR025,Udupi Bistro 25,Bengaluru Urban,Karnataka,Rajajinagar,Chinese,Cafe,40,3.8,Yes
+KR026,Malnad Cafe 26,Udupi,Karnataka,Kunjibettu,Seafood,Chain,32,4.0,Yes
+KR027,Namma Express 27,Bengaluru Urban,Karnataka,HSR Layout,Bakery,Independent,17,3.5,Yes
+KR028,Spice Bistro 28,Uttara Kannada,Karnataka,Sirsi,Italian,Family Restaurant,17,4.2,Yes
+KR029,Spice Cafe 29,Bengaluru Rural,Karnataka,Hoskote,Coastal Karnataka,Independent,37,3.8,Yes
+KR030,Green Bowl 30,Hubballi-Dharwad,Karnataka,Vidyanagar,Bakery,Chain,27,3.9,Yes
+KR031,Classic Cafe 31,Davanagere,Karnataka,Avaragere,Seafood,Cafe,16,3.8,Yes
+KR032,Malnad Bowl 32,Chamarajanagar,Karnataka,Gundlupet,Desserts,Cafe,37,4.7,Yes
+KR033,Udupi Kitchen 33,Davanagere,Karnataka,MCC B Block,Street Food,Cloud Kitchen,35,4.0,Yes
+KR034,Green Cafe 34,Bengaluru Urban,Karnataka,Koramangala,Bakery,Chain,23,3.6,Yes
+KR035,Green Kitchen 35,Hubballi-Dharwad,Karnataka,Navanagar,Seafood,Family Restaurant,13,4.3,Yes
+KR036,Spice Kitchen 36,Chitradurga,Karnataka,Molakalmuru,Chinese,Cafe,25,3.5,Yes
+KR037,Spice Cafe 37,Udupi,Karnataka,Malpe,North Indian,Cafe,18,4.1,Yes
+KR038,Coastal Express 38,Vijayapura,Karnataka,Mahaveer Nagar,Street Food,Family Restaurant,31,3.2,Yes
+KR039,Green Bowl 39,Chikkamagaluru,Karnataka,Mudigere,North Indian,Family Restaurant,33,3.5,Yes
+KR040,Spice Kitchen 40,Mandya,Karnataka,Malavalli,Bakery,Family Restaurant,39,4.1,Yes
+KR041,Spice Bistro 41,Yadgir,Karnataka,Shahpur,Andhra,Chain,12,4.3,Yes
+KR042,Green Express 42,Bengaluru Urban,Karnataka,HSR Layout,Coastal Karnataka,Family Restaurant,17,4.1,Yes
+KR043,Udupi Express 43,Shivamogga,Karnataka,Durgigudi,Healthy Food,Family Restaurant,26,4.0,Yes
+KR044,Green Grill 44,Bidar,Karnataka,Chidri,Biryani,Chain,18,3.9,Yes
+KR045,Coastal Express 45,Bagalkot,Karnataka,Gandhi Nagar,Coastal Karnataka,Independent,10,3.4,Yes
+KR046,Udupi Kitchen 46,Ballari,Karnataka,Gandhi Nagar,Italian,Family Restaurant,18,3.7,Yes
+KR047,Udupi Cafe 47,Bengaluru Urban,Karnataka,Koramangala,Fast Food,Chain,24,3.8,Yes
+KR048,Spice Grill 48,Bengaluru Rural,Karnataka,Hoskote,Fast Food,Independent,40,4.4,Yes
+KR049,Udupi Kitchen 49,Raichur,Karnataka,Deosugur,Continental,Chain,18,4.1,Yes
+KR050,Namma Cafe 50,Bengaluru Urban,Karnataka,JP Nagar,Mexican,Cloud Kitchen,26,3.3,Yes
+KR051,Udupi Grill 51,Belagavi,Karnataka,Hindwadi,Andhra,Cloud Kitchen,11,4.1,Yes
+KR052,Coastal Cafe 52,Bengaluru Urban,Karnataka,Jayanagar,Continental,Cafe,27,3.8,Yes
+KR053,Royal Bistro 53,Mangaluru,Karnataka,Kadri,Andhra,Cloud Kitchen,28,3.7,Yes
+KR054,Royal Kitchen 54,Bengaluru Urban,Karnataka,BTM Layout,Biryani,Independent,38,4.2,Yes
+KR055,Green Grill 55,Hubballi-Dharwad,Karnataka,Tarihal,Biryani,Family Restaurant,38,4.4,Yes
+KR056,Royal Cafe 56,Shivamogga,Karnataka,Gandhi Nagar,Seafood,Chain,38,4.4,Yes
+KR057,Namma Express 57,Ballari,Karnataka,Camp Area,Fast Food,Chain,35,3.7,Yes
+KR058,Spice Express 58,Vijayapura,Karnataka,Azad Nagar,Italian,Cafe,21,3.9,Yes
+KR059,Green Kitchen 59,Kolar,Karnataka,Malur,Italian,Cafe,20,4.1,Yes
+KR060,Coastal Bowl 60,Bengaluru Urban,Karnataka,JP Nagar,Mexican,Family Restaurant,20,4.4,Yes
+KR061,Coastal Cafe 61,Bengaluru Urban,Karnataka,BTM Layout,North Indian,Independent,29,3.8,Yes
+KR062,Malnad Bistro 62,Chitradurga,Karnataka,Holalkere,South Indian,Cafe,38,3.9,Yes
+KR063,Spice Grill 63,Bengaluru Urban,Karnataka,Yeshwanthpur,North Indian,Family Restaurant,39,3.6,Yes
+KR064,Green Bowl 64,Uttara Kannada,Karnataka,Sirsi,South Indian,Cloud Kitchen,29,3.5,Yes
+KR065,Coastal Bistro 65,Chitradurga,Karnataka,Molakalmuru,Mexican,Cafe,20,4.3,Yes
+KR066,Royal Cafe 66,Tumakuru,Karnataka,Kyathsandra,Mexican,Cafe,31,4.5,Yes
+KR067,Coastal Express 67,Uttara Kannada,Karnataka,Kumta,Fast Food,Cloud Kitchen,16,4.0,Yes
+KR068,Namma Express 68,Bengaluru Urban,Karnataka,JP Nagar,Bakery,Chain,26,4.4,Yes
+KR069,Udupi Bowl 69,Mysuru,Karnataka,Kuvempunagar,South Indian,Chain,31,4.1,Yes
+KR070,Royal Kitchen 70,Udupi,Karnataka,Manipal,Italian,Cafe,29,3.7,Yes
+KR071,Classic Express 71,Mangaluru,Karnataka,Kankanady,Street Food,Cafe,25,4.1,Yes
+KR072,Spice Kitchen 72,Yadgir,Karnataka,Shorapur,Italian,Chain,35,4.6,No
+KR073,Classic Kitchen 73,Bengaluru Urban,Karnataka,Hebbal,Italian,Independent,24,4.0,Yes
+KR074,Namma Express 74,Shivamogga,Karnataka,Sagar Road,Andhra,Family Restaurant,23,4.6,Yes
+KR075,Classic Cafe 75,Ballari,Karnataka,Gandhinagar,Andhra,Cafe,24,3.0,Yes
+KR076,Coastal Bistro 76,Vijayapura,Karnataka,Azad Nagar,Mexican,Chain,18,4.3,Yes
+KR077,Green Bowl 77,Mysuru,Karnataka,Chamundi Hill Road,Biryani,Family Restaurant,12,4.0,Yes
+KR078,Malnad Grill 78,Mangaluru,Karnataka,Attavar,Street Food,Chain,12,3.9,Yes
+KR079,Classic Express 79,Chitradurga,Karnataka,Molakalmuru,Italian,Cafe,22,4.0,Yes
+KR080,Spice Bistro 80,Bengaluru Urban,Karnataka,Electronic City,Bakery,Independent,40,3.2,Yes
+KR081,Malnad Bistro 81,Kolar,Karnataka,Srinivaspur,Street Food,Family Restaurant,35,3.9,Yes
+KR082,Classic Cafe 82,Davanagere,Karnataka,MCC B Block,Desserts,Cafe,10,4.1,Yes
+KR083,Malnad Grill 83,Bagalkot,Karnataka,Jamkhandi Road,Andhra,Cafe,39,4.6,Yes
+KR084,Spice Express 84,Raichur,Karnataka,Hyderabad Road,Healthy Food,Independent,12,3.8,Yes
+KR085,Classic Cafe 85,Bengaluru Urban,Karnataka,JP Nagar,Fast Food,Cafe,20,3.7,Yes
+KR086,Namma Express 86,Davanagere,Karnataka,Vidyanagar,Seafood,Cafe,18,3.8,Yes
+KR087,Spice Grill 87,Chikkamagaluru,Karnataka,Mudigere,North Indian,Cloud Kitchen,17,4.4,Yes
+KR088,Spice Kitchen 88,Belagavi,Karnataka,Udyambag,Italian,Independent,29,4.1,Yes
+KR089,Classic Grill 89,Dharwad,Karnataka,Vidyanagar,Healthy Food,Chain,24,3.8,Yes
+KR090,Royal Bistro 90,Belagavi,Karnataka,Udyambag,Street Food,Independent,34,4.2,Yes
+KR091,Udupi Bistro 91,Bengaluru Urban,Karnataka,HSR Layout,Coastal Karnataka,Cloud Kitchen,28,4.0,Yes
+KR092,Malnad Grill 92,Hubballi-Dharwad,Karnataka,Navanagar,South Indian,Family Restaurant,32,4.4,Yes
+KR093,Udupi Grill 93,Haveri,Karnataka,Shiggaon,Andhra,Family Restaurant,35,3.7,Yes
+KR094,Spice Bowl 94,Mangaluru,Karnataka,Hampankatta,Desserts,Cloud Kitchen,12,3.9,Yes
+KR095,Spice Express 95,Chikkamagaluru,Karnataka,Kadur,South Indian,Cafe,40,3.8,Yes
+KR096,Royal Express 96,Kodagu,Karnataka,Virajpet,Street Food,Family Restaurant,40,3.4,Yes
+KR097,Classic Express 97,Mangaluru,Karnataka,Kankanady,Andhra,Family Restaurant,18,4.1,Yes
+KR098,Udupi Bowl 98,Bengaluru Urban,Karnataka,Yeshwanthpur,Italian,Cafe,28,4.1,Yes
+KR099,Namma Kitchen 99,Raichur,Karnataka,Deosugur,Andhra,Cloud Kitchen,15,4.0,Yes
+KR100,Coastal Bowl 100,Mangaluru,Karnataka,Falnir,Coastal Karnataka,Family Restaurant,32,3.9,Yes
+KR101,Spice Bistro 101,Bengaluru Rural,Karnataka,Hoskote,South Indian,Chain,33,3.4,Yes
+KR102,Green Grill 102,Belagavi,Karnataka,Vadgaon,Mexican,Cafe,24,3.8,Yes
+KR103,Coastal Cafe 103,Tumakuru,Karnataka,Kyathsandra,Street Food,Chain,19,3.9,Yes
+KR104,Classic Bistro 104,Bengaluru Rural,Karnataka,Devanahalli,Biryani,Cafe,33,3.7,Yes
+KR105,Classic Bowl 105,Hubballi-Dharwad,Karnataka,Vidyanagar,Fast Food,Chain,13,3.9,Yes
+KR106,Udupi Grill 106,Belagavi,Karnataka,Udyambag,Seafood,Chain,16,4.2,Yes
+KR107,Coastal Grill 107,Hubballi-Dharwad,Karnataka,Tarihal,Seafood,Family Restaurant,29,4.8,Yes
+KR108,Green Bowl 108,Mangaluru,Karnataka,Bejai,Biryani,Chain,19,4.1,Yes
+KR109,Royal Bowl 109,Shivamogga,Karnataka,Vinoba Nagar,North Indian,Family Restaurant,19,4.1,Yes
+KR110,Classic Kitchen 110,Ramanagara,Karnataka,Channapatna,Healthy Food,Cloud Kitchen,25,4.0,Yes
+KR111,Royal Kitchen 111,Mangaluru,Karnataka,Kankanady,Andhra,Cafe,13,3.2,Yes
+KR112,Classic Kitchen 112,Shivamogga,Karnataka,Vinoba Nagar,Mexican,Independent,14,4.0,Yes
+KR113,Coastal Kitchen 113,Vijayapura,Karnataka,Shivbasav Nagar,South Indian,Family Restaurant,34,4.0,Yes
+KR114,Green Bistro 114,Mysuru,Karnataka,Vijayanagar,Bakery,Cafe,19,5.0,Yes
+KR115,Coastal Bistro 115,Mysuru,Karnataka,Kuvempunagar,North Indian,Family Restaurant,40,3.9,Yes
+KR116,Green Bowl 116,Gadag,Karnataka,Shirhatti,South Indian,Chain,17,4.1,Yes
+KR117,Royal Kitchen 117,Raichur,Karnataka,Gandhi Nagar,Bakery,Family Restaurant,25,4.0,Yes
+KR118,Coastal Grill 118,Davanagere,Karnataka,MCC B Block,Street Food,Cafe,12,3.5,Yes
+KR119,Green Express 119,Udupi,Karnataka,Indrali,Continental,Chain,30,4.5,Yes
+KR120,Royal Kitchen 120,Bengaluru Urban,Karnataka,Banashankari,Chinese,Cloud Kitchen,29,4.3,Yes
+KR121,Coastal Express 121,Ballari,Karnataka,Gandhinagar,Bakery,Cloud Kitchen,32,4.3,Yes
+KR122,Classic Express 122,Tumakuru,Karnataka,Gandhi Nagar,Healthy Food,Independent,38,3.6,Yes
+KR123,Coastal Kitchen 123,Shivamogga,Karnataka,Shettihalli Road,Italian,Family Restaurant,28,4.6,No
+KR124,Coastal Bistro 124,Mangaluru,Karnataka,Attavar,Seafood,Chain,25,3.4,Yes
+KR125,Coastal Cafe 125,Bengaluru Urban,Karnataka,Koramangala,Desserts,Cafe,12,4.2,Yes
+KR126,Namma Bowl 126,Bengaluru Urban,Karnataka,Electronic City,South Indian,Chain,20,4.9,Yes
+KR127,Coastal Grill 127,Haveri,Karnataka,Byadagi,Andhra,Family Restaurant,11,3.6,Yes
+KR128,Coastal Bowl 128,Hubballi-Dharwad,Karnataka,Keshwapur,Seafood,Cafe,37,3.8,Yes
+KR129,Classic Express 129,Belagavi,Karnataka,Vadgaon,Italian,Family Restaurant,21,4.0,Yes
+KR130,Classic Kitchen 130,Bengaluru Urban,Karnataka,Indiranagar,Fast Food,Family Restaurant,14,3.8,Yes
+KR131,Classic Kitchen 131,Bengaluru Urban,Karnataka,Koramangala,Mexican,Family Restaurant,35,3.4,Yes
+KR132,Coastal Bistro 132,Raichur,Karnataka,Station Road,Continental,Cafe,12,4.0,Yes
+KR133,Classic Kitchen 133,Shivamogga,Karnataka,Gandhi Nagar,Bakery,Cloud Kitchen,26,3.6,Yes
+KR134,Classic Express 134,Tumakuru,Karnataka,SS Puram,Bakery,Family Restaurant,14,4.2,Yes
+KR135,Royal Kitchen 135,Mysuru,Karnataka,Kuvempunagar,Seafood,Cafe,20,3.6,Yes
+KR136,Coastal Kitchen 136,Bidar,Karnataka,Udgir Road,Street Food,Cloud Kitchen,36,4.6,Yes
+KR137,Classic Cafe 137,Bengaluru Urban,Karnataka,Electronic City,Continental,Cafe,21,3.7,Yes
+KR138,Malnad Express 138,Bengaluru Urban,Karnataka,Hebbal,Andhra,Chain,32,3.9,Yes
+KR139,Green Express 139,Belagavi,Karnataka,Vadgaon,Biryani,Cafe,32,4.3,Yes
+KR140,Malnad Grill 140,Mysuru,Karnataka,Kuvempunagar,Chinese,Cafe,40,3.5,Yes
+KR141,Namma Kitchen 141,Mysuru,Karnataka,Chamundi Hill Road,South Indian,Family Restaurant,39,4.1,Yes
+KR142,Malnad Grill 142,Udupi,Karnataka,Manipal,South Indian,Cafe,35,4.5,No
+KR143,Malnad Grill 143,Vijayapura,Karnataka,Managuli,Andhra,Cloud Kitchen,37,3.4,Yes
+KR144,Malnad Bowl 144,Chikkaballapura,Karnataka,Sidlaghatta,Street Food,Cafe,37,4.1,Yes
+KR145,Udupi Cafe 145,Hubballi-Dharwad,Karnataka,Navanagar,Mexican,Cloud Kitchen,17,4.1,Yes
+KR146,Udupi Grill 146,Bengaluru Urban,Karnataka,Hebbal,Andhra,Independent,24,4.3,Yes
+KR147,Spice Kitchen 147,Mysuru,Karnataka,Vijayanagar,Seafood,Independent,19,3.5,Yes
+KR148,Royal Cafe 148,Uttara Kannada,Karnataka,Karwar,Desserts,Family Restaurant,31,3.5,Yes
+KR149,Royal Kitchen 149,Ballari,Karnataka,Civil Station,Healthy Food,Chain,25,4.2,Yes
+KR150,Green Express 150,Kalaburagi,Karnataka,Super Market Area,Bakery,Cloud Kitchen,31,4.1,Yes
